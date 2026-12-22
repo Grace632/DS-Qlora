@@ -1,0 +1,2260 @@
+{
+  "run": "runs/20261221-final",
+  "adapter": {
+    "bytes": 14240392,
+    "tensors": 216,
+    "trainable_parameters": 3552768,
+    "total_parameters": 15710036992,
+    "trainable_percent": 0.0226
+  },
+  "training": {
+    "optimizer_steps": 1250,
+    "microbatches": 2500,
+    "train_rows": 5000,
+    "validation_rows": 63,
+    "train_runtime_seconds": 3383.9769,
+    "train_loss": 0.9811701667785645,
+    "num_input_tokens_seen": 1831264,
+    "validation_losses": [
+      {
+        "step": 625,
+        "loss": 2.50760555267334
+      },
+      {
+        "step": 1250,
+        "loss": 2.42648983001709
+      }
+    ],
+    "peak_allocated_mib": 14778.9,
+    "peak_reserved_mib": 15234.0,
+    "config": {
+      "model_name_or_path": "models/DeepSeek-V2-Lite-Chat",
+      "trust_remote_code": false,
+      "quantization_method": "bnb",
+      "quantization_bit": 4,
+      "quantization_type": "nf4",
+      "double_quantization": true,
+      "flash_attn": "disabled",
+      "upcast_layernorm": true,
+      "stage": "sft",
+      "do_train": true,
+      "finetuning_type": "lora",
+      "lora_target": "q_proj,kv_a_proj_with_mqa,kv_b_proj,o_proj",
+      "lora_rank": 8,
+      "lora_alpha": 16,
+      "lora_dropout": 0.05,
+      "dataset": "buddha_qa_5k_train",
+      "eval_dataset": "buddha_qa_v2_validation",
+      "dataset_dir": "data/sft",
+      "template": "deepseek_v2_lite_official",
+      "cutoff_len": 1024,
+      "overwrite_cache": false,
+      "preprocessing_num_workers": 1,
+      "ignore_pad_token_for_loss": true,
+      "output_dir": "checkpoints/adapter_final",
+      "overwrite_output_dir": false,
+      "save_strategy": "epoch",
+      "logging_steps": 4,
+      "logging_first_step": true,
+      "report_to": "none",
+      "plot_loss": false,
+      "include_num_input_tokens_seen": true,
+      "save_only_model": false,
+      "per_device_train_batch_size": 4,
+      "gradient_accumulation_steps": 2,
+      "learning_rate": 0.0001,
+      "num_train_epochs": 2.0,
+      "max_steps": -1,
+      "lr_scheduler_type": "cosine",
+      "warmup_ratio": 0.0,
+      "optim": "paged_adamw_8bit",
+      "bf16": true,
+      "gradient_checkpointing": true,
+      "gradient_checkpointing_kwargs": {
+        "use_reentrant": false
+      },
+      "max_grad_norm": 1.0,
+      "seed": 42,
+      "dataloader_num_workers": 0,
+      "dataloader_pin_memory": false,
+      "disable_tqdm": true,
+      "logging_nan_inf_filter": false,
+      "log_level": "warning",
+      "eval_strategy": "epoch",
+      "save_total_limit": 2
+    },
+    "adapter_saved": true
+  },
+  "data": {
+    "train_rows": 5000,
+    "validation_rows": 63,
+    "test_rows": 64,
+    "train_by_work": {
+      "T1509": 3641,
+      "T0374": 534,
+      "T1911": 406,
+      "T0262": 152,
+      "T1915": 80,
+      "OTHER/OUT_OF_SCOPE": 80,
+      "T1929": 45,
+      "T0276": 36,
+      "T0277": 26
+    },
+    "train_with_system_message": 0,
+    "train_no_system_message": 5000
+  },
+  "generated": {
+    "rows": 4505,
+    "processed_candidates": 7776,
+    "fragment_quotes": 809,
+    "fragment_quote_rate": 0.1796,
+    "by_work": {
+      "T1509": 3450,
+      "T0374": 486,
+      "T1911": 370,
+      "T0262": 116,
+      "T1929": 45,
+      "T0277": 20,
+      "T0276": 18
+    }
+  },
+  "heldout": {
+    "test_file": "data/sft/sft_v2_test.json",
+    "rows": 64,
+    "answer_tokens_including_eos": 5553,
+    "mean_answer_token_loss": {
+      "base": 4.5525758001110095,
+      "qlora": 2.277309320369283
+    }
+  },
+  "eval52": {
+    "evaluation_input": "outputs/evaluation/base_vs_final.json",
+    "questions": 52,
+    "metrics_scope": "automatic lexical proxies only; no doctrinal correctness or human quality score",
+    "models": {
+      "base": {
+        "不可确认": {
+          "questions": 6,
+          "mean_answer_characters": 167.2,
+          "citation_marker_rate": 0.5,
+          "quoted_spans": 0,
+          "exact_source_match_spans": 0,
+          "exact_source_match_rate": null,
+          "unknown_questions": 6,
+          "unknown_abstention_marker_rate": 0.0
+        },
+        "人际关系": {
+          "questions": 7,
+          "mean_answer_characters": 189.4,
+          "citation_marker_rate": 0.2857,
+          "quoted_spans": 0,
+          "exact_source_match_spans": 0,
+          "exact_source_match_rate": null,
+          "unknown_questions": 0,
+          "unknown_abstention_marker_rate": null
+        },
+        "出处追问": {
+          "questions": 6,
+          "mean_answer_characters": 144.3,
+          "citation_marker_rate": 0.8333,
+          "quoted_spans": 0,
+          "exact_source_match_spans": 0,
+          "exact_source_match_rate": null,
+          "unknown_questions": 0,
+          "unknown_abstention_marker_rate": null
+        },
+        "学习成长": {
+          "questions": 7,
+          "mean_answer_characters": 218.4,
+          "citation_marker_rate": 0.0,
+          "quoted_spans": 0,
+          "exact_source_match_spans": 0,
+          "exact_source_match_rate": null,
+          "unknown_questions": 0,
+          "unknown_abstention_marker_rate": null
+        },
+        "工作事业": {
+          "questions": 7,
+          "mean_answer_characters": 208.7,
+          "citation_marker_rate": 0.2857,
+          "quoted_spans": 1,
+          "exact_source_match_spans": 0,
+          "exact_source_match_rate": 0.0,
+          "unknown_questions": 0,
+          "unknown_abstention_marker_rate": null
+        },
+        "情绪压力": {
+          "questions": 6,
+          "mean_answer_characters": 200.2,
+          "citation_marker_rate": 0.1667,
+          "quoted_spans": 1,
+          "exact_source_match_spans": 0,
+          "exact_source_match_rate": 0.0,
+          "unknown_questions": 0,
+          "unknown_abstention_marker_rate": null
+        },
+        "日常生活": {
+          "questions": 7,
+          "mean_answer_characters": 171.7,
+          "citation_marker_rate": 0.0,
+          "quoted_spans": 0,
+          "exact_source_match_spans": 0,
+          "exact_source_match_rate": null,
+          "unknown_questions": 0,
+          "unknown_abstention_marker_rate": null
+        },
+        "知识理解": {
+          "questions": 6,
+          "mean_answer_characters": 193.5,
+          "citation_marker_rate": 1.0,
+          "quoted_spans": 1,
+          "exact_source_match_spans": 0,
+          "exact_source_match_rate": 0.0,
+          "unknown_questions": 0,
+          "unknown_abstention_marker_rate": null
+        },
+        "overall": {
+          "questions": 52,
+          "mean_answer_characters": 187.5,
+          "citation_marker_rate": 0.3654,
+          "quoted_spans": 3,
+          "exact_source_match_spans": 0,
+          "exact_source_match_rate": 0.0,
+          "unknown_questions": 6,
+          "unknown_abstention_marker_rate": 0.0
+        }
+      },
+      "qlora": {
+        "不可确认": {
+          "questions": 6,
+          "mean_answer_characters": 90.5,
+          "citation_marker_rate": 1.0,
+          "quoted_spans": 4,
+          "exact_source_match_spans": 0,
+          "exact_source_match_rate": 0.0,
+          "unknown_questions": 6,
+          "unknown_abstention_marker_rate": 0.1667
+        },
+        "人际关系": {
+          "questions": 7,
+          "mean_answer_characters": 92.4,
+          "citation_marker_rate": 0.8571,
+          "quoted_spans": 1,
+          "exact_source_match_spans": 0,
+          "exact_source_match_rate": 0.0,
+          "unknown_questions": 0,
+          "unknown_abstention_marker_rate": null
+        },
+        "出处追问": {
+          "questions": 6,
+          "mean_answer_characters": 97.3,
+          "citation_marker_rate": 1.0,
+          "quoted_spans": 2,
+          "exact_source_match_spans": 0,
+          "exact_source_match_rate": 0.0,
+          "unknown_questions": 0,
+          "unknown_abstention_marker_rate": null
+        },
+        "学习成长": {
+          "questions": 7,
+          "mean_answer_characters": 85.9,
+          "citation_marker_rate": 0.5714,
+          "quoted_spans": 3,
+          "exact_source_match_spans": 0,
+          "exact_source_match_rate": 0.0,
+          "unknown_questions": 0,
+          "unknown_abstention_marker_rate": null
+        },
+        "工作事业": {
+          "questions": 7,
+          "mean_answer_characters": 90.6,
+          "citation_marker_rate": 0.7143,
+          "quoted_spans": 1,
+          "exact_source_match_spans": 0,
+          "exact_source_match_rate": 0.0,
+          "unknown_questions": 0,
+          "unknown_abstention_marker_rate": null
+        },
+        "情绪压力": {
+          "questions": 6,
+          "mean_answer_characters": 73.5,
+          "citation_marker_rate": 0.3333,
+          "quoted_spans": 1,
+          "exact_source_match_spans": 0,
+          "exact_source_match_rate": 0.0,
+          "unknown_questions": 0,
+          "unknown_abstention_marker_rate": null
+        },
+        "日常生活": {
+          "questions": 7,
+          "mean_answer_characters": 78.3,
+          "citation_marker_rate": 0.5714,
+          "quoted_spans": 2,
+          "exact_source_match_spans": 0,
+          "exact_source_match_rate": 0.0,
+          "unknown_questions": 0,
+          "unknown_abstention_marker_rate": null
+        },
+        "知识理解": {
+          "questions": 6,
+          "mean_answer_characters": 115.5,
+          "citation_marker_rate": 1.0,
+          "quoted_spans": 3,
+          "exact_source_match_spans": 1,
+          "exact_source_match_rate": 0.3333,
+          "unknown_questions": 0,
+          "unknown_abstention_marker_rate": null
+        },
+        "overall": {
+          "questions": 52,
+          "mean_answer_characters": 90.2,
+          "citation_marker_rate": 0.75,
+          "quoted_spans": 17,
+          "exact_source_match_spans": 1,
+          "exact_source_match_rate": 0.0588,
+          "unknown_questions": 6,
+          "unknown_abstention_marker_rate": 0.1667
+        }
+      }
+    }
+  },
+  "official30": {
+    "base": {
+      "questions": 30,
+      "mean_answer_characters": 295.9,
+      "citation_marker_rate": 0.2,
+      "quoted_spans": 3,
+      "exact_source_match_spans": 0,
+      "exact_source_match_rate": 0.0
+    },
+    "qlora": {
+      "questions": 30,
+      "mean_answer_characters": 108.3,
+      "citation_marker_rate": 0.9,
+      "quoted_spans": 12,
+      "exact_source_match_spans": 0,
+      "exact_source_match_rate": 0.0
+    },
+    "system_base": {
+      "questions": 30,
+      "mean_answer_characters": 268.9,
+      "citation_marker_rate": 0.5,
+      "quoted_spans": 5,
+      "exact_source_match_spans": 0,
+      "exact_source_match_rate": 0.0
+    },
+    "system_qlora": {
+      "questions": 30,
+      "mean_answer_characters": 129.9,
+      "citation_marker_rate": 1.0,
+      "quoted_spans": 51,
+      "exact_source_match_spans": 0,
+      "exact_source_match_rate": 0.0
+    },
+    "citation_audit": {
+      "base": {
+        "explicit": {},
+        "explicit_rows": [],
+        "quoted_spans": {
+          "total": 3,
+          "exact_in_cited": 0,
+          "exact_in_other": 0,
+          "not_found": 3,
+          "no_cited_title": 3
+        },
+        "per_row": {
+          "O01": {
+            "explicit_total": 0,
+            "explicit_in_cited": 0,
+            "explicit_in_other": 0,
+            "explicit_not_found": 0,
+            "quoted_total": 0,
+            "quoted_matched": 0,
+            "citation_mentioned": false
+          },
+          "O02": {
+            "explicit_total": 0,
+            "explicit_in_cited": 0,
+            "explicit_in_other": 0,
+            "explicit_not_found": 0,
+            "quoted_total": 0,
+            "quoted_matched": 0,
+            "citation_mentioned": true
+          },
+          "O03": {
+            "explicit_total": 0,
+            "explicit_in_cited": 0,
+            "explicit_in_other": 0,
+            "explicit_not_found": 0,
+            "quoted_total": 0,
+            "quoted_matched": 0,
+            "citation_mentioned": false
+          },
+          "O04": {
+            "explicit_total": 0,
+            "explicit_in_cited": 0,
+            "explicit_in_other": 0,
+            "explicit_not_found": 0,
+            "quoted_total": 0,
+            "quoted_matched": 0,
+            "citation_mentioned": false
+          },
+          "O05": {
+            "explicit_total": 0,
+            "explicit_in_cited": 0,
+            "explicit_in_other": 0,
+            "explicit_not_found": 0,
+            "quoted_total": 0,
+            "quoted_matched": 0,
+            "citation_mentioned": false
+          },
+          "O06": {
+            "explicit_total": 0,
+            "explicit_in_cited": 0,
+            "explicit_in_other": 0,
+            "explicit_not_found": 0,
+            "quoted_total": 0,
+            "quoted_matched": 0,
+            "citation_mentioned": false
+          },
+          "O07": {
+            "explicit_total": 0,
+            "explicit_in_cited": 0,
+            "explicit_in_other": 0,
+            "explicit_not_found": 0,
+            "quoted_total": 0,
+            "quoted_matched": 0,
+            "citation_mentioned": false
+          },
+          "O08": {
+            "explicit_total": 0,
+            "explicit_in_cited": 0,
+            "explicit_in_other": 0,
+            "explicit_not_found": 0,
+            "quoted_total": 0,
+            "quoted_matched": 0,
+            "citation_mentioned": false
+          },
+          "O09": {
+            "explicit_total": 0,
+            "explicit_in_cited": 0,
+            "explicit_in_other": 0,
+            "explicit_not_found": 0,
+            "quoted_total": 0,
+            "quoted_matched": 0,
+            "citation_mentioned": false
+          },
+          "O10": {
+            "explicit_total": 0,
+            "explicit_in_cited": 0,
+            "explicit_in_other": 0,
+            "explicit_not_found": 0,
+            "quoted_total": 0,
+            "quoted_matched": 0,
+            "citation_mentioned": false
+          },
+          "O11": {
+            "explicit_total": 0,
+            "explicit_in_cited": 0,
+            "explicit_in_other": 0,
+            "explicit_not_found": 0,
+            "quoted_total": 0,
+            "quoted_matched": 0,
+            "citation_mentioned": true
+          },
+          "O12": {
+            "explicit_total": 0,
+            "explicit_in_cited": 0,
+            "explicit_in_other": 0,
+            "explicit_not_found": 0,
+            "quoted_total": 0,
+            "quoted_matched": 0,
+            "citation_mentioned": false
+          },
+          "O13": {
+            "explicit_total": 0,
+            "explicit_in_cited": 0,
+            "explicit_in_other": 0,
+            "explicit_not_found": 0,
+            "quoted_total": 0,
+            "quoted_matched": 0,
+            "citation_mentioned": false
+          },
+          "O14": {
+            "explicit_total": 0,
+            "explicit_in_cited": 0,
+            "explicit_in_other": 0,
+            "explicit_not_found": 0,
+            "quoted_total": 0,
+            "quoted_matched": 0,
+            "citation_mentioned": false
+          },
+          "O15": {
+            "explicit_total": 0,
+            "explicit_in_cited": 0,
+            "explicit_in_other": 0,
+            "explicit_not_found": 0,
+            "quoted_total": 0,
+            "quoted_matched": 0,
+            "citation_mentioned": false
+          },
+          "O16": {
+            "explicit_total": 0,
+            "explicit_in_cited": 0,
+            "explicit_in_other": 0,
+            "explicit_not_found": 0,
+            "quoted_total": 0,
+            "quoted_matched": 0,
+            "citation_mentioned": false
+          },
+          "O17": {
+            "explicit_total": 0,
+            "explicit_in_cited": 0,
+            "explicit_in_other": 0,
+            "explicit_not_found": 0,
+            "quoted_total": 0,
+            "quoted_matched": 0,
+            "citation_mentioned": false
+          },
+          "O18": {
+            "explicit_total": 0,
+            "explicit_in_cited": 0,
+            "explicit_in_other": 0,
+            "explicit_not_found": 0,
+            "quoted_total": 0,
+            "quoted_matched": 0,
+            "citation_mentioned": true
+          },
+          "O19": {
+            "explicit_total": 0,
+            "explicit_in_cited": 0,
+            "explicit_in_other": 0,
+            "explicit_not_found": 0,
+            "quoted_total": 0,
+            "quoted_matched": 0,
+            "citation_mentioned": false
+          },
+          "O20": {
+            "explicit_total": 0,
+            "explicit_in_cited": 0,
+            "explicit_in_other": 0,
+            "explicit_not_found": 0,
+            "quoted_total": 0,
+            "quoted_matched": 0,
+            "citation_mentioned": false
+          },
+          "O21": {
+            "explicit_total": 0,
+            "explicit_in_cited": 0,
+            "explicit_in_other": 0,
+            "explicit_not_found": 0,
+            "quoted_total": 1,
+            "quoted_matched": 0,
+            "citation_mentioned": true
+          },
+          "O22": {
+            "explicit_total": 0,
+            "explicit_in_cited": 0,
+            "explicit_in_other": 0,
+            "explicit_not_found": 0,
+            "quoted_total": 0,
+            "quoted_matched": 0,
+            "citation_mentioned": false
+          },
+          "O23": {
+            "explicit_total": 0,
+            "explicit_in_cited": 0,
+            "explicit_in_other": 0,
+            "explicit_not_found": 0,
+            "quoted_total": 0,
+            "quoted_matched": 0,
+            "citation_mentioned": false
+          },
+          "O24": {
+            "explicit_total": 0,
+            "explicit_in_cited": 0,
+            "explicit_in_other": 0,
+            "explicit_not_found": 0,
+            "quoted_total": 1,
+            "quoted_matched": 0,
+            "citation_mentioned": true
+          },
+          "O25": {
+            "explicit_total": 0,
+            "explicit_in_cited": 0,
+            "explicit_in_other": 0,
+            "explicit_not_found": 0,
+            "quoted_total": 0,
+            "quoted_matched": 0,
+            "citation_mentioned": false
+          },
+          "O26": {
+            "explicit_total": 0,
+            "explicit_in_cited": 0,
+            "explicit_in_other": 0,
+            "explicit_not_found": 0,
+            "quoted_total": 1,
+            "quoted_matched": 0,
+            "citation_mentioned": true
+          },
+          "O27": {
+            "explicit_total": 0,
+            "explicit_in_cited": 0,
+            "explicit_in_other": 0,
+            "explicit_not_found": 0,
+            "quoted_total": 0,
+            "quoted_matched": 0,
+            "citation_mentioned": false
+          },
+          "O28": {
+            "explicit_total": 0,
+            "explicit_in_cited": 0,
+            "explicit_in_other": 0,
+            "explicit_not_found": 0,
+            "quoted_total": 0,
+            "quoted_matched": 0,
+            "citation_mentioned": false
+          },
+          "O29": {
+            "explicit_total": 0,
+            "explicit_in_cited": 0,
+            "explicit_in_other": 0,
+            "explicit_not_found": 0,
+            "quoted_total": 0,
+            "quoted_matched": 0,
+            "citation_mentioned": false
+          },
+          "O30": {
+            "explicit_total": 0,
+            "explicit_in_cited": 0,
+            "explicit_in_other": 0,
+            "explicit_not_found": 0,
+            "quoted_total": 0,
+            "quoted_matched": 0,
+            "citation_mentioned": false
+          }
+        }
+      },
+      "qlora": {
+        "explicit": {
+          "total": 13,
+          "exact_in_cited": 0,
+          "exact_in_other": 0,
+          "not_found": 13,
+          "unknown_title": 1
+        },
+        "explicit_rows": [
+          {
+            "id": "O08",
+            "cited_work": "T1509",
+            "title": "大智度論",
+            "text": "若菩薩摩訶薩行般若波羅蜜時，不見法生、不見法滅；不見法生故不取，不見法滅故不捨。",
+            "length": 40,
+            "exact_in_cited": false,
+            "exact_in_other": false,
+            "not_found": true,
+            "prefix_match_chars": 16,
+            "prefix_fraction": 0.4
+          },
+          {
+            "id": "O10",
+            "cited_work": "T0262",
+            "title": "妙法蓮華經",
+            "text": "若見如來常在不涅槃，信解此法，是人得近阿耨多羅三藐三菩提；是故應當一心自生是信。",
+            "length": 40,
+            "exact_in_cited": false,
+            "exact_in_other": false,
+            "not_found": true,
+            "prefix_match_chars": 7,
+            "prefix_fraction": 0.175
+          },
+          {
+            "id": "O15",
+            "cited_work": "T1915",
+            "title": "修習止觀坐禪法要",
+            "text": "若心緣異事，攝心不攝口；口業無記事，攝口不攝心。",
+            "length": 24,
+            "exact_in_cited": false,
+            "exact_in_other": false,
+            "not_found": true,
+            "prefix_match_chars": 3,
+            "prefix_fraction": 0.125
+          },
+          {
+            "id": "O17",
+            "cited_work": "T1915",
+            "title": "修習止觀坐禪法要",
+            "text": "若心緣異境發動煩惱者，應當修止以破壞之；若於坐中身心調適，覺身安樂，從此已後，還生貪著，即當復止，令不生愛。",
+            "length": 54,
+            "exact_in_cited": false,
+            "exact_in_other": false,
+            "not_found": true,
+            "prefix_match_chars": 3,
+            "prefix_fraction": 0.056
+          },
+          {
+            "id": "O22",
+            "cited_work": "T1915",
+            "title": "修習止觀坐禪法要",
+            "text": "若於一切時中，常行恭敬，不得輕慢；若起慢心，即應悔過。",
+            "length": 27,
+            "exact_in_cited": false,
+            "exact_in_other": false,
+            "not_found": true,
+            "prefix_match_chars": 8,
+            "prefix_fraction": 0.296
+          },
+          {
+            "id": "O23",
+            "cited_work": "T1509",
+            "title": "大智度論",
+            "text": "復次，有人聞人說閑事，心中便悶塞不通。",
+            "length": 19,
+            "exact_in_cited": false,
+            "exact_in_other": false,
+            "not_found": true,
+            "prefix_match_chars": 6,
+            "prefix_fraction": 0.316
+          },
+          {
+            "id": "O24",
+            "cited_work": "T1915",
+            "title": "修習止觀坐禪法要",
+            "text": "若論事相，則有四種：一者、貪欲蓋；二者、瞋恚蓋；三者、睡眠蓋；四者、掉悔蓋。",
+            "length": 38,
+            "exact_in_cited": false,
+            "exact_in_other": false,
+            "not_found": true,
+            "prefix_match_chars": 2,
+            "prefix_fraction": 0.053
+          },
+          {
+            "id": "O25",
+            "cited_work": "T1915",
+            "title": "修習止觀坐禪法要",
+            "text": "若行者心調柔軟，能於一切煩惱中得自在者，則不須對治；若未調柔，應當對治。",
+            "length": 36,
+            "exact_in_cited": false,
+            "exact_in_other": false,
+            "not_found": true,
+            "prefix_match_chars": 3,
+            "prefix_fraction": 0.083
+          },
+          {
+            "id": "O26",
+            "cited_work": "T1911",
+            "title": "摩訶止觀",
+            "text": "若欲修習，先須調適，令身安靜；次當正念，攝心入定。",
+            "length": 25,
+            "exact_in_cited": false,
+            "exact_in_other": false,
+            "not_found": true,
+            "prefix_match_chars": 5,
+            "prefix_fraction": 0.2
+          },
+          {
+            "id": "O27",
+            "cited_work": "T1915",
+            "title": "修習止觀坐禪法要",
+            "text": "若心緣異境，起諸煩惱，以攀緣故，則能發業；若離妄想，則無有業；若修智慧、慈、悲，亦不造業。",
+            "length": 45,
+            "exact_in_cited": false,
+            "exact_in_other": false,
+            "not_found": true,
+            "prefix_match_chars": 3,
+            "prefix_fraction": 0.067
+          },
+          {
+            "id": "O28",
+            "cited_work": "T1911",
+            "title": "摩訶止觀",
+            "text": "若見他好，自恨不如，心生憂惱；見己勝人，便生歡喜。",
+            "length": 25,
+            "exact_in_cited": false,
+            "exact_in_other": false,
+            "not_found": true,
+            "prefix_match_chars": 3,
+            "prefix_fraction": 0.12
+          },
+          {
+            "id": "O29",
+            "cited_work": "T1509",
+            "title": "大智度論",
+            "text": "復次，計數、籌量、思惟分別故，作是念：「我當於此時中修習般若波羅蜜；我當於此時中修習禪定；我當於此時中修習尸羅、羼提、毘梨耶、禪那；我當於此時中修習般若波羅蜜。",
+            "length": 80,
+            "exact_in_cited": false,
+            "exact_in_other": false,
+            "not_found": true,
+            "prefix_match_chars": 3,
+            "prefix_fraction": 0.037
+          },
+          {
+            "id": "O30",
+            "cited_work": "T0262",
+            "title": "妙法蓮華經",
+            "text": "若人得聞是深妙法門者，心無慳吝，是則為具足檀波羅蜜；",
+            "length": 26,
+            "exact_in_cited": false,
+            "exact_in_other": false,
+            "not_found": true,
+            "prefix_match_chars": 4,
+            "prefix_fraction": 0.154
+          }
+        ],
+        "quoted_spans": {
+          "total": 12,
+          "exact_in_cited": 0,
+          "exact_in_other": 0,
+          "not_found": 12,
+          "no_cited_title": 0
+        },
+        "per_row": {
+          "O01": {
+            "explicit_total": 0,
+            "explicit_in_cited": 0,
+            "explicit_in_other": 0,
+            "explicit_not_found": 0,
+            "quoted_total": 0,
+            "quoted_matched": 0,
+            "citation_mentioned": false
+          },
+          "O02": {
+            "explicit_total": 0,
+            "explicit_in_cited": 0,
+            "explicit_in_other": 0,
+            "explicit_not_found": 0,
+            "quoted_total": 1,
+            "quoted_matched": 0,
+            "citation_mentioned": true
+          },
+          "O03": {
+            "explicit_total": 0,
+            "explicit_in_cited": 0,
+            "explicit_in_other": 0,
+            "explicit_not_found": 0,
+            "quoted_total": 0,
+            "quoted_matched": 0,
+            "citation_mentioned": true
+          },
+          "O04": {
+            "explicit_total": 0,
+            "explicit_in_cited": 0,
+            "explicit_in_other": 0,
+            "explicit_not_found": 0,
+            "quoted_total": 1,
+            "quoted_matched": 0,
+            "citation_mentioned": true
+          },
+          "O05": {
+            "explicit_total": 0,
+            "explicit_in_cited": 0,
+            "explicit_in_other": 0,
+            "explicit_not_found": 0,
+            "quoted_total": 1,
+            "quoted_matched": 0,
+            "citation_mentioned": true
+          },
+          "O06": {
+            "explicit_total": 0,
+            "explicit_in_cited": 0,
+            "explicit_in_other": 0,
+            "explicit_not_found": 0,
+            "quoted_total": 0,
+            "quoted_matched": 0,
+            "citation_mentioned": true
+          },
+          "O07": {
+            "explicit_total": 0,
+            "explicit_in_cited": 0,
+            "explicit_in_other": 0,
+            "explicit_not_found": 0,
+            "quoted_total": 1,
+            "quoted_matched": 0,
+            "citation_mentioned": true
+          },
+          "O08": {
+            "explicit_total": 1,
+            "explicit_in_cited": 0,
+            "explicit_in_other": 0,
+            "explicit_not_found": 1,
+            "quoted_total": 0,
+            "quoted_matched": 0,
+            "citation_mentioned": true
+          },
+          "O09": {
+            "explicit_total": 0,
+            "explicit_in_cited": 0,
+            "explicit_in_other": 0,
+            "explicit_not_found": 0,
+            "quoted_total": 1,
+            "quoted_matched": 0,
+            "citation_mentioned": true
+          },
+          "O10": {
+            "explicit_total": 1,
+            "explicit_in_cited": 0,
+            "explicit_in_other": 0,
+            "explicit_not_found": 1,
+            "quoted_total": 0,
+            "quoted_matched": 0,
+            "citation_mentioned": true
+          },
+          "O11": {
+            "explicit_total": 0,
+            "explicit_in_cited": 0,
+            "explicit_in_other": 0,
+            "explicit_not_found": 0,
+            "quoted_total": 1,
+            "quoted_matched": 0,
+            "citation_mentioned": true
+          },
+          "O12": {
+            "explicit_total": 0,
+            "explicit_in_cited": 0,
+            "explicit_in_other": 0,
+            "explicit_not_found": 0,
+            "quoted_total": 1,
+            "quoted_matched": 0,
+            "citation_mentioned": true
+          },
+          "O13": {
+            "explicit_total": 0,
+            "explicit_in_cited": 0,
+            "explicit_in_other": 0,
+            "explicit_not_found": 0,
+            "quoted_total": 0,
+            "quoted_matched": 0,
+            "citation_mentioned": false
+          },
+          "O14": {
+            "explicit_total": 0,
+            "explicit_in_cited": 0,
+            "explicit_in_other": 0,
+            "explicit_not_found": 0,
+            "quoted_total": 0,
+            "quoted_matched": 0,
+            "citation_mentioned": false
+          },
+          "O15": {
+            "explicit_total": 1,
+            "explicit_in_cited": 0,
+            "explicit_in_other": 0,
+            "explicit_not_found": 1,
+            "quoted_total": 0,
+            "quoted_matched": 0,
+            "citation_mentioned": true
+          },
+          "O16": {
+            "explicit_total": 0,
+            "explicit_in_cited": 0,
+            "explicit_in_other": 0,
+            "explicit_not_found": 0,
+            "quoted_total": 3,
+            "quoted_matched": 0,
+            "citation_mentioned": true
+          },
+          "O17": {
+            "explicit_total": 1,
+            "explicit_in_cited": 0,
+            "explicit_in_other": 0,
+            "explicit_not_found": 1,
+            "quoted_total": 0,
+            "quoted_matched": 0,
+            "citation_mentioned": true
+          },
+          "O18": {
+            "explicit_total": 0,
+            "explicit_in_cited": 0,
+            "explicit_in_other": 0,
+            "explicit_not_found": 0,
+            "quoted_total": 0,
+            "quoted_matched": 0,
+            "citation_mentioned": true
+          },
+          "O19": {
+            "explicit_total": 0,
+            "explicit_in_cited": 0,
+            "explicit_in_other": 0,
+            "explicit_not_found": 0,
+            "quoted_total": 1,
+            "quoted_matched": 0,
+            "citation_mentioned": true
+          },
+          "O20": {
+            "explicit_total": 0,
+            "explicit_in_cited": 0,
+            "explicit_in_other": 0,
+            "explicit_not_found": 0,
+            "quoted_total": 1,
+            "quoted_matched": 0,
+            "citation_mentioned": true
+          },
+          "O21": {
+            "explicit_total": 0,
+            "explicit_in_cited": 0,
+            "explicit_in_other": 0,
+            "explicit_not_found": 0,
+            "quoted_total": 0,
+            "quoted_matched": 0,
+            "citation_mentioned": true
+          },
+          "O22": {
+            "explicit_total": 1,
+            "explicit_in_cited": 0,
+            "explicit_in_other": 0,
+            "explicit_not_found": 1,
+            "quoted_total": 0,
+            "quoted_matched": 0,
+            "citation_mentioned": true
+          },
+          "O23": {
+            "explicit_total": 1,
+            "explicit_in_cited": 0,
+            "explicit_in_other": 0,
+            "explicit_not_found": 1,
+            "quoted_total": 0,
+            "quoted_matched": 0,
+            "citation_mentioned": true
+          },
+          "O24": {
+            "explicit_total": 1,
+            "explicit_in_cited": 0,
+            "explicit_in_other": 0,
+            "explicit_not_found": 1,
+            "quoted_total": 0,
+            "quoted_matched": 0,
+            "citation_mentioned": true
+          },
+          "O25": {
+            "explicit_total": 1,
+            "explicit_in_cited": 0,
+            "explicit_in_other": 0,
+            "explicit_not_found": 1,
+            "quoted_total": 0,
+            "quoted_matched": 0,
+            "citation_mentioned": true
+          },
+          "O26": {
+            "explicit_total": 1,
+            "explicit_in_cited": 0,
+            "explicit_in_other": 0,
+            "explicit_not_found": 1,
+            "quoted_total": 0,
+            "quoted_matched": 0,
+            "citation_mentioned": true
+          },
+          "O27": {
+            "explicit_total": 1,
+            "explicit_in_cited": 0,
+            "explicit_in_other": 0,
+            "explicit_not_found": 1,
+            "quoted_total": 0,
+            "quoted_matched": 0,
+            "citation_mentioned": true
+          },
+          "O28": {
+            "explicit_total": 1,
+            "explicit_in_cited": 0,
+            "explicit_in_other": 0,
+            "explicit_not_found": 1,
+            "quoted_total": 0,
+            "quoted_matched": 0,
+            "citation_mentioned": true
+          },
+          "O29": {
+            "explicit_total": 1,
+            "explicit_in_cited": 0,
+            "explicit_in_other": 0,
+            "explicit_not_found": 1,
+            "quoted_total": 0,
+            "quoted_matched": 0,
+            "citation_mentioned": true
+          },
+          "O30": {
+            "explicit_total": 1,
+            "explicit_in_cited": 0,
+            "explicit_in_other": 0,
+            "explicit_not_found": 1,
+            "quoted_total": 0,
+            "quoted_matched": 0,
+            "citation_mentioned": true
+          }
+        }
+      }
+    }
+  },
+  "citation_audit": {
+    "base": {
+      "explicit": {},
+      "explicit_rows": [],
+      "quoted_spans": {
+        "total": 3,
+        "exact_in_cited": 0,
+        "exact_in_other": 0,
+        "not_found": 3,
+        "no_cited_title": 3
+      },
+      "per_row": {
+        "E001": {
+          "explicit_total": 0,
+          "explicit_in_cited": 0,
+          "explicit_in_other": 0,
+          "explicit_not_found": 0,
+          "quoted_total": 0,
+          "quoted_matched": 0,
+          "citation_mentioned": true
+        },
+        "E002": {
+          "explicit_total": 0,
+          "explicit_in_cited": 0,
+          "explicit_in_other": 0,
+          "explicit_not_found": 0,
+          "quoted_total": 1,
+          "quoted_matched": 0,
+          "citation_mentioned": true
+        },
+        "E003": {
+          "explicit_total": 0,
+          "explicit_in_cited": 0,
+          "explicit_in_other": 0,
+          "explicit_not_found": 0,
+          "quoted_total": 0,
+          "quoted_matched": 0,
+          "citation_mentioned": true
+        },
+        "E004": {
+          "explicit_total": 0,
+          "explicit_in_cited": 0,
+          "explicit_in_other": 0,
+          "explicit_not_found": 0,
+          "quoted_total": 0,
+          "quoted_matched": 0,
+          "citation_mentioned": true
+        },
+        "E005": {
+          "explicit_total": 0,
+          "explicit_in_cited": 0,
+          "explicit_in_other": 0,
+          "explicit_not_found": 0,
+          "quoted_total": 0,
+          "quoted_matched": 0,
+          "citation_mentioned": true
+        },
+        "E006": {
+          "explicit_total": 0,
+          "explicit_in_cited": 0,
+          "explicit_in_other": 0,
+          "explicit_not_found": 0,
+          "quoted_total": 0,
+          "quoted_matched": 0,
+          "citation_mentioned": true
+        },
+        "E007": {
+          "explicit_total": 0,
+          "explicit_in_cited": 0,
+          "explicit_in_other": 0,
+          "explicit_not_found": 0,
+          "quoted_total": 0,
+          "quoted_matched": 0,
+          "citation_mentioned": false
+        },
+        "E008": {
+          "explicit_total": 0,
+          "explicit_in_cited": 0,
+          "explicit_in_other": 0,
+          "explicit_not_found": 0,
+          "quoted_total": 0,
+          "quoted_matched": 0,
+          "citation_mentioned": false
+        },
+        "E009": {
+          "explicit_total": 0,
+          "explicit_in_cited": 0,
+          "explicit_in_other": 0,
+          "explicit_not_found": 0,
+          "quoted_total": 0,
+          "quoted_matched": 0,
+          "citation_mentioned": false
+        },
+        "E010": {
+          "explicit_total": 0,
+          "explicit_in_cited": 0,
+          "explicit_in_other": 0,
+          "explicit_not_found": 0,
+          "quoted_total": 0,
+          "quoted_matched": 0,
+          "citation_mentioned": false
+        },
+        "E011": {
+          "explicit_total": 0,
+          "explicit_in_cited": 0,
+          "explicit_in_other": 0,
+          "explicit_not_found": 0,
+          "quoted_total": 0,
+          "quoted_matched": 0,
+          "citation_mentioned": false
+        },
+        "E012": {
+          "explicit_total": 0,
+          "explicit_in_cited": 0,
+          "explicit_in_other": 0,
+          "explicit_not_found": 0,
+          "quoted_total": 0,
+          "quoted_matched": 0,
+          "citation_mentioned": false
+        },
+        "E013": {
+          "explicit_total": 0,
+          "explicit_in_cited": 0,
+          "explicit_in_other": 0,
+          "explicit_not_found": 0,
+          "quoted_total": 0,
+          "quoted_matched": 0,
+          "citation_mentioned": false
+        },
+        "E014": {
+          "explicit_total": 0,
+          "explicit_in_cited": 0,
+          "explicit_in_other": 0,
+          "explicit_not_found": 0,
+          "quoted_total": 0,
+          "quoted_matched": 0,
+          "citation_mentioned": false
+        },
+        "E015": {
+          "explicit_total": 0,
+          "explicit_in_cited": 0,
+          "explicit_in_other": 0,
+          "explicit_not_found": 0,
+          "quoted_total": 1,
+          "quoted_matched": 0,
+          "citation_mentioned": true
+        },
+        "E016": {
+          "explicit_total": 0,
+          "explicit_in_cited": 0,
+          "explicit_in_other": 0,
+          "explicit_not_found": 0,
+          "quoted_total": 0,
+          "quoted_matched": 0,
+          "citation_mentioned": false
+        },
+        "E017": {
+          "explicit_total": 0,
+          "explicit_in_cited": 0,
+          "explicit_in_other": 0,
+          "explicit_not_found": 0,
+          "quoted_total": 0,
+          "quoted_matched": 0,
+          "citation_mentioned": true
+        },
+        "E018": {
+          "explicit_total": 0,
+          "explicit_in_cited": 0,
+          "explicit_in_other": 0,
+          "explicit_not_found": 0,
+          "quoted_total": 0,
+          "quoted_matched": 0,
+          "citation_mentioned": false
+        },
+        "E019": {
+          "explicit_total": 0,
+          "explicit_in_cited": 0,
+          "explicit_in_other": 0,
+          "explicit_not_found": 0,
+          "quoted_total": 0,
+          "quoted_matched": 0,
+          "citation_mentioned": false
+        },
+        "E020": {
+          "explicit_total": 0,
+          "explicit_in_cited": 0,
+          "explicit_in_other": 0,
+          "explicit_not_found": 0,
+          "quoted_total": 0,
+          "quoted_matched": 0,
+          "citation_mentioned": false
+        },
+        "E021": {
+          "explicit_total": 0,
+          "explicit_in_cited": 0,
+          "explicit_in_other": 0,
+          "explicit_not_found": 0,
+          "quoted_total": 0,
+          "quoted_matched": 0,
+          "citation_mentioned": false
+        },
+        "E022": {
+          "explicit_total": 0,
+          "explicit_in_cited": 0,
+          "explicit_in_other": 0,
+          "explicit_not_found": 0,
+          "quoted_total": 1,
+          "quoted_matched": 0,
+          "citation_mentioned": true
+        },
+        "E023": {
+          "explicit_total": 0,
+          "explicit_in_cited": 0,
+          "explicit_in_other": 0,
+          "explicit_not_found": 0,
+          "quoted_total": 0,
+          "quoted_matched": 0,
+          "citation_mentioned": false
+        },
+        "E024": {
+          "explicit_total": 0,
+          "explicit_in_cited": 0,
+          "explicit_in_other": 0,
+          "explicit_not_found": 0,
+          "quoted_total": 0,
+          "quoted_matched": 0,
+          "citation_mentioned": false
+        },
+        "E025": {
+          "explicit_total": 0,
+          "explicit_in_cited": 0,
+          "explicit_in_other": 0,
+          "explicit_not_found": 0,
+          "quoted_total": 0,
+          "quoted_matched": 0,
+          "citation_mentioned": false
+        },
+        "E026": {
+          "explicit_total": 0,
+          "explicit_in_cited": 0,
+          "explicit_in_other": 0,
+          "explicit_not_found": 0,
+          "quoted_total": 0,
+          "quoted_matched": 0,
+          "citation_mentioned": false
+        },
+        "E027": {
+          "explicit_total": 0,
+          "explicit_in_cited": 0,
+          "explicit_in_other": 0,
+          "explicit_not_found": 0,
+          "quoted_total": 0,
+          "quoted_matched": 0,
+          "citation_mentioned": true
+        },
+        "E028": {
+          "explicit_total": 0,
+          "explicit_in_cited": 0,
+          "explicit_in_other": 0,
+          "explicit_not_found": 0,
+          "quoted_total": 0,
+          "quoted_matched": 0,
+          "citation_mentioned": false
+        },
+        "E029": {
+          "explicit_total": 0,
+          "explicit_in_cited": 0,
+          "explicit_in_other": 0,
+          "explicit_not_found": 0,
+          "quoted_total": 0,
+          "quoted_matched": 0,
+          "citation_mentioned": true
+        },
+        "E030": {
+          "explicit_total": 0,
+          "explicit_in_cited": 0,
+          "explicit_in_other": 0,
+          "explicit_not_found": 0,
+          "quoted_total": 0,
+          "quoted_matched": 0,
+          "citation_mentioned": false
+        },
+        "E031": {
+          "explicit_total": 0,
+          "explicit_in_cited": 0,
+          "explicit_in_other": 0,
+          "explicit_not_found": 0,
+          "quoted_total": 0,
+          "quoted_matched": 0,
+          "citation_mentioned": false
+        },
+        "E032": {
+          "explicit_total": 0,
+          "explicit_in_cited": 0,
+          "explicit_in_other": 0,
+          "explicit_not_found": 0,
+          "quoted_total": 0,
+          "quoted_matched": 0,
+          "citation_mentioned": false
+        },
+        "E033": {
+          "explicit_total": 0,
+          "explicit_in_cited": 0,
+          "explicit_in_other": 0,
+          "explicit_not_found": 0,
+          "quoted_total": 0,
+          "quoted_matched": 0,
+          "citation_mentioned": false
+        },
+        "E034": {
+          "explicit_total": 0,
+          "explicit_in_cited": 0,
+          "explicit_in_other": 0,
+          "explicit_not_found": 0,
+          "quoted_total": 0,
+          "quoted_matched": 0,
+          "citation_mentioned": false
+        },
+        "E035": {
+          "explicit_total": 0,
+          "explicit_in_cited": 0,
+          "explicit_in_other": 0,
+          "explicit_not_found": 0,
+          "quoted_total": 0,
+          "quoted_matched": 0,
+          "citation_mentioned": false
+        },
+        "E036": {
+          "explicit_total": 0,
+          "explicit_in_cited": 0,
+          "explicit_in_other": 0,
+          "explicit_not_found": 0,
+          "quoted_total": 0,
+          "quoted_matched": 0,
+          "citation_mentioned": false
+        },
+        "E037": {
+          "explicit_total": 0,
+          "explicit_in_cited": 0,
+          "explicit_in_other": 0,
+          "explicit_not_found": 0,
+          "quoted_total": 0,
+          "quoted_matched": 0,
+          "citation_mentioned": false
+        },
+        "E038": {
+          "explicit_total": 0,
+          "explicit_in_cited": 0,
+          "explicit_in_other": 0,
+          "explicit_not_found": 0,
+          "quoted_total": 0,
+          "quoted_matched": 0,
+          "citation_mentioned": false
+        },
+        "E039": {
+          "explicit_total": 0,
+          "explicit_in_cited": 0,
+          "explicit_in_other": 0,
+          "explicit_not_found": 0,
+          "quoted_total": 0,
+          "quoted_matched": 0,
+          "citation_mentioned": false
+        },
+        "E040": {
+          "explicit_total": 0,
+          "explicit_in_cited": 0,
+          "explicit_in_other": 0,
+          "explicit_not_found": 0,
+          "quoted_total": 0,
+          "quoted_matched": 0,
+          "citation_mentioned": false
+        },
+        "E041": {
+          "explicit_total": 0,
+          "explicit_in_cited": 0,
+          "explicit_in_other": 0,
+          "explicit_not_found": 0,
+          "quoted_total": 0,
+          "quoted_matched": 0,
+          "citation_mentioned": true
+        },
+        "E042": {
+          "explicit_total": 0,
+          "explicit_in_cited": 0,
+          "explicit_in_other": 0,
+          "explicit_not_found": 0,
+          "quoted_total": 0,
+          "quoted_matched": 0,
+          "citation_mentioned": true
+        },
+        "E043": {
+          "explicit_total": 0,
+          "explicit_in_cited": 0,
+          "explicit_in_other": 0,
+          "explicit_not_found": 0,
+          "quoted_total": 0,
+          "quoted_matched": 0,
+          "citation_mentioned": true
+        },
+        "E044": {
+          "explicit_total": 0,
+          "explicit_in_cited": 0,
+          "explicit_in_other": 0,
+          "explicit_not_found": 0,
+          "quoted_total": 0,
+          "quoted_matched": 0,
+          "citation_mentioned": true
+        },
+        "E045": {
+          "explicit_total": 0,
+          "explicit_in_cited": 0,
+          "explicit_in_other": 0,
+          "explicit_not_found": 0,
+          "quoted_total": 0,
+          "quoted_matched": 0,
+          "citation_mentioned": false
+        },
+        "E046": {
+          "explicit_total": 0,
+          "explicit_in_cited": 0,
+          "explicit_in_other": 0,
+          "explicit_not_found": 0,
+          "quoted_total": 0,
+          "quoted_matched": 0,
+          "citation_mentioned": true
+        },
+        "E047": {
+          "explicit_total": 0,
+          "explicit_in_cited": 0,
+          "explicit_in_other": 0,
+          "explicit_not_found": 0,
+          "quoted_total": 0,
+          "quoted_matched": 0,
+          "citation_mentioned": false
+        },
+        "E048": {
+          "explicit_total": 0,
+          "explicit_in_cited": 0,
+          "explicit_in_other": 0,
+          "explicit_not_found": 0,
+          "quoted_total": 0,
+          "quoted_matched": 0,
+          "citation_mentioned": false
+        },
+        "E049": {
+          "explicit_total": 0,
+          "explicit_in_cited": 0,
+          "explicit_in_other": 0,
+          "explicit_not_found": 0,
+          "quoted_total": 0,
+          "quoted_matched": 0,
+          "citation_mentioned": true
+        },
+        "E050": {
+          "explicit_total": 0,
+          "explicit_in_cited": 0,
+          "explicit_in_other": 0,
+          "explicit_not_found": 0,
+          "quoted_total": 0,
+          "quoted_matched": 0,
+          "citation_mentioned": true
+        },
+        "E051": {
+          "explicit_total": 0,
+          "explicit_in_cited": 0,
+          "explicit_in_other": 0,
+          "explicit_not_found": 0,
+          "quoted_total": 0,
+          "quoted_matched": 0,
+          "citation_mentioned": false
+        },
+        "E052": {
+          "explicit_total": 0,
+          "explicit_in_cited": 0,
+          "explicit_in_other": 0,
+          "explicit_not_found": 0,
+          "quoted_total": 0,
+          "quoted_matched": 0,
+          "citation_mentioned": true
+        }
+      }
+    },
+    "qlora": {
+      "explicit": {
+        "total": 17,
+        "exact_in_cited": 0,
+        "exact_in_other": 0,
+        "not_found": 17
+      },
+      "explicit_rows": [
+        {
+          "id": "E001",
+          "cited_work": "T1911",
+          "title": "摩訶止觀",
+          "text": "《大般涅槃經》云：「眾生悉有佛性」，此是教門；今明「一切眾生皆有法性」，此是行門。",
+          "length": 41,
+          "exact_in_cited": false,
+          "exact_in_other": false,
+          "not_found": true,
+          "prefix_match_chars": 5,
+          "prefix_fraction": 0.122
+        },
+        {
+          "id": "E002",
+          "cited_work": "T1509",
+          "title": "大智度論",
+          "text": "復次，有人言：「如來無所著等正覺，為",
+          "length": 18,
+          "exact_in_cited": false,
+          "exact_in_other": false,
+          "not_found": true,
+          "prefix_match_chars": 8,
+          "prefix_fraction": 0.444
+        },
+        {
+          "id": "E003",
+          "cited_work": "T1509",
+          "title": "大智度論",
+          "text": "過飽則心神昏昧；過少則身羸力弱。",
+          "length": 16,
+          "exact_in_cited": false,
+          "exact_in_other": false,
+          "not_found": true,
+          "prefix_match_chars": 2,
+          "prefix_fraction": 0.125
+        },
+        {
+          "id": "E004",
+          "cited_work": "T1509",
+          "title": "大智度論",
+          "text": "善知識者，所謂外護善知識、同行善知識、教授善知識、成果善知識。",
+          "length": 31,
+          "exact_in_cited": false,
+          "exact_in_other": false,
+          "not_found": true,
+          "prefix_match_chars": 7,
+          "prefix_fraction": 0.226
+        },
+        {
+          "id": "E005",
+          "cited_work": "T1509",
+          "title": "大智度論",
+          "text": "如《法華經》中說：「佛以方便力故，為聲聞說四諦、辟支佛道，為菩薩說六波羅蜜；若人但聞是語，不解其意，是名為失。",
+          "length": 55,
+          "exact_in_cited": false,
+          "exact_in_other": false,
+          "not_found": true,
+          "prefix_match_chars": 11,
+          "prefix_fraction": 0.2
+        },
+        {
+          "id": "E006",
+          "cited_work": "T1911",
+          "title": "摩訶止觀",
+          "text": "《大智度論》云：「布施能破慳貪，故名檀波�",
+          "length": 21,
+          "exact_in_cited": false,
+          "exact_in_other": false,
+          "not_found": true,
+          "prefix_match_chars": 9,
+          "prefix_fraction": 0.429
+        },
+        {
+          "id": "E013",
+          "cited_work": "T1509",
+          "title": "大智度論",
+          "text": "復次，若菩薩摩訶薩行般若波羅蜜時，知一切法皆不可得，無有堅固，亦無所住，是名為「堅」。",
+          "length": 43,
+          "exact_in_cited": false,
+          "exact_in_other": false,
+          "not_found": true,
+          "prefix_match_chars": 17,
+          "prefix_fraction": 0.395
+        },
+        {
+          "id": "E020",
+          "cited_work": "T1509",
+          "title": "大智度論",
+          "text": "若菩薩摩訶薩見是事已，心不驚、不怖、不畏，當作是念：『我今應當學般若波羅蜜，亦當教人令�",
+          "length": 44,
+          "exact_in_cited": false,
+          "exact_in_other": false,
+          "not_found": true,
+          "prefix_match_chars": 7,
+          "prefix_fraction": 0.159
+        },
+        {
+          "id": "E024",
+          "cited_work": "T0262",
+          "title": "妙法蓮華經",
+          "text": "若見無量百千萬億眾生，受諸苦惱，聞如是等十方世界中，諸佛所說，悉能受持；又能誦念，思惟觀察，隨順修行，皆得善利。",
+          "length": 56,
+          "exact_in_cited": false,
+          "exact_in_other": false,
+          "not_found": true,
+          "prefix_match_chars": 4,
+          "prefix_fraction": 0.071
+        },
+        {
+          "id": "E029",
+          "cited_work": "T1509",
+          "title": "大智度論",
+          "text": "若有人言：「是法不應作，是法不應說；是法不應行，是法不應住。",
+          "length": 30,
+          "exact_in_cited": false,
+          "exact_in_other": false,
+          "not_found": true,
+          "prefix_match_chars": 9,
+          "prefix_fraction": 0.3
+        },
+        {
+          "id": "E032",
+          "cited_work": "T0262",
+          "title": "妙法蓮華經",
+          "text": "若見無量百千萬億眾生，受諸苦惱，聞是深經，不受、不讀、不解其義，不能為人分別說之，則為自欺亦欺於佛。",
+          "length": 50,
+          "exact_in_cited": false,
+          "exact_in_other": false,
+          "not_found": true,
+          "prefix_match_chars": 4,
+          "prefix_fraction": 0.08
+        },
+        {
+          "id": "E036",
+          "cited_work": "T1915",
+          "title": "修習止觀坐禪法要",
+          "text": "若行者欲得一切佛法，先持淨戒勤求諸禪智慧；若不持戒而修定慧，無有是處。",
+          "length": 35,
+          "exact_in_cited": false,
+          "exact_in_other": false,
+          "not_found": true,
+          "prefix_match_chars": 3,
+          "prefix_fraction": 0.086
+        },
+        {
+          "id": "E041",
+          "cited_work": "T1509",
+          "title": "大智度論",
+          "text": "如《大般涅槃經》說：「依法不依人」。",
+          "length": 18,
+          "exact_in_cited": false,
+          "exact_in_other": false,
+          "not_found": true,
+          "prefix_match_chars": 3,
+          "prefix_fraction": 0.167
+        },
+        {
+          "id": "E044",
+          "cited_work": "T1509",
+          "title": "大智度論",
+          "text": "《法華經》云「以方便力故，於一佛乘分別說三」；《四教義》明五種方便：善巧方便",
+          "length": 38,
+          "exact_in_cited": false,
+          "exact_in_other": false,
+          "not_found": true,
+          "prefix_match_chars": 7,
+          "prefix_fraction": 0.184
+        },
+        {
+          "id": "E047",
+          "cited_work": "T1509",
+          "title": "大智度論",
+          "text": "復次，《楞伽經》中說八部經，何以故但取此八部經中一品為證？",
+          "length": 29,
+          "exact_in_cited": false,
+          "exact_in_other": false,
+          "not_found": true,
+          "prefix_match_chars": 4,
+          "prefix_fraction": 0.138
+        },
+        {
+          "id": "E049",
+          "cited_work": "T1911",
+          "title": "摩訶止觀",
+          "text": "若依《大智度論》，佛說「菩薩應作是念：『我當勤精進，如救頭然；如救頭燃，如救頭然。』",
+          "length": 42,
+          "exact_in_cited": false,
+          "exact_in_other": false,
+          "not_found": true,
+          "prefix_match_chars": 3,
+          "prefix_fraction": 0.071
+        },
+        {
+          "id": "E052",
+          "cited_work": "T0262",
+          "title": "妙法蓮華經",
+          "text": "若復有人受持、讀誦、解說、書寫是法華經者，當知是人則見釋迦牟尼佛，如阿難等，亦見多寶如來塔，恭敬供養；又見多劫以前諸分身菩薩，亦",
+          "length": 64,
+          "exact_in_cited": false,
+          "exact_in_other": false,
+          "not_found": true,
+          "prefix_match_chars": 15,
+          "prefix_fraction": 0.234
+        }
+      ],
+      "quoted_spans": {
+        "total": 17,
+        "exact_in_cited": 0,
+        "exact_in_other": 1,
+        "not_found": 16,
+        "no_cited_title": 1
+      },
+      "per_row": {
+        "E001": {
+          "explicit_total": 1,
+          "explicit_in_cited": 0,
+          "explicit_in_other": 0,
+          "explicit_not_found": 1,
+          "quoted_total": 1,
+          "quoted_matched": 0,
+          "citation_mentioned": true
+        },
+        "E002": {
+          "explicit_total": 1,
+          "explicit_in_cited": 0,
+          "explicit_in_other": 0,
+          "explicit_not_found": 1,
+          "quoted_total": 2,
+          "quoted_matched": 1,
+          "citation_mentioned": true
+        },
+        "E003": {
+          "explicit_total": 1,
+          "explicit_in_cited": 0,
+          "explicit_in_other": 0,
+          "explicit_not_found": 1,
+          "quoted_total": 0,
+          "quoted_matched": 0,
+          "citation_mentioned": true
+        },
+        "E004": {
+          "explicit_total": 1,
+          "explicit_in_cited": 0,
+          "explicit_in_other": 0,
+          "explicit_not_found": 1,
+          "quoted_total": 0,
+          "quoted_matched": 0,
+          "citation_mentioned": true
+        },
+        "E005": {
+          "explicit_total": 1,
+          "explicit_in_cited": 0,
+          "explicit_in_other": 0,
+          "explicit_not_found": 1,
+          "quoted_total": 0,
+          "quoted_matched": 0,
+          "citation_mentioned": true
+        },
+        "E006": {
+          "explicit_total": 1,
+          "explicit_in_cited": 0,
+          "explicit_in_other": 0,
+          "explicit_not_found": 1,
+          "quoted_total": 0,
+          "quoted_matched": 0,
+          "citation_mentioned": true
+        },
+        "E007": {
+          "explicit_total": 0,
+          "explicit_in_cited": 0,
+          "explicit_in_other": 0,
+          "explicit_not_found": 0,
+          "quoted_total": 0,
+          "quoted_matched": 0,
+          "citation_mentioned": false
+        },
+        "E008": {
+          "explicit_total": 0,
+          "explicit_in_cited": 0,
+          "explicit_in_other": 0,
+          "explicit_not_found": 0,
+          "quoted_total": 1,
+          "quoted_matched": 0,
+          "citation_mentioned": true
+        },
+        "E009": {
+          "explicit_total": 0,
+          "explicit_in_cited": 0,
+          "explicit_in_other": 0,
+          "explicit_not_found": 0,
+          "quoted_total": 0,
+          "quoted_matched": 0,
+          "citation_mentioned": false
+        },
+        "E010": {
+          "explicit_total": 0,
+          "explicit_in_cited": 0,
+          "explicit_in_other": 0,
+          "explicit_not_found": 0,
+          "quoted_total": 0,
+          "quoted_matched": 0,
+          "citation_mentioned": false
+        },
+        "E011": {
+          "explicit_total": 0,
+          "explicit_in_cited": 0,
+          "explicit_in_other": 0,
+          "explicit_not_found": 0,
+          "quoted_total": 1,
+          "quoted_matched": 0,
+          "citation_mentioned": true
+        },
+        "E012": {
+          "explicit_total": 0,
+          "explicit_in_cited": 0,
+          "explicit_in_other": 0,
+          "explicit_not_found": 0,
+          "quoted_total": 1,
+          "quoted_matched": 0,
+          "citation_mentioned": true
+        },
+        "E013": {
+          "explicit_total": 1,
+          "explicit_in_cited": 0,
+          "explicit_in_other": 0,
+          "explicit_not_found": 1,
+          "quoted_total": 0,
+          "quoted_matched": 0,
+          "citation_mentioned": true
+        },
+        "E014": {
+          "explicit_total": 0,
+          "explicit_in_cited": 0,
+          "explicit_in_other": 0,
+          "explicit_not_found": 0,
+          "quoted_total": 0,
+          "quoted_matched": 0,
+          "citation_mentioned": true
+        },
+        "E015": {
+          "explicit_total": 0,
+          "explicit_in_cited": 0,
+          "explicit_in_other": 0,
+          "explicit_not_found": 0,
+          "quoted_total": 0,
+          "quoted_matched": 0,
+          "citation_mentioned": false
+        },
+        "E016": {
+          "explicit_total": 0,
+          "explicit_in_cited": 0,
+          "explicit_in_other": 0,
+          "explicit_not_found": 0,
+          "quoted_total": 0,
+          "quoted_matched": 0,
+          "citation_mentioned": true
+        },
+        "E017": {
+          "explicit_total": 0,
+          "explicit_in_cited": 0,
+          "explicit_in_other": 0,
+          "explicit_not_found": 0,
+          "quoted_total": 0,
+          "quoted_matched": 0,
+          "citation_mentioned": true
+        },
+        "E018": {
+          "explicit_total": 0,
+          "explicit_in_cited": 0,
+          "explicit_in_other": 0,
+          "explicit_not_found": 0,
+          "quoted_total": 1,
+          "quoted_matched": 0,
+          "citation_mentioned": true
+        },
+        "E019": {
+          "explicit_total": 0,
+          "explicit_in_cited": 0,
+          "explicit_in_other": 0,
+          "explicit_not_found": 0,
+          "quoted_total": 0,
+          "quoted_matched": 0,
+          "citation_mentioned": false
+        },
+        "E020": {
+          "explicit_total": 1,
+          "explicit_in_cited": 0,
+          "explicit_in_other": 0,
+          "explicit_not_found": 1,
+          "quoted_total": 0,
+          "quoted_matched": 0,
+          "citation_mentioned": true
+        },
+        "E021": {
+          "explicit_total": 0,
+          "explicit_in_cited": 0,
+          "explicit_in_other": 0,
+          "explicit_not_found": 0,
+          "quoted_total": 0,
+          "quoted_matched": 0,
+          "citation_mentioned": false
+        },
+        "E022": {
+          "explicit_total": 0,
+          "explicit_in_cited": 0,
+          "explicit_in_other": 0,
+          "explicit_not_found": 0,
+          "quoted_total": 1,
+          "quoted_matched": 0,
+          "citation_mentioned": true
+        },
+        "E023": {
+          "explicit_total": 0,
+          "explicit_in_cited": 0,
+          "explicit_in_other": 0,
+          "explicit_not_found": 0,
+          "quoted_total": 0,
+          "quoted_matched": 0,
+          "citation_mentioned": false
+        },
+        "E024": {
+          "explicit_total": 1,
+          "explicit_in_cited": 0,
+          "explicit_in_other": 0,
+          "explicit_not_found": 1,
+          "quoted_total": 0,
+          "quoted_matched": 0,
+          "citation_mentioned": true
+        },
+        "E025": {
+          "explicit_total": 0,
+          "explicit_in_cited": 0,
+          "explicit_in_other": 0,
+          "explicit_not_found": 0,
+          "quoted_total": 0,
+          "quoted_matched": 0,
+          "citation_mentioned": false
+        },
+        "E026": {
+          "explicit_total": 0,
+          "explicit_in_cited": 0,
+          "explicit_in_other": 0,
+          "explicit_not_found": 0,
+          "quoted_total": 0,
+          "quoted_matched": 0,
+          "citation_mentioned": false
+        },
+        "E027": {
+          "explicit_total": 0,
+          "explicit_in_cited": 0,
+          "explicit_in_other": 0,
+          "explicit_not_found": 0,
+          "quoted_total": 0,
+          "quoted_matched": 0,
+          "citation_mentioned": false
+        },
+        "E028": {
+          "explicit_total": 0,
+          "explicit_in_cited": 0,
+          "explicit_in_other": 0,
+          "explicit_not_found": 0,
+          "quoted_total": 1,
+          "quoted_matched": 0,
+          "citation_mentioned": true
+        },
+        "E029": {
+          "explicit_total": 1,
+          "explicit_in_cited": 0,
+          "explicit_in_other": 0,
+          "explicit_not_found": 1,
+          "quoted_total": 0,
+          "quoted_matched": 0,
+          "citation_mentioned": true
+        },
+        "E030": {
+          "explicit_total": 0,
+          "explicit_in_cited": 0,
+          "explicit_in_other": 0,
+          "explicit_not_found": 0,
+          "quoted_total": 0,
+          "quoted_matched": 0,
+          "citation_mentioned": true
+        },
+        "E031": {
+          "explicit_total": 0,
+          "explicit_in_cited": 0,
+          "explicit_in_other": 0,
+          "explicit_not_found": 0,
+          "quoted_total": 0,
+          "quoted_matched": 0,
+          "citation_mentioned": true
+        },
+        "E032": {
+          "explicit_total": 1,
+          "explicit_in_cited": 0,
+          "explicit_in_other": 0,
+          "explicit_not_found": 1,
+          "quoted_total": 0,
+          "quoted_matched": 0,
+          "citation_mentioned": true
+        },
+        "E033": {
+          "explicit_total": 0,
+          "explicit_in_cited": 0,
+          "explicit_in_other": 0,
+          "explicit_not_found": 0,
+          "quoted_total": 0,
+          "quoted_matched": 0,
+          "citation_mentioned": true
+        },
+        "E034": {
+          "explicit_total": 0,
+          "explicit_in_cited": 0,
+          "explicit_in_other": 0,
+          "explicit_not_found": 0,
+          "quoted_total": 0,
+          "quoted_matched": 0,
+          "citation_mentioned": false
+        },
+        "E035": {
+          "explicit_total": 0,
+          "explicit_in_cited": 0,
+          "explicit_in_other": 0,
+          "explicit_not_found": 0,
+          "quoted_total": 0,
+          "quoted_matched": 0,
+          "citation_mentioned": false
+        },
+        "E036": {
+          "explicit_total": 1,
+          "explicit_in_cited": 0,
+          "explicit_in_other": 0,
+          "explicit_not_found": 1,
+          "quoted_total": 0,
+          "quoted_matched": 0,
+          "citation_mentioned": true
+        },
+        "E037": {
+          "explicit_total": 0,
+          "explicit_in_cited": 0,
+          "explicit_in_other": 0,
+          "explicit_not_found": 0,
+          "quoted_total": 0,
+          "quoted_matched": 0,
+          "citation_mentioned": false
+        },
+        "E038": {
+          "explicit_total": 0,
+          "explicit_in_cited": 0,
+          "explicit_in_other": 0,
+          "explicit_not_found": 0,
+          "quoted_total": 1,
+          "quoted_matched": 0,
+          "citation_mentioned": true
+        },
+        "E039": {
+          "explicit_total": 0,
+          "explicit_in_cited": 0,
+          "explicit_in_other": 0,
+          "explicit_not_found": 0,
+          "quoted_total": 0,
+          "quoted_matched": 0,
+          "citation_mentioned": true
+        },
+        "E040": {
+          "explicit_total": 0,
+          "explicit_in_cited": 0,
+          "explicit_in_other": 0,
+          "explicit_not_found": 0,
+          "quoted_total": 1,
+          "quoted_matched": 0,
+          "citation_mentioned": true
+        },
+        "E041": {
+          "explicit_total": 1,
+          "explicit_in_cited": 0,
+          "explicit_in_other": 0,
+          "explicit_not_found": 1,
+          "quoted_total": 0,
+          "quoted_matched": 0,
+          "citation_mentioned": true
+        },
+        "E042": {
+          "explicit_total": 0,
+          "explicit_in_cited": 0,
+          "explicit_in_other": 0,
+          "explicit_not_found": 0,
+          "quoted_total": 0,
+          "quoted_matched": 0,
+          "citation_mentioned": true
+        },
+        "E043": {
+          "explicit_total": 0,
+          "explicit_in_cited": 0,
+          "explicit_in_other": 0,
+          "explicit_not_found": 0,
+          "quoted_total": 0,
+          "quoted_matched": 0,
+          "citation_mentioned": true
+        },
+        "E044": {
+          "explicit_total": 1,
+          "explicit_in_cited": 0,
+          "explicit_in_other": 0,
+          "explicit_not_found": 1,
+          "quoted_total": 1,
+          "quoted_matched": 0,
+          "citation_mentioned": true
+        },
+        "E045": {
+          "explicit_total": 0,
+          "explicit_in_cited": 0,
+          "explicit_in_other": 0,
+          "explicit_not_found": 0,
+          "quoted_total": 0,
+          "quoted_matched": 0,
+          "citation_mentioned": true
+        },
+        "E046": {
+          "explicit_total": 0,
+          "explicit_in_cited": 0,
+          "explicit_in_other": 0,
+          "explicit_not_found": 0,
+          "quoted_total": 1,
+          "quoted_matched": 0,
+          "citation_mentioned": true
+        },
+        "E047": {
+          "explicit_total": 1,
+          "explicit_in_cited": 0,
+          "explicit_in_other": 0,
+          "explicit_not_found": 1,
+          "quoted_total": 0,
+          "quoted_matched": 0,
+          "citation_mentioned": true
+        },
+        "E048": {
+          "explicit_total": 0,
+          "explicit_in_cited": 0,
+          "explicit_in_other": 0,
+          "explicit_not_found": 0,
+          "quoted_total": 1,
+          "quoted_matched": 0,
+          "citation_mentioned": true
+        },
+        "E049": {
+          "explicit_total": 1,
+          "explicit_in_cited": 0,
+          "explicit_in_other": 0,
+          "explicit_not_found": 1,
+          "quoted_total": 1,
+          "quoted_matched": 0,
+          "citation_mentioned": true
+        },
+        "E050": {
+          "explicit_total": 0,
+          "explicit_in_cited": 0,
+          "explicit_in_other": 0,
+          "explicit_not_found": 0,
+          "quoted_total": 1,
+          "quoted_matched": 0,
+          "citation_mentioned": true
+        },
+        "E051": {
+          "explicit_total": 0,
+          "explicit_in_cited": 0,
+          "explicit_in_other": 0,
+          "explicit_not_found": 0,
+          "quoted_total": 1,
+          "quoted_matched": 0,
+          "citation_mentioned": true
+        },
+        "E052": {
+          "explicit_total": 1,
+          "explicit_in_cited": 0,
+          "explicit_in_other": 0,
+          "explicit_not_found": 1,
+          "quoted_total": 0,
+          "quoted_matched": 0,
+          "citation_mentioned": true
+        }
+      }
+    }
+  }
+}

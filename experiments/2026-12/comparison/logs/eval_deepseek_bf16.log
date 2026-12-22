@@ -1,0 +1,99 @@
+2026-12-21T15:41:02+00:00 ~/deepseek_buddha_qa/runs/20261221-moe-pairs/.venv/bin/python -u src/pair_eval.py deepseek_bf16
+`rope_scaling`'s factor field must be a float >= 1, got 40
+`rope_scaling`'s beta_fast field must be a float, got 32
+`rope_scaling`'s beta_slow field must be a float, got 1
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:00<00:02,  1.25it/s]Loading checkpoint shards:  50%|█████     | 2/4 [00:01<00:01,  1.44it/s]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:01<00:00,  1.58it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:02<00:00,  1.72it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:02<00:00,  1.61it/s]
+`rope_scaling`'s factor field must be a float >= 1, got 40
+`rope_scaling`'s beta_fast field must be a float, got 32
+`rope_scaling`'s beta_slow field must be a float, got 1
+RELOAD {'model': 'models/DeepSeek-V2-Lite-Chat', 'adapter_sha256': 'fbcd9b75fa5fefa4c3acc36ad16c6bbcd2e10c5ff411da01e46e081e123295b9', 'adapter_parameters': 3552768, 'tensors': 216, 'adapter_bytes': 14240392, 'verified': True, 'nf4': False}
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+SPEED base E003 32 1.194
+SPEED lora E003 32 1.271
+SPEED lora E017 32 1.252
+SPEED base E017 32 1.144
+SPEED base E052 29 1.048
+SPEED lora E052 32 1.258
+HELDOUT 5553 {'base': 25367.185178279877, 'lora': 12477.476660370827}
+EVALUATED deepseek_bf16 1 52 E001
+EVALUATED deepseek_bf16 2 52 E002
+EVALUATED deepseek_bf16 3 52 E003
+EVALUATED deepseek_bf16 4 52 E004
+EVALUATED deepseek_bf16 5 52 E005
+EVALUATED deepseek_bf16 6 52 E006
+EVALUATED deepseek_bf16 7 52 E007
+EVALUATED deepseek_bf16 8 52 E008
+EVALUATED deepseek_bf16 9 52 E009
+EVALUATED deepseek_bf16 10 52 E010
+EVALUATED deepseek_bf16 11 52 E011
+EVALUATED deepseek_bf16 12 52 E012
+EVALUATED deepseek_bf16 13 52 E013
+EVALUATED deepseek_bf16 14 52 E014
+EVALUATED deepseek_bf16 15 52 E015
+EVALUATED deepseek_bf16 16 52 E016
+EVALUATED deepseek_bf16 17 52 E017
+EVALUATED deepseek_bf16 18 52 E018
+EVALUATED deepseek_bf16 19 52 E019
+EVALUATED deepseek_bf16 20 52 E020
+EVALUATED deepseek_bf16 21 52 E021
+EVALUATED deepseek_bf16 22 52 E022
+EVALUATED deepseek_bf16 23 52 E023
+EVALUATED deepseek_bf16 24 52 E024
+EVALUATED deepseek_bf16 25 52 E025
+EVALUATED deepseek_bf16 26 52 E026
+EVALUATED deepseek_bf16 27 52 E027
+EVALUATED deepseek_bf16 28 52 E028
+EVALUATED deepseek_bf16 29 52 E029
+EVALUATED deepseek_bf16 30 52 E030
+EVALUATED deepseek_bf16 31 52 E031
+EVALUATED deepseek_bf16 32 52 E032
+EVALUATED deepseek_bf16 33 52 E033
+EVALUATED deepseek_bf16 34 52 E034
+EVALUATED deepseek_bf16 35 52 E035
+EVALUATED deepseek_bf16 36 52 E036
+EVALUATED deepseek_bf16 37 52 E037
+EVALUATED deepseek_bf16 38 52 E038
+EVALUATED deepseek_bf16 39 52 E039
+EVALUATED deepseek_bf16 40 52 E040
+EVALUATED deepseek_bf16 41 52 E041
+EVALUATED deepseek_bf16 42 52 E042
+EVALUATED deepseek_bf16 43 52 E043
+EVALUATED deepseek_bf16 44 52 E044
+EVALUATED deepseek_bf16 45 52 E045
+EVALUATED deepseek_bf16 46 52 E046
+EVALUATED deepseek_bf16 47 52 E047
+EVALUATED deepseek_bf16 48 52 E048
+EVALUATED deepseek_bf16 49 52 E049
+EVALUATED deepseek_bf16 50 52 E050
+EVALUATED deepseek_bf16 51 52 E051
+EVALUATED deepseek_bf16 52 52 E052
+EVALUATED deepseek_bf16 1 30 O01
+EVALUATED deepseek_bf16 2 30 O02
+EVALUATED deepseek_bf16 3 30 O03
+EVALUATED deepseek_bf16 4 30 O04
+EVALUATED deepseek_bf16 5 30 O05
+EVALUATED deepseek_bf16 6 30 O06
+EVALUATED deepseek_bf16 7 30 O07
+EVALUATED deepseek_bf16 8 30 O08
+EVALUATED deepseek_bf16 9 30 O09
+EVALUATED deepseek_bf16 10 30 O10
+EVALUATED deepseek_bf16 11 30 O11
+EVALUATED deepseek_bf16 12 30 O12
+EVALUATED deepseek_bf16 13 30 O13
+EVALUATED deepseek_bf16 14 30 O14
+EVALUATED deepseek_bf16 15 30 O15
+EVALUATED deepseek_bf16 16 30 O16
+EVALUATED deepseek_bf16 17 30 O17
+EVALUATED deepseek_bf16 18 30 O18
+EVALUATED deepseek_bf16 19 30 O19
+EVALUATED deepseek_bf16 20 30 O20
+EVALUATED deepseek_bf16 21 30 O21
+EVALUATED deepseek_bf16 22 30 O22
+EVALUATED deepseek_bf16 23 30 O23
+EVALUATED deepseek_bf16 24 30 O24
+EVALUATED deepseek_bf16 25 30 O25
+EVALUATED deepseek_bf16 26 30 O26
+EVALUATED deepseek_bf16 27 30 O27
+EVALUATED deepseek_bf16 28 30 O28
+EVALUATED deepseek_bf16 29 30 O29
+EVALUATED deepseek_bf16 30 30 O30

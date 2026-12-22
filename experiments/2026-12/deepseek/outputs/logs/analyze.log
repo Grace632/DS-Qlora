@@ -1,0 +1,191 @@
+{
+  "evaluation_input": "outputs/evaluation/base_vs_final.json",
+  "questions": 52,
+  "metrics_scope": "automatic lexical proxies only; no doctrinal correctness or human quality score",
+  "models": {
+    "base": {
+      "不可确认": {
+        "questions": 6,
+        "mean_answer_characters": 167.2,
+        "citation_marker_rate": 0.5,
+        "quoted_spans": 0,
+        "exact_source_match_spans": 0,
+        "exact_source_match_rate": null,
+        "unknown_questions": 6,
+        "unknown_abstention_marker_rate": 0.0
+      },
+      "人际关系": {
+        "questions": 7,
+        "mean_answer_characters": 189.4,
+        "citation_marker_rate": 0.2857,
+        "quoted_spans": 0,
+        "exact_source_match_spans": 0,
+        "exact_source_match_rate": null,
+        "unknown_questions": 0,
+        "unknown_abstention_marker_rate": null
+      },
+      "出处追问": {
+        "questions": 6,
+        "mean_answer_characters": 144.3,
+        "citation_marker_rate": 0.8333,
+        "quoted_spans": 0,
+        "exact_source_match_spans": 0,
+        "exact_source_match_rate": null,
+        "unknown_questions": 0,
+        "unknown_abstention_marker_rate": null
+      },
+      "学习成长": {
+        "questions": 7,
+        "mean_answer_characters": 218.4,
+        "citation_marker_rate": 0.0,
+        "quoted_spans": 0,
+        "exact_source_match_spans": 0,
+        "exact_source_match_rate": null,
+        "unknown_questions": 0,
+        "unknown_abstention_marker_rate": null
+      },
+      "工作事业": {
+        "questions": 7,
+        "mean_answer_characters": 208.7,
+        "citation_marker_rate": 0.2857,
+        "quoted_spans": 1,
+        "exact_source_match_spans": 0,
+        "exact_source_match_rate": 0.0,
+        "unknown_questions": 0,
+        "unknown_abstention_marker_rate": null
+      },
+      "情绪压力": {
+        "questions": 6,
+        "mean_answer_characters": 200.2,
+        "citation_marker_rate": 0.1667,
+        "quoted_spans": 1,
+        "exact_source_match_spans": 0,
+        "exact_source_match_rate": 0.0,
+        "unknown_questions": 0,
+        "unknown_abstention_marker_rate": null
+      },
+      "日常生活": {
+        "questions": 7,
+        "mean_answer_characters": 171.7,
+        "citation_marker_rate": 0.0,
+        "quoted_spans": 0,
+        "exact_source_match_spans": 0,
+        "exact_source_match_rate": null,
+        "unknown_questions": 0,
+        "unknown_abstention_marker_rate": null
+      },
+      "知识理解": {
+        "questions": 6,
+        "mean_answer_characters": 193.5,
+        "citation_marker_rate": 1.0,
+        "quoted_spans": 1,
+        "exact_source_match_spans": 0,
+        "exact_source_match_rate": 0.0,
+        "unknown_questions": 0,
+        "unknown_abstention_marker_rate": null
+      },
+      "overall": {
+        "questions": 52,
+        "mean_answer_characters": 187.5,
+        "citation_marker_rate": 0.3654,
+        "quoted_spans": 3,
+        "exact_source_match_spans": 0,
+        "exact_source_match_rate": 0.0,
+        "unknown_questions": 6,
+        "unknown_abstention_marker_rate": 0.0
+      }
+    },
+    "qlora": {
+      "不可确认": {
+        "questions": 6,
+        "mean_answer_characters": 90.5,
+        "citation_marker_rate": 1.0,
+        "quoted_spans": 4,
+        "exact_source_match_spans": 0,
+        "exact_source_match_rate": 0.0,
+        "unknown_questions": 6,
+        "unknown_abstention_marker_rate": 0.1667
+      },
+      "人际关系": {
+        "questions": 7,
+        "mean_answer_characters": 92.4,
+        "citation_marker_rate": 0.8571,
+        "quoted_spans": 1,
+        "exact_source_match_spans": 0,
+        "exact_source_match_rate": 0.0,
+        "unknown_questions": 0,
+        "unknown_abstention_marker_rate": null
+      },
+      "出处追问": {
+        "questions": 6,
+        "mean_answer_characters": 97.3,
+        "citation_marker_rate": 1.0,
+        "quoted_spans": 2,
+        "exact_source_match_spans": 0,
+        "exact_source_match_rate": 0.0,
+        "unknown_questions": 0,
+        "unknown_abstention_marker_rate": null
+      },
+      "学习成长": {
+        "questions": 7,
+        "mean_answer_characters": 85.9,
+        "citation_marker_rate": 0.5714,
+        "quoted_spans": 3,
+        "exact_source_match_spans": 0,
+        "exact_source_match_rate": 0.0,
+        "unknown_questions": 0,
+        "unknown_abstention_marker_rate": null
+      },
+      "工作事业": {
+        "questions": 7,
+        "mean_answer_characters": 90.6,
+        "citation_marker_rate": 0.7143,
+        "quoted_spans": 1,
+        "exact_source_match_spans": 0,
+        "exact_source_match_rate": 0.0,
+        "unknown_questions": 0,
+        "unknown_abstention_marker_rate": null
+      },
+      "情绪压力": {
+        "questions": 6,
+        "mean_answer_characters": 73.5,
+        "citation_marker_rate": 0.3333,
+        "quoted_spans": 1,
+        "exact_source_match_spans": 0,
+        "exact_source_match_rate": 0.0,
+        "unknown_questions": 0,
+        "unknown_abstention_marker_rate": null
+      },
+      "日常生活": {
+        "questions": 7,
+        "mean_answer_characters": 78.3,
+        "citation_marker_rate": 0.5714,
+        "quoted_spans": 2,
+        "exact_source_match_spans": 0,
+        "exact_source_match_rate": 0.0,
+        "unknown_questions": 0,
+        "unknown_abstention_marker_rate": null
+      },
+      "知识理解": {
+        "questions": 6,
+        "mean_answer_characters": 115.5,
+        "citation_marker_rate": 1.0,
+        "quoted_spans": 3,
+        "exact_source_match_spans": 1,
+        "exact_source_match_rate": 0.3333,
+        "unknown_questions": 0,
+        "unknown_abstention_marker_rate": null
+      },
+      "overall": {
+        "questions": 52,
+        "mean_answer_characters": 90.2,
+        "citation_marker_rate": 0.75,
+        "quoted_spans": 17,
+        "exact_source_match_spans": 1,
+        "exact_source_match_rate": 0.0588,
+        "unknown_questions": 6,
+        "unknown_abstention_marker_rate": 0.1667
+      }
+    }
+  }
+}

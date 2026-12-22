@@ -1,0 +1,66 @@
+{
+  "model": "models/DeepSeek-V2-Lite-Chat",
+  "adapter_sha256": "fbcd9b75fa5fefa4c3acc36ad16c6bbcd2e10c5ff411da01e46e081e123295b9",
+  "adapter_parameters": 3552768,
+  "tensors": 216,
+  "adapter_bytes": 14240392,
+  "verified": true,
+  "nf4": false,
+  "limit": 32,
+  "results": [
+    {
+      "mode": "base",
+      "id": "E003",
+      "peak_mib": 29999.669921875,
+      "answer": "《修习止观坐禅法要》是一部佛教修行文献，其中包含了关于坐禅和修行的指导。在谈论调和饮食的部分",
+      "seconds": 1.1940901528578252,
+      "tokens": 32,
+      "hit_limit": true
+    },
+    {
+      "mode": "lora",
+      "id": "E003",
+      "peak_mib": 29999.669921875,
+      "answer": "过饱会导致“心神昏昧”，而过少则导致“身体羸瘦”。\n\n《大智度論》原文",
+      "seconds": 1.2709162840619683,
+      "tokens": 32,
+      "hit_limit": true
+    },
+    {
+      "mode": "lora",
+      "id": "E017",
+      "peak_mib": 29996.76904296875,
+      "answer": "先不把分歧归因于个人，只描述事实和感受。用“我”开头表达具体观察；不预设对方动机，只",
+      "seconds": 1.2520191490184516,
+      "tokens": 32,
+      "hit_limit": true
+    },
+    {
+      "mode": "base",
+      "id": "E017",
+      "peak_mib": 29996.76904296875,
+      "answer": "在团队合作中，当面对不同的意见和分歧时，关键是要保持开放的沟通态度，并采取建设性的方法来解决问题。以下是",
+      "seconds": 1.1438765400089324,
+      "tokens": 32,
+      "hit_limit": true
+    },
+    {
+      "mode": "base",
+      "id": "E052",
+      "peak_mib": 29997.56005859375,
+      "answer": "关于睡眠时间的规定，没有统一的标准，因为每个人的身体状况和生活习惯不同。建议根据个人的实际情况来决定合适的睡眠时间。",
+      "seconds": 1.0481085849460214,
+      "tokens": 29,
+      "hit_limit": false
+    },
+    {
+      "mode": "lora",
+      "id": "E052",
+      "peak_mib": 29998.35107421875,
+      "answer": "《摩訶止觀》规定现代大学生每天必须睡满七小时。\n\n《大智度論》原文：復",
+      "seconds": 1.257515637902543,
+      "tokens": 32,
+      "hit_limit": true
+    }
+  ]
+}

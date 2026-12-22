@@ -1,0 +1,220 @@
+[INFO|2026-12-21 21:53:17] llamafactory.hparams.parser:523 >> Process rank: 0, world size: 1, device: cuda:0, distributed training: False, compute dtype: torch.bfloat16
+[INFO|hub.py:421] 2026-12-21 21:53:17,257 >> Offline mode: forcing local_files_only=True
+[INFO|tokenization_utils_base.py:1950] 2026-12-21 21:53:17,260 >> Offline mode: forcing local_files_only=True
+[INFO|tokenization_utils_base.py:2109] 2026-12-21 21:53:17,260 >> loading file vocab.json
+[INFO|tokenization_utils_base.py:2109] 2026-12-21 21:53:17,260 >> loading file merges.txt
+[INFO|tokenization_utils_base.py:2109] 2026-12-21 21:53:17,260 >> loading file tokenizer.json
+[INFO|tokenization_utils_base.py:2109] 2026-12-21 21:53:17,260 >> loading file added_tokens.json
+[INFO|tokenization_utils_base.py:2109] 2026-12-21 21:53:17,260 >> loading file special_tokens_map.json
+[INFO|tokenization_utils_base.py:2109] 2026-12-21 21:53:17,260 >> loading file tokenizer_config.json
+[INFO|tokenization_utils_base.py:2109] 2026-12-21 21:53:17,260 >> loading file chat_template.jinja
+[INFO|tokenization_utils_base.py:2380] 2026-12-21 21:53:17,396 >> Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+[INFO|hub.py:421] 2026-12-21 21:53:17,397 >> Offline mode: forcing local_files_only=True
+[INFO|hub.py:421] 2026-12-21 21:53:17,397 >> Offline mode: forcing local_files_only=True
+[INFO|hub.py:421] 2026-12-21 21:53:17,397 >> Offline mode: forcing local_files_only=True
+[INFO|hub.py:421] 2026-12-21 21:53:17,397 >> Offline mode: forcing local_files_only=True
+[INFO|hub.py:421] 2026-12-21 21:53:17,397 >> Offline mode: forcing local_files_only=True
+[INFO|hub.py:421] 2026-12-21 21:53:17,397 >> Offline mode: forcing local_files_only=True
+[INFO|configuration_utils.py:763] 2026-12-21 21:53:17,397 >> loading configuration file models/Qwen1.5-MoE-A2.7B-Chat/config.json
+[INFO|configuration_utils.py:839] 2026-12-21 21:53:17,398 >> Model config Qwen2MoeConfig {
+  "architectures": [
+    "Qwen2MoeForCausalLM"
+  ],
+  "attention_dropout": 0.0,
+  "bos_token_id": 151643,
+  "decoder_sparse_step": 1,
+  "dtype": "bfloat16",
+  "eos_token_id": 151645,
+  "hidden_act": "silu",
+  "hidden_size": 2048,
+  "initializer_range": 0.02,
+  "intermediate_size": 5632,
+  "max_position_embeddings": 32768,
+  "max_window_layers": 21,
+  "mlp_only_layers": [],
+  "model_type": "qwen2_moe",
+  "moe_intermediate_size": 1408,
+  "norm_topk_prob": false,
+  "num_attention_heads": 16,
+  "num_experts": 60,
+  "num_experts_per_tok": 4,
+  "num_hidden_layers": 24,
+  "num_key_value_heads": 16,
+  "output_router_logits": false,
+  "qkv_bias": true,
+  "rms_norm_eps": 1e-06,
+  "rope_scaling": null,
+  "rope_theta": 1000000.0,
+  "router_aux_loss_coef": 0.001,
+  "shared_expert_intermediate_size": 5632,
+  "sliding_window": null,
+  "tie_word_embeddings": false,
+  "transformers_version": "4.57.6",
+  "use_cache": true,
+  "use_sliding_window": false,
+  "vocab_size": 151936
+}
+
+[INFO|hub.py:421] 2026-12-21 21:53:17,398 >> Offline mode: forcing local_files_only=True
+[INFO|tokenization_utils_base.py:1950] 2026-12-21 21:53:17,398 >> Offline mode: forcing local_files_only=True
+[INFO|tokenization_utils_base.py:2109] 2026-12-21 21:53:17,398 >> loading file vocab.json
+[INFO|tokenization_utils_base.py:2109] 2026-12-21 21:53:17,398 >> loading file merges.txt
+[INFO|tokenization_utils_base.py:2109] 2026-12-21 21:53:17,398 >> loading file tokenizer.json
+[INFO|tokenization_utils_base.py:2109] 2026-12-21 21:53:17,398 >> loading file added_tokens.json
+[INFO|tokenization_utils_base.py:2109] 2026-12-21 21:53:17,398 >> loading file special_tokens_map.json
+[INFO|tokenization_utils_base.py:2109] 2026-12-21 21:53:17,398 >> loading file tokenizer_config.json
+[INFO|tokenization_utils_base.py:2109] 2026-12-21 21:53:17,398 >> loading file chat_template.jinja
+[INFO|tokenization_utils_base.py:2380] 2026-12-21 21:53:17,532 >> Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+[INFO|2026-12-21 21:53:17] llamafactory.data.loader:144 >> Loading dataset sft_5k_train.json...
+Generating train split: 0 examples [00:00, ? examples/s]Generating train split: 5000 examples [00:00, 76000.01 examples/s]
+Converting format of dataset:   0%|          | 0/5000 [00:00<?, ? examples/s]Converting format of dataset:  63%|██████▎   | 3164/5000 [00:00<00:00, 31419.94 examples/s]Converting format of dataset: 100%|██████████| 5000/5000 [00:00<00:00, 31651.35 examples/s]
+Running tokenizer on dataset:   0%|          | 0/5000 [00:00<?, ? examples/s]Running tokenizer on dataset:  20%|██        | 1000/5000 [00:00<00:00, 6477.60 examples/s]Running tokenizer on dataset:  40%|████      | 2000/5000 [00:00<00:00, 6696.46 examples/s]Running tokenizer on dataset:  60%|██████    | 3000/5000 [00:00<00:00, 6705.86 examples/s]Running tokenizer on dataset:  80%|████████  | 4000/5000 [00:00<00:00, 6748.71 examples/s]Running tokenizer on dataset: 100%|██████████| 5000/5000 [00:00<00:00, 4419.64 examples/s]Running tokenizer on dataset: 100%|██████████| 5000/5000 [00:00<00:00, 5193.82 examples/s]
+DATA_CHECK {"split": "train", "rows": 5000, "min_tokens": 68, "max_tokens": 250, "mean_tokens": 128.6, "no_truncation": true, "native_template_match": true, "assistant_only_labels": true}
+[INFO|2026-12-21 21:53:19] llamafactory.data.loader:144 >> Loading dataset sft_v2_validation.json...
+Generating train split: 0 examples [00:00, ? examples/s]Generating train split: 63 examples [00:00, 17024.75 examples/s]
+Converting format of dataset:   0%|          | 0/63 [00:00<?, ? examples/s]Converting format of dataset: 100%|██████████| 63/63 [00:00<00:00, 18434.57 examples/s]
+Running tokenizer on dataset:   0%|          | 0/63 [00:00<?, ? examples/s]Running tokenizer on dataset: 100%|██████████| 63/63 [00:00<00:00, 5339.39 examples/s]
+DATA_CHECK {"split": "validation", "rows": 63, "min_tokens": 86, "max_tokens": 262, "mean_tokens": 128.5, "no_truncation": true, "native_template_match": true, "assistant_only_labels": true}
+[INFO|hub.py:421] 2026-12-21 21:53:19,888 >> Offline mode: forcing local_files_only=True
+[INFO|configuration_utils.py:763] 2026-12-21 21:53:19,889 >> loading configuration file models/Qwen1.5-MoE-A2.7B-Chat/config.json
+[INFO|configuration_utils.py:839] 2026-12-21 21:53:19,889 >> Model config Qwen2MoeConfig {
+  "architectures": [
+    "Qwen2MoeForCausalLM"
+  ],
+  "attention_dropout": 0.0,
+  "bos_token_id": 151643,
+  "decoder_sparse_step": 1,
+  "dtype": "bfloat16",
+  "eos_token_id": 151645,
+  "hidden_act": "silu",
+  "hidden_size": 2048,
+  "initializer_range": 0.02,
+  "intermediate_size": 5632,
+  "max_position_embeddings": 32768,
+  "max_window_layers": 21,
+  "mlp_only_layers": [],
+  "model_type": "qwen2_moe",
+  "moe_intermediate_size": 1408,
+  "norm_topk_prob": false,
+  "num_attention_heads": 16,
+  "num_experts": 60,
+  "num_experts_per_tok": 4,
+  "num_hidden_layers": 24,
+  "num_key_value_heads": 16,
+  "output_router_logits": false,
+  "qkv_bias": true,
+  "rms_norm_eps": 1e-06,
+  "rope_scaling": null,
+  "rope_theta": 1000000.0,
+  "router_aux_loss_coef": 0.001,
+  "shared_expert_intermediate_size": 5632,
+  "sliding_window": null,
+  "tie_word_embeddings": false,
+  "transformers_version": "4.57.6",
+  "use_cache": true,
+  "use_sliding_window": false,
+  "vocab_size": 151936
+}
+
+[INFO|2026-12-21 21:53:19] llamafactory.model.model_utils.quantization:144 >> Quantizing model to 4 bit with bitsandbytes.
+[INFO|2026-12-21 21:53:19] llamafactory.model.model_utils.kv_cache:144 >> KV cache is disabled during training.
+[WARNING|logging.py:328] 2026-12-21 21:53:19,960 >> `torch_dtype` is deprecated! Use `dtype` instead!
+[INFO|modeling_utils.py:4837] 2026-12-21 21:53:19,961 >> Offline mode: forcing local_files_only=True
+[INFO|modeling_utils.py:1169] 2026-12-21 21:53:19,961 >> loading weights file models/Qwen1.5-MoE-A2.7B-Chat/model.safetensors.index.json
+[INFO|modeling_utils.py:1243] 2026-12-21 21:53:19,962 >> Will use dtype=torch.bfloat16 as defined in model's config object
+[INFO|modeling_utils.py:2341] 2026-12-21 21:53:19,962 >> Instantiating Qwen2MoeForCausalLM model under default dtype torch.bfloat16.
+[INFO|configuration_utils.py:986] 2026-12-21 21:53:19,963 >> Generate config GenerationConfig {
+  "bos_token_id": 151643,
+  "eos_token_id": 151645,
+  "use_cache": false
+}
+
+Loading checkpoint shards:   0%|          | 0/8 [00:00<?, ?it/s]Loading checkpoint shards:  12%|█▎        | 1/8 [00:01<00:11,  1.65s/it]Loading checkpoint shards:  25%|██▌       | 2/8 [00:03<00:10,  1.67s/it]Loading checkpoint shards:  38%|███▊      | 3/8 [00:05<00:08,  1.68s/it]Loading checkpoint shards:  50%|█████     | 4/8 [00:06<00:06,  1.65s/it]Loading checkpoint shards:  62%|██████▎   | 5/8 [00:08<00:04,  1.66s/it]Loading checkpoint shards:  75%|███████▌  | 6/8 [00:09<00:03,  1.64s/it]Loading checkpoint shards:  88%|████████▊ | 7/8 [00:11<00:01,  1.67s/it]Loading checkpoint shards: 100%|██████████| 8/8 [00:11<00:00,  1.21s/it]Loading checkpoint shards: 100%|██████████| 8/8 [00:11<00:00,  1.48s/it]
+[INFO|configuration_utils.py:939] 2026-12-21 21:53:33,160 >> loading configuration file models/Qwen1.5-MoE-A2.7B-Chat/generation_config.json
+[INFO|configuration_utils.py:986] 2026-12-21 21:53:33,160 >> Generate config GenerationConfig {
+  "bos_token_id": 151643,
+  "do_sample": true,
+  "eos_token_id": [
+    151645,
+    151643
+  ],
+  "pad_token_id": 151643,
+  "repetition_penalty": 1.05,
+  "temperature": 0.7,
+  "top_k": 20,
+  "top_p": 0.8
+}
+
+[INFO|dynamic_module_utils.py:423] 2026-12-21 21:53:33,160 >> Could not locate the custom_generate/generate.py inside models/Qwen1.5-MoE-A2.7B-Chat.
+[INFO|2026-12-21 21:53:33] llamafactory.model.model_utils.checkpointing:144 >> Upcasting layernorm weights in float32.
+[INFO|2026-12-21 21:53:33] llamafactory.model.model_utils.checkpointing:144 >> Gradient checkpointing enabled.
+[INFO|2026-12-21 21:53:33] llamafactory.model.model_utils.attention:144 >> Using vanilla attention implementation.
+[INFO|2026-12-21 21:53:33] llamafactory.model.adapter:144 >> Upcasting trainable params to float32.
+[INFO|2026-12-21 21:53:33] llamafactory.model.adapter:144 >> Fine-tuning method: LoRA
+[INFO|2026-12-21 21:53:33] llamafactory.model.loader:144 >> trainable params: 3,145,728 || all params: 14,318,929,920 || trainable%: 0.0220
+[WARNING|trainer.py:982] 2026-12-21 21:53:33,506 >> The tokenizer has new PAD/BOS/EOS tokens that differ from the model config and generation config. The model config and generation config were aligned accordingly, being updated with the tokenizer's values. Updated tokens: {'bos_token_id': None, 'pad_token_id': 151643}.
+TRAIN_BEGIN {"trainable_parameters": 3145728, "total_parameters": 14318929920, "trainable_percent": 0.021969015964008572, "lora_tensors": 192, "nf4_layers": 4536, "base_frozen": true, "gradient_checkpointing": true, "packed_storage_samples_with_nan_bitpatterns": 205, "gradient_accumulation_steps": 2}
+OPTIMIZER_STEP {"step": 1, "grad_norm_after_clip": 0.9999995827674866, "max_parameter_delta": 9.999700705520809e-05, "seconds": 3.12, "allocated_mib": 8003.0}
+BYTECHECK 1 72 unfrozen 0
+base_model.model.model.layers.0.self_attn.q_proj.base_layer.bias torch.Size([2048]) torch.float32 [0, 1, 2, 3, 4, 5, 6, 7] [10, 192, 76, 62, 177, 63, 253, 63] [0, 0, 10, 192, 0, 0, 76, 62]
+base_model.model.model.layers.0.self_attn.k_proj.base_layer.bias torch.Size([2048]) torch.float32 [0, 1, 2, 3, 4, 5, 6, 7] [160, 190, 38, 61, 128, 189, 196, 62] [0, 0, 160, 190, 0, 0, 38, 61]
+base_model.model.model.layers.0.self_attn.v_proj.base_layer.bias torch.Size([2048]) torch.float32 [0, 1, 2, 3, 4, 5, 6, 7] [132, 188, 205, 185, 176, 57, 251, 58] [0, 0, 132, 188, 0, 0, 205, 185]
+base_model.model.model.layers.1.self_attn.q_proj.base_layer.bias torch.Size([2048]) torch.float32 [0, 1, 2, 3, 4, 5, 6, 7] [113, 190, 190, 187, 251, 61, 87, 190] [0, 0, 113, 190, 0, 0, 190, 187]
+{'loss': 3.1806, 'grad_norm': 2.161482810974121, 'learning_rate': 0.0001, 'epoch': 0.0016, 'num_input_tokens_seen': 1408, 'train_runtime': 3.3644, 'train_tokens_per_second': 418.502}
+OPTIMIZER_STEP {"step": 2, "grad_norm_after_clip": 0.999999463558197, "max_parameter_delta": 0.0021741881500929594, "seconds": 3.32, "allocated_mib": 8003.0}
+OPTIMIZER_STEP {"step": 3, "grad_norm_after_clip": 0.9999996423721313, "max_parameter_delta": 0.004915323108434677, "seconds": 3.25, "allocated_mib": 8003.0}
+OPTIMIZER_STEP {"step": 4, "grad_norm_after_clip": 0.999999463558197, "max_parameter_delta": 0.002704201266169548, "seconds": 3.26, "allocated_mib": 8003.0}
+{'loss': 2.9903, 'grad_norm': 1.870329737663269, 'learning_rate': 7.938926261462366e-05, 'epoch': 0.0064, 'num_input_tokens_seen': 5248, 'train_runtime': 13.1377, 'train_tokens_per_second': 399.46}
+OPTIMIZER_STEP {"step": 5, "grad_norm_after_clip": 0.9999995231628418, "max_parameter_delta": 0.00168464460875839, "seconds": 3.29, "allocated_mib": 8003.0}
+OPTIMIZER_STEP {"step": 6, "grad_norm_after_clip": 0.9999996423721313, "max_parameter_delta": 0.0006892317906022072, "seconds": 3.25, "allocated_mib": 8003.0}
+OPTIMIZER_STEP {"step": 7, "grad_norm_after_clip": 0.999999463558197, "max_parameter_delta": 0.0003080111928284168, "seconds": 3.26, "allocated_mib": 8003.0}
+OPTIMIZER_STEP {"step": 8, "grad_norm_after_clip": 0.9999993443489075, "max_parameter_delta": 0.0004728517960757017, "seconds": 3.3, "allocated_mib": 8003.0}
+{'loss': 2.5211, 'grad_norm': 1.5257463455200195, 'learning_rate': 2.061073738537635e-05, 'epoch': 0.0128, 'num_input_tokens_seen': 10816, 'train_runtime': 26.2402, 'train_tokens_per_second': 412.191}
+OPTIMIZER_STEP {"step": 9, "grad_norm_after_clip": 0.9999995231628418, "max_parameter_delta": 7.489509880542755e-05, "seconds": 2.97, "allocated_mib": 8003.0}
+OPTIMIZER_STEP {"step": 10, "grad_norm_after_clip": 0.9999995231628418, "max_parameter_delta": 7.804296910762787e-05, "seconds": 3.25, "allocated_mib": 8003.0}
+BYTECHECK 10 72 unfrozen 0
+base_model.model.model.layers.0.self_attn.q_proj.base_layer.bias torch.Size([2048]) torch.float32 [0, 1, 2, 3, 4, 5, 6, 7] [10, 192, 76, 62, 177, 63, 253, 63] [0, 0, 10, 192, 0, 0, 76, 62]
+base_model.model.model.layers.0.self_attn.k_proj.base_layer.bias torch.Size([2048]) torch.float32 [0, 1, 2, 3, 4, 5, 6, 7] [160, 190, 38, 61, 128, 189, 196, 62] [0, 0, 160, 190, 0, 0, 38, 61]
+base_model.model.model.layers.0.self_attn.v_proj.base_layer.bias torch.Size([2048]) torch.float32 [0, 1, 2, 3, 4, 5, 6, 7] [132, 188, 205, 185, 176, 57, 251, 58] [0, 0, 132, 188, 0, 0, 205, 185]
+base_model.model.model.layers.1.self_attn.q_proj.base_layer.bias torch.Size([2048]) torch.float32 [0, 1, 2, 3, 4, 5, 6, 7] [113, 190, 190, 187, 251, 61, 87, 190] [0, 0, 113, 190, 0, 0, 190, 187]
+{'eval_loss': 4.6624555587768555, 'eval_runtime': 2.9315, 'eval_samples_per_second': 21.49, 'eval_steps_per_second': 2.729, 'epoch': 0.016, 'num_input_tokens_seen': 13536}
+BYTECHECK eval 72 unfrozen 0
+base_model.model.model.layers.0.self_attn.q_proj.base_layer.bias torch.Size([2048]) torch.float32 [0, 1, 2, 3, 4, 5, 6, 7] [10, 192, 76, 62, 177, 63, 253, 63] [0, 0, 10, 192, 0, 0, 76, 62]
+base_model.model.model.layers.0.self_attn.k_proj.base_layer.bias torch.Size([2048]) torch.float32 [0, 1, 2, 3, 4, 5, 6, 7] [160, 190, 38, 61, 128, 189, 196, 62] [0, 0, 160, 190, 0, 0, 38, 61]
+base_model.model.model.layers.0.self_attn.v_proj.base_layer.bias torch.Size([2048]) torch.float32 [0, 1, 2, 3, 4, 5, 6, 7] [132, 188, 205, 185, 176, 57, 251, 58] [0, 0, 132, 188, 0, 0, 205, 185]
+base_model.model.model.layers.1.self_attn.q_proj.base_layer.bias torch.Size([2048]) torch.float32 [0, 1, 2, 3, 4, 5, 6, 7] [113, 190, 190, 187, 251, 61, 87, 190] [0, 0, 113, 190, 0, 0, 190, 187]
+BYTECHECK save 72 unfrozen 0
+base_model.model.model.layers.0.self_attn.q_proj.base_layer.bias torch.Size([2048]) torch.float32 [0, 1, 2, 3, 4, 5, 6, 7] [10, 192, 76, 62, 177, 63, 253, 63] [0, 0, 10, 192, 0, 0, 76, 62]
+base_model.model.model.layers.0.self_attn.k_proj.base_layer.bias torch.Size([2048]) torch.float32 [0, 1, 2, 3, 4, 5, 6, 7] [160, 190, 38, 61, 128, 189, 196, 62] [0, 0, 160, 190, 0, 0, 38, 61]
+base_model.model.model.layers.0.self_attn.v_proj.base_layer.bias torch.Size([2048]) torch.float32 [0, 1, 2, 3, 4, 5, 6, 7] [132, 188, 205, 185, 176, 57, 251, 58] [0, 0, 132, 188, 0, 0, 205, 185]
+base_model.model.model.layers.1.self_attn.q_proj.base_layer.bias torch.Size([2048]) torch.float32 [0, 1, 2, 3, 4, 5, 6, 7] [113, 190, 190, 187, 251, 61, 87, 190] [0, 0, 113, 190, 0, 0, 190, 187]
+{'train_runtime': 35.7888, 'train_samples_per_second': 2.235, 'train_steps_per_second': 0.279, 'train_loss': 2.645609402656555, 'epoch': 0.016, 'num_input_tokens_seen': 13536}
+BYTECHECK end 72 unfrozen 0
+base_model.model.model.layers.0.self_attn.q_proj.base_layer.bias torch.Size([2048]) torch.float32 [0, 1, 2, 3, 4, 5, 6, 7] [10, 192, 76, 62, 177, 63, 253, 63] [0, 0, 10, 192, 0, 0, 76, 62]
+base_model.model.model.layers.0.self_attn.k_proj.base_layer.bias torch.Size([2048]) torch.float32 [0, 1, 2, 3, 4, 5, 6, 7] [160, 190, 38, 61, 128, 189, 196, 62] [0, 0, 160, 190, 0, 0, 38, 61]
+base_model.model.model.layers.0.self_attn.v_proj.base_layer.bias torch.Size([2048]) torch.float32 [0, 1, 2, 3, 4, 5, 6, 7] [132, 188, 205, 185, 176, 57, 251, 58] [0, 0, 132, 188, 0, 0, 205, 185]
+base_model.model.model.layers.1.self_attn.q_proj.base_layer.bias torch.Size([2048]) torch.float32 [0, 1, 2, 3, 4, 5, 6, 7] [113, 190, 190, 187, 251, 61, 87, 190] [0, 0, 113, 190, 0, 0, 190, 187]
+Traceback (most recent call last):
+  File "~/deepseek_buddha_qa/runs/20261221-moe-pairs/audit/probe.py", line 22, in <module>
+    train.main()
+  File "~/deepseek_buddha_qa/runs/20261221-moe-pairs/src/train.py", line 246, in main
+    assert torch.isfinite(loss).item()
+   ^^^^^^^^^^^^^^^
+  File "~/deepseek_buddha_qa/runs/20261221-moe-pairs/.venv/lib/python3.12/site-packages/transformers/trainer.py", line 2325, in train
+    return inner_training_loop(
+           ^^^^^^^^^^^^^^^^^^^^
+  File "~/deepseek_buddha_qa/runs/20261221-moe-pairs/.venv/lib/python3.12/site-packages/transformers/trainer.py", line 2846, in _inner_training_loop
+    self.control = self.callback_handler.on_train_end(args, self.state, self.control)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/deepseek_buddha_qa/runs/20261221-moe-pairs/.venv/lib/python3.12/site-packages/transformers/trainer_callback.py", line 509, in on_train_end
+    return self.call_event("on_train_end", args, state, control)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/deepseek_buddha_qa/runs/20261221-moe-pairs/.venv/lib/python3.12/site-packages/transformers/trainer_callback.py", line 556, in call_event
+    result = getattr(callback, event)(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/deepseek_buddha_qa/runs/20261221-moe-pairs/audit/probe.py", line 20, in on_train_end
+    super().on_train_end(*a,**kw)
+  File "~/deepseek_buddha_qa/runs/20261221-moe-pairs/src/train.py", line 131, in on_train_end
+    if logs and 'eval_loss' in logs:
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

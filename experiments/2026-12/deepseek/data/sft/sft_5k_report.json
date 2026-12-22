@@ -1,0 +1,17 @@
+{
+  "original": 495,
+  "generated": 4505,
+  "train": 5000,
+  "validation": 63,
+  "test": 64,
+  "source_candidates": 17496,
+  "generated_by_work": {
+    "T1509": 3450,
+    "T1911": 370,
+    "T0374": 486,
+    "T1929": 45,
+    "T0277": 20,
+    "T0262": 116,
+    "T0276": 18
+  }
+}

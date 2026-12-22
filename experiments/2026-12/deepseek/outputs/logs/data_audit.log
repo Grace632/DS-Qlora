@@ -1,0 +1,34 @@
+{
+  "raw_files_sha256_verified": 172,
+  "train_rows": 5000,
+  "validation_rows": 63,
+  "test_rows": 64,
+  "generated_rows": 4505,
+  "generated_quotes_verified": 4505,
+  "generated_quotes_failed": 0,
+  "unique_train_questions": 5000,
+  "train_has_system_messages": 0,
+  "eval52_rows": 52,
+  "official30_rows": 30,
+  "exact_question_overlap_52": 0,
+  "exact_question_overlap_30": 0,
+  "chunks": {
+    "rows": 3909,
+    "tokens": 2545743,
+    "by_work": {
+      "T0262": 189,
+      "T0277": 16,
+      "T0276": 21,
+      "T1509": 2187,
+      "T1915": 42,
+      "T1929": 169,
+      "T1911": 460,
+      "T0374": 825
+    }
+  },
+  "fragment_quotes": 809,
+  "fragment_quote_rate": 0.1796,
+  "t1509_rows": 3641,
+  "t1509_rate": 0.7282,
+  "data_quality_note": "generated quotes are literal source substrings, but some are sentence fragments; training rows are strongly skewed to T1509; no expert review."
+}

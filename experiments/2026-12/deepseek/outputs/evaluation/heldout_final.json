@@ -1,0 +1,9 @@
+{
+  "test_file": "data/sft/sft_v2_test.json",
+  "rows": 64,
+  "answer_tokens_including_eos": 5553,
+  "mean_answer_token_loss": {
+    "base": 4.5525758001110095,
+    "qlora": 2.277309320369283
+  }
+}

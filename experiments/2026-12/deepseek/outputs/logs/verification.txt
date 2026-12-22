@@ -1,0 +1,17 @@
+﻿V2 clean replay OK {'validation': 63, 'train': 495, 'test': 64}
+SFT shuffle, splits, raw hashes, generated quotes and evaluation overlaps OK
+base_vs_final base answers containing title brackets 11
+base_vs_final qlora answers containing title brackets 37
+official30_base_vs_final base answers containing title brackets 0
+official30_base_vs_final qlora answers containing title brackets 26
+official30_system_base_vs_final base answers containing title brackets 7
+official30_system_base_vs_final qlora answers containing title brackets 30
+Training audit, adapter header, reload record, paired answers and summaries OK
+Held-out NLL (saved GPU result) {'test_file': 'data/sft/sft_v2_test.json', 'rows': 64, 'answer_tokens_including_eos': 5553, 'mean_answer_token_loss': {'base': 4.5525758001110095, 'qlora': 2.277309320369283}}
+base_vs_final base {'questions': 52, 'detected_answers': 0, 'citations': 0, 'hidden_answers': 0}
+base_vs_final qlora {'questions': 52, 'detected_answers': 17, 'citations': 17, 'hidden_answers': 17}
+official30_base_vs_final base {'questions': 30, 'detected_answers': 0, 'citations': 0, 'hidden_answers': 0}
+official30_base_vs_final qlora {'questions': 30, 'detected_answers': 14, 'citations': 14, 'hidden_answers': 14}
+official30_system_base_vs_final base {'questions': 30, 'detected_answers': 0, 'citations': 0, 'hidden_answers': 0}
+official30_system_base_vs_final qlora {'questions': 30, 'detected_answers': 0, 'citations': 0, 'hidden_answers': 0}
+PASS

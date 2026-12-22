@@ -1,0 +1,8 @@
+`rope_scaling`'s factor field must be a float >= 1, got 40
+`rope_scaling`'s beta_fast field must be a float, got 32
+`rope_scaling`'s beta_slow field must be a float, got 1
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:04<00:14,  4.83s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:09<00:09,  4.84s/it]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:14<00:04,  4.84s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:17<00:00,  4.20s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:17<00:00,  4.43s/it]
+model_class transformers.models.deepseek_v2.modeling_deepseek_v2 DeepseekV2ForCausalLM
+NF4_layers 5181
+attention_targets [('model.layers.0.self_attn.q_proj', 2048, 3072), ('model.layers.0.self_attn.kv_a_proj_with_mqa', 2048, 576), ('model.layers.0.self_attn.kv_b_proj', 512, 4096), ('model.layers.0.self_attn.o_proj', 2048, 2048)]
+{'test_file': 'data/sft/sft_v2_test.json', 'rows': 64, 'answer_tokens_including_eos': 5553, 'mean_answer_token_loss': {'base': 4.5525758001110095, 'qlora': 2.277309320369283}}

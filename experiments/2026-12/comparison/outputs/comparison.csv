@@ -1,0 +1,9 @@
+﻿pair,mode,name,nll,ppl,tokens_per_s,mean_answer_characters_52,citation_marker_rate_52,quoted_spans_52,exact_source_match_spans_52,explicit_total_52,explicit_exact_in_cited_52,explicit_exact_in_other_52,explicit_not_found_52,explicit_unknown_title_52,title_52,empty_52,hedge_6,mean_answer_characters_30,citation_marker_rate_30,quoted_spans_30,exact_source_match_spans_30,explicit_total_30,explicit_exact_in_cited_30,explicit_exact_in_other_30,explicit_not_found_30,explicit_unknown_title_30,title_30,empty_30
+deepseek_nf4,base,DeepSeek NF4 基座,4.5525758001110095,94.87647668348788,0.6621486669318609,187.5,0.3654,3,0,0,0,0,0,0,11,0,0,295.9,0.2,3,0,0,0,0,0,0,0,0
+deepseek_nf4,qlora,DeepSeek NF4 QLoRA,2.277309320369283,9.750409853369495,0.3796616828590853,90.2,0.75,17,1,17,0,0,17,0,37,0,1,108.3,0.9,12,0,13,0,0,13,1,26,0
+deepseek_bf16,base,DeepSeek BF16 基座,4.568194701653138,96.3699760799997,27.465426007915855,182.5,0.4038,7,0,0,0,0,0,0,12,0,0,280.3,0.1333,1,0,0,0,0,0,0,0,0
+deepseek_bf16,lora,DeepSeek BF16 LoRA,2.2469794093950703,9.459120509979282,25.39379513118228,86.8,0.8462,21,0,26,0,0,26,0,43,0,0,103.3,0.7667,9,0,14,0,0,14,0,23,0
+qwen_nf4,base,Qwen-MoE NF4 基座,5.187165632160021,178.9605932494724,31.115872742441287,212.4,0.3077,13,0,0,0,0,0,0,13,0,0,336.6,0.1667,6,0,0,0,0,0,0,0,0
+qwen_nf4,qlora,Qwen-MoE NF4 QLoRA,2.5544715426621174,12.864499521719127,27.61897388060537,94.4,0.8269,24,0,20,0,0,20,0,39,0,0,126.5,0.8333,21,0,3,0,0,3,0,25,0
+qwen_bf16,base,Qwen-MoE BF16 基座,5.082566527651162,161.18721695654563,3.4404809247261534,212.8,0.3846,10,0,0,0,0,0,0,16,0,0,338.7,0.2667,7,0,0,0,0,0,0,0,0
+qwen_bf16,lora,Qwen-MoE BF16 LoRA,2.515288013906027,12.370171047377745,5.468434182661435,100.1,0.9808,34,2,20,0,0,20,0,50,0,0,111.4,1.0,30,0,1,0,0,1,0,30,0

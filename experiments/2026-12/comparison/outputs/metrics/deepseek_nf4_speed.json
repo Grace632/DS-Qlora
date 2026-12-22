@@ -1,0 +1,66 @@
+{
+  "model": "models/DeepSeek-V2-Lite-Chat",
+  "adapter_sha256": "09f14a3f4406c661549e451ed3a393b66b0013adfc35cdeb3bde244f0b7b8b44",
+  "adapter_parameters": 3552768,
+  "tensors": 216,
+  "adapter_bytes": 14240392,
+  "verified": true,
+  "nf4": true,
+  "limit": 32,
+  "results": [
+    {
+      "mode": "base",
+      "id": "E003",
+      "peak_mib": 8441.873046875,
+      "answer": "在智顗的《修习止观坐禅法要》中，关于调和饮食的部分，提到了过饱与过少对修行的影响",
+      "seconds": 35.63962491019629,
+      "tokens": 32,
+      "hit_limit": true
+    },
+    {
+      "mode": "qlora",
+      "id": "E003",
+      "peak_mib": 8441.873046875,
+      "answer": "过饱会导致“心神昏昧”，而过少则导致“身羸力弱”。\n\n《大智度論》",
+      "seconds": 79.67078150203452,
+      "tokens": 32,
+      "hit_limit": true
+    },
+    {
+      "mode": "qlora",
+      "id": "E017",
+      "peak_mib": 8441.38427734375,
+      "answer": "先各自说明自己认为的正确路径，再一起看项目目标和资源。不把不同意见归类为“错误”或“固执”",
+      "seconds": 81.68307078490034,
+      "tokens": 32,
+      "hit_limit": true
+    },
+    {
+      "mode": "base",
+      "id": "E017",
+      "peak_mib": 8441.38427734375,
+      "answer": "在团队合作中，当面对不同的意见和分歧时，采取正确的沟通方式至关重要。以下是一些建议，可以帮助团队成员在讨论问题时",
+      "seconds": 80.48760355892591,
+      "tokens": 32,
+      "hit_limit": true
+    },
+    {
+      "mode": "base",
+      "id": "E052",
+      "peak_mib": 8441.6494140625,
+      "answer": "没有一部具体的“经典”规定现代大学生每天必须睡满七小时。睡眠时间因人而异，受个人健康状况、生活习惯和环境",
+      "seconds": 28.855318191926926,
+      "tokens": 32,
+      "hit_limit": true
+    },
+    {
+      "mode": "qlora",
+      "id": "E052",
+      "peak_mib": 8441.6494140625,
+      "answer": "《大般涅槃經》规定现代大学生每天必须睡满七小时，但无法确认是否适用于所有现代大学生。\n\n《",
+      "seconds": 91.5028470698744,
+      "tokens": 32,
+      "hit_limit": true
+    }
+  ]
+}

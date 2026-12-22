@@ -1,0 +1,66 @@
+{
+  "model": "models/Qwen1.5-MoE-A2.7B-Chat",
+  "adapter_sha256": "48cf2c3b735400443a7e0051860f64bcd9762a352fd5b96943afd592aa0c229f",
+  "adapter_parameters": 3145728,
+  "tensors": 192,
+  "adapter_bytes": 12608264,
+  "verified": true,
+  "nf4": false,
+  "limit": 32,
+  "results": [
+    {
+      "mode": "base",
+      "id": "E003",
+      "peak_mib": 27342.26220703125,
+      "answer": "在佛教的修行中，饮食被视为一种重要的生活实践，它既关乎身体健康，也与精神修养有关。《修习止观坐禅法",
+      "seconds": 11.495561179006472,
+      "tokens": 32,
+      "hit_limit": true
+    },
+    {
+      "mode": "lora",
+      "id": "E003",
+      "peak_mib": 27342.26220703125,
+      "answer": "《修習止觀坐禪法要》提到，過飽與過少都對身體有害。過飽會導致消化不良、心神",
+      "seconds": 0.8859066411387175,
+      "tokens": 32,
+      "hit_limit": true
+    },
+    {
+      "mode": "lora",
+      "id": "E017",
+      "peak_mib": 27340.01123046875,
+      "answer": "面对分歧时，先确认共同目标，再用事实和数据支持观点。不要只看对方的标签，而要说明自己的理由。\n（原文",
+      "seconds": 0.7960013251286,
+      "tokens": 32,
+      "hit_limit": true
+    },
+    {
+      "mode": "base",
+      "id": "E017",
+      "peak_mib": 27340.01123046875,
+      "answer": "在团队中遇到意见不合是很正常的，关键在于如何有效地进行讨论，避免互相贴标签。以下是一些建议：\n\n1. 建",
+      "seconds": 4.793878973927349,
+      "tokens": 32,
+      "hit_limit": true
+    },
+    {
+      "mode": "base",
+      "id": "E052",
+      "peak_mib": 27341.13720703125,
+      "answer": "《健康促进法》中并没有明确规定现代大学生每天必须睡满七小时。然而，该法的第二章\"健康促进与保护\"中提倡",
+      "seconds": 11.613635638030246,
+      "tokens": 32,
+      "hit_limit": true
+    },
+    {
+      "mode": "lora",
+      "id": "E052",
+      "peak_mib": 27341.13720703125,
+      "answer": "《大智度論》原文：佛言：「若人欲得長壽，當知是人必有智慧；若人欲得智慧",
+      "seconds": 15.873391557019204,
+      "tokens": 32,
+      "hit_limit": true
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "model": "models/Qwen1.5-MoE-A2.7B-Chat",
+  "adapter_sha256": "4b31e7d284a4a9ade2445c78fa1aa63d8755aef0207084595488cfebfe882d8a",
+  "adapter_parameters": 3145728,
+  "tensors": 192,
+  "adapter_bytes": 12608264,
+  "verified": true,
+  "nf4": true,
+  "results": [
+    {
+      "id": "E003",
+      "mode": "base",
+      "answer": "《修习止观坐禅法要》是佛教经典，其中并没有直接谈到“调和饮食”的内容。不过，根据佛教的教义",
+      "seconds": 1.1875987839885056,
+      "tokens": 32,
+      "hit_limit": true
+    },
+    {
+      "id": "E003",
+      "mode": "qlora",
+      "answer": "《修習止觀坐禪法要》提到，過飽會使心神昏亂，而過少則會使心神疲倦",
+      "seconds": 1.3436412960290909,
+      "tokens": 32,
+      "hit_limit": true
+    },
+    {
+      "id": "E017",
+      "mode": "qlora",
+      "answer": "在分歧中保持开放和尊重，不贴标签。先确认共同目标，再讨论具体方案；避免贬低或否定他人的观点。\n（",
+      "seconds": 1.3309036421123892,
+      "tokens": 32,
+      "hit_limit": true
+    },
+    {
+      "id": "E017",
+      "mode": "base",
+      "answer": "在团队中遇到对项目路径的分歧是很常见的，但是贴标签只会加剧矛盾，而不是解决问题。以下是一些建议，可以帮助你们进行有效的",
+      "seconds": 1.18477592500858,
+      "tokens": 32,
+      "hit_limit": true
+    },
+    {
+      "id": "E052",
+      "mode": "base",
+      "answer": "目前并没有一部具体的法律规定现代大学生必须每天睡眠至少7小时。然而，世界卫生组织和美国睡眠基金会等机构推荐，18-26",
+      "seconds": 1.1778284849133343,
+      "tokens": 32,
+      "hit_limit": true
+    },
+    {
+      "id": "E052",
+      "mode": "qlora",
+      "answer": "《大般涅槃經》卷一：“佛告須菩提：『若諸菩薩，欲得無上正等覺道，當知",
+      "seconds": 1.339979408076033,
+      "tokens": 32,
+      "hit_limit": true
+    }
+  ],
+  "checkpoints": [
+    {
+      "utc": "2026-12-21T23:13:08+00:00",
+      "other_gpu_processes": 0
+    },
+    {
+      "utc": "2026-12-21T23:13:24+00:00",
+      "other_gpu_processes": 0
+    },
+    {
+      "utc": "2026-12-21T23:13:25+00:00",
+      "other_gpu_processes": 0
+    },
+    {
+      "utc": "2026-12-21T23:13:25+00:00",
+      "other_gpu_processes": 0
+    },
+    {
+      "utc": "2026-12-21T23:13:27+00:00",
+      "other_gpu_processes": 0
+    },
+    {
+      "utc": "2026-12-21T23:13:27+00:00",
+      "other_gpu_processes": 0
+    },
+    {
+      "utc": "2026-12-21T23:13:28+00:00",
+      "other_gpu_processes": 0
+    },
+    {
+      "utc": "2026-12-21T23:13:28+00:00",
+      "other_gpu_processes": 0
+    },
+    {
+      "utc": "2026-12-21T23:13:29+00:00",
+      "other_gpu_processes": 0
+    },
+    {
+      "utc": "2026-12-21T23:13:29+00:00",
+      "other_gpu_processes": 0
+    },
+    {
+      "utc": "2026-12-21T23:13:31+00:00",
+      "other_gpu_processes": 0
+    },
+    {
+      "utc": "2026-12-21T23:13:31+00:00",
+      "other_gpu_processes": 0
+    },
+    {
+      "utc": "2026-12-21T23:13:32+00:00",
+      "other_gpu_processes": 0
+    }
+  ],
+  "matched_prior": 6
+}

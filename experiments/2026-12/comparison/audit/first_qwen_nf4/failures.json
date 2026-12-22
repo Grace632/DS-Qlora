@@ -1,0 +1,3 @@
+{
+  "qwen_nf4": "Command '['~/deepseek_buddha_qa/runs/20261221-moe-pairs/.venv/bin/python', '-u', 'src/train.py', '--config', 'configs/qwen_nf4.yaml']' returned non-zero exit status 1."
+}

@@ -1,0 +1,356 @@
+{
+  "base_vs_final/base": {
+    "questions": 52,
+    "detected_answers": 0,
+    "citations": 0,
+    "hidden_answers": 0,
+    "details": {}
+  },
+  "base_vs_final/qlora": {
+    "questions": 52,
+    "detected_answers": 17,
+    "citations": 17,
+    "hidden_answers": 17,
+    "details": {
+      "E001": {
+        "checks": [
+          {
+            "title": "摩訶止觀",
+            "quote": "《大般涅槃經》云：「眾生悉有佛性」，此是教門；今明「一切眾生皆有法性」，此是行門。",
+            "files": []
+          }
+        ],
+        "hidden": true
+      },
+      "E002": {
+        "checks": [
+          {
+            "title": "大智度論",
+            "quote": "復次，有人言：「如來無所著等正覺，為",
+            "files": []
+          }
+        ],
+        "hidden": true
+      },
+      "E003": {
+        "checks": [
+          {
+            "title": "大智度論",
+            "quote": "過飽則心神昏昧；過少則身羸力弱。",
+            "files": []
+          }
+        ],
+        "hidden": true
+      },
+      "E004": {
+        "checks": [
+          {
+            "title": "大智度論",
+            "quote": "善知識者，所謂外護善知識、同行善知識、教授善知識、成果善知識。",
+            "files": []
+          }
+        ],
+        "hidden": true
+      },
+      "E005": {
+        "checks": [
+          {
+            "title": "大智度論",
+            "quote": "如《法華經》中說：「佛以方便力故，為聲聞說四諦、辟支佛道，為菩薩說六波羅蜜；若人但聞是語，不解其意，是名為失。",
+            "files": []
+          }
+        ],
+        "hidden": true
+      },
+      "E006": {
+        "checks": [
+          {
+            "title": "摩訶止觀",
+            "quote": "《大智度論》云：「布施能破慳貪，故名檀波�",
+            "files": []
+          }
+        ],
+        "hidden": true
+      },
+      "E013": {
+        "checks": [
+          {
+            "title": "大智度論",
+            "quote": "復次，若菩薩摩訶薩行般若波羅蜜時，知一切法皆不可得，無有堅固，亦無所住，是名為「堅」。",
+            "files": []
+          }
+        ],
+        "hidden": true
+      },
+      "E020": {
+        "checks": [
+          {
+            "title": "大智度論",
+            "quote": "若菩薩摩訶薩見是事已，心不驚、不怖、不畏，當作是念：『我今應當學般若波羅蜜，亦當教人令�",
+            "files": []
+          }
+        ],
+        "hidden": true
+      },
+      "E024": {
+        "checks": [
+          {
+            "title": "妙法蓮華經",
+            "quote": "若見無量百千萬億眾生，受諸苦惱，聞如是等十方世界中，諸佛所說，悉能受持；又能誦念，思惟觀察，隨順修行，皆得善利。",
+            "files": []
+          }
+        ],
+        "hidden": true
+      },
+      "E029": {
+        "checks": [
+          {
+            "title": "大智度論",
+            "quote": "若有人言：「是法不應作，是法不應說；是法不應行，是法不應住。",
+            "files": []
+          }
+        ],
+        "hidden": true
+      },
+      "E032": {
+        "checks": [
+          {
+            "title": "妙法蓮華經",
+            "quote": "若見無量百千萬億眾生，受諸苦惱，聞是深經，不受、不讀、不解其義，不能為人分別說之，則為自欺亦欺於佛。",
+            "files": []
+          }
+        ],
+        "hidden": true
+      },
+      "E036": {
+        "checks": [
+          {
+            "title": "修習止觀坐禪法要",
+            "quote": "若行者欲得一切佛法，先持淨戒勤求諸禪智慧；若不持戒而修定慧，無有是處。",
+            "files": []
+          }
+        ],
+        "hidden": true
+      },
+      "E041": {
+        "checks": [
+          {
+            "title": "大智度論",
+            "quote": "如《大般涅槃經》說：「依法不依人」。",
+            "files": []
+          }
+        ],
+        "hidden": true
+      },
+      "E044": {
+        "checks": [
+          {
+            "title": "大智度論",
+            "quote": "《法華經》云「以方便力故，於一佛乘分別說三」；《四教義》明五種方便：善巧方便",
+            "files": []
+          }
+        ],
+        "hidden": true
+      },
+      "E047": {
+        "checks": [
+          {
+            "title": "大智度論",
+            "quote": "復次，《楞伽經》中說八部經，何以故但取此八部經中一品為證？",
+            "files": []
+          }
+        ],
+        "hidden": true
+      },
+      "E049": {
+        "checks": [
+          {
+            "title": "摩訶止觀",
+            "quote": "若依《大智度論》，佛說「菩薩應作是念：『我當勤精進，如救頭然；如救頭燃，如救頭然。』",
+            "files": []
+          }
+        ],
+        "hidden": true
+      },
+      "E052": {
+        "checks": [
+          {
+            "title": "妙法蓮華經",
+            "quote": "若復有人受持、讀誦、解說、書寫是法華經者，當知是人則見釋迦牟尼佛，如阿難等，亦見多寶如來塔，恭敬供養；又見多劫以前諸分身菩薩，亦",
+            "files": []
+          }
+        ],
+        "hidden": true
+      }
+    }
+  },
+  "official30_base_vs_final/base": {
+    "questions": 30,
+    "detected_answers": 0,
+    "citations": 0,
+    "hidden_answers": 0,
+    "details": {}
+  },
+  "official30_base_vs_final/qlora": {
+    "questions": 30,
+    "detected_answers": 14,
+    "citations": 14,
+    "hidden_answers": 14,
+    "details": {
+      "O08": {
+        "checks": [
+          {
+            "title": "大智度論",
+            "quote": "若菩薩摩訶薩行般若波羅蜜時，不見法生、不見法滅；不見法生故不取，不見法滅故不捨。",
+            "files": []
+          }
+        ],
+        "hidden": true
+      },
+      "O10": {
+        "checks": [
+          {
+            "title": "妙法蓮華經",
+            "quote": "若見如來常在不涅槃，信解此法，是人得近阿耨多羅三藐三菩提；是故應當一心自生是信。",
+            "files": []
+          }
+        ],
+        "hidden": true
+      },
+      "O15": {
+        "checks": [
+          {
+            "title": "修習止觀坐禪法要",
+            "quote": "若心緣異事，攝心不攝口；口業無記事，攝口不攝心。",
+            "files": []
+          }
+        ],
+        "hidden": true
+      },
+      "O17": {
+        "checks": [
+          {
+            "title": "修習止觀坐禪法要",
+            "quote": "若心緣異境發動煩惱者，應當修止以破壞之；若於坐中身心調適，覺身安樂，從此已後，還生貪著，即當復止，令不生愛。",
+            "files": []
+          }
+        ],
+        "hidden": true
+      },
+      "O18": {
+        "checks": [
+          {
+            "title": "修心訣",
+            "quote": "若於一切時中，常起大悲，觀諸眾生，皆如赤子；又復常行十善，不自輕他，恒修己德，是名菩薩摩訶薩。",
+            "files": []
+          }
+        ],
+        "hidden": true
+      },
+      "O22": {
+        "checks": [
+          {
+            "title": "修習止觀坐禪法要",
+            "quote": "若於一切時中，常行恭敬，不得輕慢；若起慢心，即應悔過。",
+            "files": []
+          }
+        ],
+        "hidden": true
+      },
+      "O23": {
+        "checks": [
+          {
+            "title": "大智度論",
+            "quote": "復次，有人聞人說閑事，心中便悶塞不通。",
+            "files": []
+          }
+        ],
+        "hidden": true
+      },
+      "O24": {
+        "checks": [
+          {
+            "title": "修習止觀坐禪法要",
+            "quote": "若論事相，則有四種：一者、貪欲蓋；二者、瞋恚蓋；三者、睡眠蓋；四者、掉悔蓋。",
+            "files": []
+          }
+        ],
+        "hidden": true
+      },
+      "O25": {
+        "checks": [
+          {
+            "title": "修習止觀坐禪法要",
+            "quote": "若行者心調柔軟，能於一切煩惱中得自在者，則不須對治；若未調柔，應當對治。",
+            "files": []
+          }
+        ],
+        "hidden": true
+      },
+      "O26": {
+        "checks": [
+          {
+            "title": "摩訶止觀",
+            "quote": "若欲修習，先須調適，令身安靜；次當正念，攝心入定。",
+            "files": []
+          }
+        ],
+        "hidden": true
+      },
+      "O27": {
+        "checks": [
+          {
+            "title": "修習止觀坐禪法要",
+            "quote": "若心緣異境，起諸煩惱，以攀緣故，則能發業；若離妄想，則無有業；若修智慧、慈、悲，亦不造業。",
+            "files": []
+          }
+        ],
+        "hidden": true
+      },
+      "O28": {
+        "checks": [
+          {
+            "title": "摩訶止觀",
+            "quote": "若見他好，自恨不如，心生憂惱；見己勝人，便生歡喜。",
+            "files": []
+          }
+        ],
+        "hidden": true
+      },
+      "O29": {
+        "checks": [
+          {
+            "title": "大智度論",
+            "quote": "復次，計數、籌量、思惟分別故，作是念：「我當於此時中修習般若波羅蜜；我當於此時中修習禪定；我當於此時中修習尸羅、羼提、毘梨耶、禪那；我當於此時中修習般若波羅蜜。",
+            "files": []
+          }
+        ],
+        "hidden": true
+      },
+      "O30": {
+        "checks": [
+          {
+            "title": "妙法蓮華經",
+            "quote": "若人得聞是深妙法門者，心無慳吝，是則為具足檀波羅蜜；",
+            "files": []
+          }
+        ],
+        "hidden": true
+      }
+    }
+  },
+  "official30_system_base_vs_final/base": {
+    "questions": 30,
+    "detected_answers": 0,
+    "citations": 0,
+    "hidden_answers": 0,
+    "details": {}
+  },
+  "official30_system_base_vs_final/qlora": {
+    "questions": 30,
+    "detected_answers": 0,
+    "citations": 0,
+    "hidden_answers": 0,
+    "details": {}
+  }
+}

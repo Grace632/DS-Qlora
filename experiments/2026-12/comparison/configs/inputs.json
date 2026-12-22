@@ -1,0 +1,13 @@
+{
+  "data/sft/sft_5k_train.json": "49d3e5f90ddcaf397c9ebb808515b2c6c7114c1ab81fc1f861fb361c559abb22",
+  "data/sft/sft_v2_validation.json": "038e8beb0c75391885814f66e7f3c02f972be836cc3612bbab5cae7aad2c569d",
+  "data/sft/sft_v2_test.json": "dcafb4bf2c4c0d71e49981e0605d8d0956ca48fd8b4ca0c7a4f05294f6bc272d",
+  "data/evaluation/test_questions.json": "9efa740d4ff79053e084e1732cba7a6cb5e23574f67c1d0e00a50c31270b597e",
+  "data/evaluation/official_30_questions.json": "895352847e6873e563f9e11c06259f93292c61941e087666dde7a36ff34eb6a6",
+  "data/raw/cbeta/sources.json": "015d16e559c245652ee61f9992562b0ec6a5b90d9bdaa9f8d653cd06eb053de3",
+  "checkpoints/adapter_final/adapter_model.safetensors": "09f14a3f4406c661549e451ed3a393b66b0013adfc35cdeb3bde244f0b7b8b44",
+  "outputs/evaluation/base_vs_final.json": "6c5af3c1a68e2e6b87b0488bb8973768b09fc343fe4240135c3a270199e6ef1e",
+  "outputs/evaluation/official30_base_vs_final.json": "f56418cac2affdb92a61c9fb4f1de410ab1d55aae0584cee4d16ca5b0f90cb59",
+  "outputs/evaluation/heldout_final.json": "75f747d373429c57f9bad46c2fb9ba950e21225f6127a0dd8a28517efff17685",
+  "outputs/metrics/adapter_final_training.json": "2be497de3be2ad700b8f5e887c475f482a3fc23e0547e9fb6da0a22793a5054b"
+}

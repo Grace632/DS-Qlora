@@ -1,0 +1,50 @@
+BEGIN INTEGRATION ONLY deepseek_bf16
+`rope_scaling`'s factor field must be a float >= 1, got 40
+`rope_scaling`'s beta_fast field must be a float, got 32
+`rope_scaling`'s beta_slow field must be a float, got 1
+-05, "seconds": 0.16, "allocated_mib": 69.3}
+OPTIMIZER_STEP {"step": 7, "grad_norm_after_clip": 0.29562777280807495, "max_parameter_delta": 3.46972665283829e-05, "seconds": 0.16, "allocated_mib": 69.3}
+OPTIMIZER_STEP {"step": 8, "grad_norm_after_clip": 0.2799389958381653, "max_parameter_delta": 2.0850333385169506e-05, "seconds": 0.16, "allocated_mib": 69.3}
+{'loss': 11.5645, 'grad_norm': 0.2799389660358429, 'learning_rate': 2.061073738537635e-05, 'epoch': 0.8, 'num_input_tokens_seen': 5328, 'train_runtime': 1.6609, 'train_tokens_per_second': 3207.968}
+OPTIMIZER_STEP {"step": 9, "grad_norm_after_clip": 0.33887216448783875, "max_parameter_delta": 9.682436939328909e-06, "seconds": 0.16, "allocated_mib": 69.3}
+OPTIMIZER_STEP {"step": 10, "grad_norm_after_clip": 0.4053412675857544, "max_parameter_delta": 2.505839802324772e-06, "seconds": 0.16, "allocated_mib": 69.3}
+{'eval_loss': 11.583332061767578, 'eval_runtime': 0.0699, 'eval_samples_per_second': 57.209, 'eval_steps_per_second': 28.604, 'epoch': 1.0, 'num_input_tokens_seen': 6576}
+{'train_runtime': 2.086, 'train_samples_per_second': 19.175, 'train_steps_per_second': 4.794, 'train_loss': 11.563019275665283, 'epoch': 1.0, 'num_input_tokens_seen': 6576}
+VERIFIED {"optimizer_steps": 10, "nonzero_gradient_steps": 10, "parameter_update_steps": 10, "base_frozen_and_sampled_values_unchanged": true, "losses": [{"step": 1, "loss": 11.5718}, {"step": 4, "loss": 11.5699}, {"step": 8, "loss": 11.5645}], "validation_losses": [{"step": 10, "loss": 11.583332061767578}], "training_seconds": 2.08, "step_seconds": [0.53, 0.17, 0.16, 0.16, 0.16, 0.16, 0.16, 0.16, 0.16, 0.16], "peak_allocated_mib": 707.6, "peak_reserved_mib": 1338.0}
+MICROBATCHES 20 TRAIN_METRICS {"train_runtime": 2.086, "train_samples_per_second": 19.175, "train_steps_per_second": 4.794, "train_loss": 11.563019275665283, "epoch": 1.0, "num_input_tokens_seen": 6576}
+ADAPTER_SAVED [('adapter_config.json', 999), ('adapter_model.safetensors', 60472), ('checkpoint-10', 280)]
+
+RELOAD {'model': 'toy', 'adapter_sha256': 'e9b6300cc9392ed8f46ba14d3f7a4efbb80ef369b5286c79aa575e8a9d33654e', 'adapter_parameters': 14592, 'tensors': 16, 'adapter_bytes': 60472, 'verified': True, 'nf4': False}
+PASS INTEGRATION ONLY deepseek_bf16
+BEGIN INTEGRATION ONLY qwen_bf16
+5, "seconds": 0.24, "allocated_mib": 92.8}
+OPTIMIZER_STEP {"step": 7, "grad_norm_after_clip": 0.4087049067020416, "max_parameter_delta": 3.483577165752649e-05, "seconds": 0.24, "allocated_mib": 92.8}
+OPTIMIZER_STEP {"step": 8, "grad_norm_after_clip": 0.43850159645080566, "max_parameter_delta": 2.0914827473461628e-05, "seconds": 0.24, "allocated_mib": 92.8}
+{'loss': 11.9315, 'grad_norm': 0.43850162625312805, 'learning_rate': 2.061073738537635e-05, 'epoch': 0.8, 'num_input_tokens_seen': 4768, 'train_runtime': 2.176, 'train_tokens_per_second': 2191.144}
+OPTIMIZER_STEP {"step": 9, "grad_norm_after_clip": 0.43182480335235596, "max_parameter_delta": 9.783252608031034e-06, "seconds": 0.25, "allocated_mib": 92.8}
+OPTIMIZER_STEP {"step": 10, "grad_norm_after_clip": 0.553816556930542, "max_parameter_delta": 2.509856130927801e-06, "seconds": 0.24, "allocated_mib": 92.8}
+{'eval_loss': 11.950758934020996, 'eval_runtime': 0.1099, 'eval_samples_per_second': 36.397, 'eval_steps_per_second': 18.199, 'epoch': 1.0, 'num_input_tokens_seen': 5936}
+{'train_runtime': 2.8504, 'train_samples_per_second': 14.033, 'train_steps_per_second': 3.508, 'train_loss': 11.937732124328614, 'epoch': 1.0, 'num_input_tokens_seen': 5936}
+VERIFIED {"optimizer_steps": 10, "nonzero_gradient_steps": 10, "parameter_update_steps": 10, "base_frozen_and_sampled_values_unchanged": true, "losses": [{"step": 1, "loss": 11.9519}, {"step": 4, "loss": 11.9411}, {"step": 8, "loss": 11.9315}], "validation_losses": [{"step": 10, "loss": 11.950758934020996}], "training_seconds": 2.85, "step_seconds": [0.46, 0.25, 0.24, 0.23, 0.25, 0.24, 0.24, 0.24, 0.25, 0.24], "peak_allocated_mib": 789.4, "peak_reserved_mib": 1552.0}
+MICROBATCHES 20 TRAIN_METRICS {"train_runtime": 2.8504, "train_samples_per_second": 14.033, "train_steps_per_second": 3.508, "train_loss": 11.937732124328614, "epoch": 1.0, "num_input_tokens_seen": 5936}
+ADAPTER_SAVED [('adapter_config.json', 984), ('adapter_model.safetensors', 67584), ('checkpoint-10', 340)]
+
+The tokenizer you are loading from 'toy' with an incorrect regex pattern: https://huggingface.co/mistralai/Mistral-Small-3.1-24B-Instruct-2503/discussions/84#69121093e8b480e709447d5e. This will lead to incorrect tokenization. You should set the `fix_mistral_regex=True` flag when loading this tokenizer to fix this issue.
+RELOAD {'model': 'toy', 'adapter_sha256': '210cfe62e9ec4191b5b4ed9841743097bca326cac86bd7f391e4ec2cc7198f5c', 'adapter_parameters': 16384, 'tensors': 16, 'adapter_bytes': 67584, 'verified': True, 'nf4': False}
+PASS INTEGRATION ONLY qwen_bf16
+BEGIN INTEGRATION ONLY qwen_nf4
+225e-05, "seconds": 0.24, "allocated_mib": 92.9}
+OPTIMIZER_STEP {"step": 7, "grad_norm_after_clip": 0.5853538513183594, "max_parameter_delta": 3.502191975712776e-05, "seconds": 0.25, "allocated_mib": 92.9}
+OPTIMIZER_STEP {"step": 8, "grad_norm_after_clip": 0.6467872858047485, "max_parameter_delta": 2.1055631805211306e-05, "seconds": 0.25, "allocated_mib": 92.9}
+{'loss': 11.9363, 'grad_norm': 0.6467872858047485, 'learning_rate': 2.061073738537635e-05, 'epoch': 0.8, 'num_input_tokens_seen': 4768, 'train_runtime': 2.4224, 'train_tokens_per_second': 1968.335}
+OPTIMIZER_STEP {"step": 9, "grad_norm_after_clip": 0.6565546989440918, "max_parameter_delta": 9.742157999426126e-06, "seconds": 0.13, "allocated_mib": 92.9}
+OPTIMIZER_STEP {"step": 10, "grad_norm_after_clip": 0.7815089821815491, "max_parameter_delta": 2.51655001193285e-06, "seconds": 0.08, "allocated_mib": 92.9}
+{'eval_loss': 11.964323043823242, 'eval_runtime': 0.032, 'eval_samples_per_second': 124.812, 'eval_steps_per_second': 62.406, 'epoch': 1.0, 'num_input_tokens_seen': 5936}
+{'train_runtime': 2.7531, 'train_samples_per_second': 14.529, 'train_steps_per_second': 3.632, 'train_loss': 11.9402587890625, 'epoch': 1.0, 'num_input_tokens_seen': 5936}
+VERIFIED {"optimizer_steps": 10, "nonzero_gradient_steps": 10, "parameter_update_steps": 10, "base_frozen_and_sampled_values_unchanged": true, "losses": [{"step": 1, "loss": 11.9365}, {"step": 4, "loss": 11.9382}, {"step": 8, "loss": 11.9363}], "validation_losses": [{"step": 10, "loss": 11.964323043823242}], "training_seconds": 2.64, "step_seconds": [0.57, 0.26, 0.25, 0.26, 0.22, 0.24, 0.25, 0.25, 0.13, 0.08], "peak_allocated_mib": 789.6, "peak_reserved_mib": 1550.0}
+MICROBATCHES 20 TRAIN_METRICS {"train_runtime": 2.7531, "train_samples_per_second": 14.529, "train_steps_per_second": 3.632, "train_loss": 11.9402587890625, "epoch": 1.0, "num_input_tokens_seen": 5936}
+ADAPTER_SAVED [('adapter_config.json', 984), ('adapter_model.safetensors', 67584), ('checkpoint-10', 340)]
+
+The tokenizer you are loading from 'toy' with an incorrect regex pattern: https://huggingface.co/mistralai/Mistral-Small-3.1-24B-Instruct-2503/discussions/84#69121093e8b480e709447d5e. This will lead to incorrect tokenization. You should set the `fix_mistral_regex=True` flag when loading this tokenizer to fix this issue.
+RELOAD {'model': 'toy', 'adapter_sha256': '3323ae643ed0750643198133873062f654c3bbdc36eaf09c76899f27e3aeb499', 'adapter_parameters': 16384, 'tensors': 16, 'adapter_bytes': 67584, 'verified': True, 'nf4': True}
+PASS INTEGRATION ONLY qwen_nf4

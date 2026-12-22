@@ -1,0 +1,9 @@
+{
+  "model": "models/Qwen1.5-MoE-A2.7B-Chat",
+  "adapter_sha256": "48cf2c3b735400443a7e0051860f64bcd9762a352fd5b96943afd592aa0c229f",
+  "adapter_parameters": 3145728,
+  "tensors": 192,
+  "adapter_bytes": 12608264,
+  "verified": true,
+  "nf4": false
+}

@@ -1,0 +1,29 @@
+`rope_scaling`'s factor field must be a float >= 1, got 40
+`rope_scaling`'s beta_fast field must be a float, got 32
+`rope_scaling`'s beta_slow field must be a float, got 1
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:03<00:11,  3.90s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:07<00:07,  3.91s/it]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:11<00:03,  3.94s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:14<00:00,  3.40s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:14<00:00,  3.59s/it]
+`rope_scaling`'s factor field must be a float >= 1, got 40
+`rope_scaling`'s beta_fast field must be a float, got 32
+`rope_scaling`'s beta_slow field must be a float, got 1
+RELOAD {'model': 'models/DeepSeek-V2-Lite-Chat', 'adapter_sha256': '09f14a3f4406c661549e451ed3a393b66b0013adfc35cdeb3bde244f0b7b8b44', 'adapter_parameters': 3552768, 'tensors': 216, 'adapter_bytes': 14240392, 'verified': True, 'nf4': True}
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+deepseek_nf4 6 matches [('base', 'E003', 1.674), ('qlora', 'E003', 1.835), ('qlora', 'E017', 1.862), ('base', 'E017', 1.731), ('base', 'E052', 1.822), ('qlora', 'E052', 2.117)]
+`rope_scaling`'s factor field must be a float >= 1, got 40
+`rope_scaling`'s beta_fast field must be a float, got 32
+`rope_scaling`'s beta_slow field must be a float, got 1
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:00<00:01,  1.75it/s]Loading checkpoint shards:  50%|█████     | 2/4 [00:01<00:01,  1.93it/s]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:01<00:00,  2.00it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:01<00:00,  2.33it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:01<00:00,  2.16it/s]
+`rope_scaling`'s factor field must be a float >= 1, got 40
+`rope_scaling`'s beta_fast field must be a float, got 32
+`rope_scaling`'s beta_slow field must be a float, got 1
+RELOAD {'model': 'models/DeepSeek-V2-Lite-Chat', 'adapter_sha256': 'fbcd9b75fa5fefa4c3acc36ad16c6bbcd2e10c5ff411da01e46e081e123295b9', 'adapter_parameters': 3552768, 'tensors': 216, 'adapter_bytes': 14240392, 'verified': True, 'nf4': False}
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+deepseek_bf16 6 matches [('base', 'E003', 1.167), ('lora', 'E003', 1.272), ('lora', 'E017', 1.31), ('base', 'E017', 1.177), ('base', 'E052', 1.087), ('lora', 'E052', 1.326)]
+Loading checkpoint shards:   0%|          | 0/8 [00:00<?, ?it/s]Loading checkpoint shards:  12%|█▎        | 1/8 [00:01<00:10,  1.54s/it]Loading checkpoint shards:  25%|██▌       | 2/8 [00:03<00:09,  1.60s/it]Loading checkpoint shards:  38%|███▊      | 3/8 [00:04<00:08,  1.62s/it]Loading checkpoint shards:  50%|█████     | 4/8 [00:06<00:06,  1.63s/it]Loading checkpoint shards:  62%|██████▎   | 5/8 [00:08<00:04,  1.63s/it]Loading checkpoint shards:  75%|███████▌  | 6/8 [00:09<00:03,  1.62s/it]Loading checkpoint shards:  88%|████████▊ | 7/8 [00:11<00:01,  1.61s/it]Loading checkpoint shards: 100%|██████████| 8/8 [00:11<00:00,  1.16s/it]Loading checkpoint shards: 100%|██████████| 8/8 [00:11<00:00,  1.44s/it]
+RELOAD {'model': 'models/Qwen1.5-MoE-A2.7B-Chat', 'adapter_sha256': '4b31e7d284a4a9ade2445c78fa1aa63d8755aef0207084595488cfebfe882d8a', 'adapter_parameters': 3145728, 'tensors': 192, 'adapter_bytes': 12608264, 'verified': True, 'nf4': True}
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+qwen_nf4 6 matches [('base', 'E003', 1.188), ('qlora', 'E003', 1.344), ('qlora', 'E017', 1.331), ('base', 'E017', 1.185), ('base', 'E052', 1.178), ('qlora', 'E052', 1.34)]
+Loading checkpoint shards:   0%|          | 0/8 [00:00<?, ?it/s]Loading checkpoint shards:  12%|█▎        | 1/8 [00:00<00:03,  1.92it/s]Loading checkpoint shards:  25%|██▌       | 2/8 [00:00<00:02,  2.31it/s]Loading checkpoint shards:  38%|███▊      | 3/8 [00:01<00:01,  2.52it/s]Loading checkpoint shards:  50%|█████     | 4/8 [00:01<00:01,  2.83it/s]Loading checkpoint shards:  62%|██████▎   | 5/8 [00:01<00:00,  3.23it/s]Loading checkpoint shards:  75%|███████▌  | 6/8 [00:01<00:00,  3.54it/s]Loading checkpoint shards:  88%|████████▊ | 7/8 [00:02<00:00,  3.78it/s]Loading checkpoint shards: 100%|██████████| 8/8 [00:02<00:00,  3.55it/s]
+RELOAD {'model': 'models/Qwen1.5-MoE-A2.7B-Chat', 'adapter_sha256': '48cf2c3b735400443a7e0051860f64bcd9762a352fd5b96943afd592aa0c229f', 'adapter_parameters': 3145728, 'tensors': 192, 'adapter_bytes': 12608264, 'verified': True, 'nf4': False}
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+qwen_bf16 6 matches [('base', 'E003', 0.57), ('lora', 'E003', 0.751), ('lora', 'E017', 0.746), ('base', 'E017', 0.642), ('base', 'E052', 0.639), ('lora', 'E052', 0.722)]
+COMPLETED

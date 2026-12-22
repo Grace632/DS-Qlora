@@ -1,5 +1,11 @@
 # DeepSeek 佛教经典问答助手
 
+**[2026 年 12 月实验与汇报材料](experiments/2026-12/)**　新增使用 5,000 条样本的完整训练实验、DeepSeek 与 Qwen-MoE 的 LoRA / QLoRA 对照、四份最终适配器和 656 条配对回答。
+
+[对比分析](experiments/2026-12/comparison/对比分析.md) · [北邮模板汇报 PPT](experiments/2026-12/slides/BUPT-Buddhist-QA.pptx)
+
+## 早期小样本实验
+
 本项目使用 DeepSeek-V2-Lite-Chat 与 4-bit NF4 QLoRA，对佛教经典问答进行小规模监督微调，并提供交互推理、Base/QLoRA 配对评测和原典字面引文核验。它是课程实验原型，不构成佛学解释或修行建议。
 
 ## 技术方案

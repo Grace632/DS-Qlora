@@ -1,0 +1,16 @@
+`rope_scaling`'s factor field must be a float >= 1, got 40
+`rope_scaling`'s beta_fast field must be a float, got 32
+`rope_scaling`'s beta_slow field must be a float, got 1
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:01<00:04,  1.45s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:02<00:02,  1.41s/it]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:04<00:01,  1.40s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:05<00:00,  1.21s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:05<00:00,  1.28s/it]
+model_class transformers.models.deepseek_v2.modeling_deepseek_v2 DeepseekV2ForCausalLM
+NF4_layers 5181
+attention_targets [('model.layers.0.self_attn.q_proj', 2048, 3072), ('model.layers.0.self_attn.kv_a_proj_with_mqa', 2048, 576), ('model.layers.0.self_attn.kv_b_proj', 512, 4096), ('model.layers.0.self_attn.o_proj', 2048, 2048)]
+`rope_scaling`'s factor field must be a float >= 1, got 40
+`rope_scaling`'s beta_fast field must be a float, got 32
+`rope_scaling`'s beta_slow field must be a float, got 1
+adapter_loaded checkpoints/adapter_final verified_tensors 216 exact_round_trip True
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+ANSWER  面对学习和生活中的压力，可以尝试调整心态，找到适合自己的放松方式，比如进行体育锻炼、听音乐或与朋友交流，以缓解压力。
+
+《大智度論》原文：菩薩摩訶薩行般若波羅蜜時，不見諸法若生、若滅，不見諸法若垢、若淨，不見諸法若增、若減，不見諸法若取、若捨，不見諸法若起、若
+{"elapsed_seconds": 14.81, "peak_allocated_mib": 14778.9, "peak_reserved_mib": 15132.0}

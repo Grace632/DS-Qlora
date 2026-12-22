@@ -1,0 +1,15 @@
+`rope_scaling`'s factor field must be a float >= 1, got 40
+`rope_scaling`'s beta_fast field must be a float, got 32
+`rope_scaling`'s beta_slow field must be a float, got 1
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:06<00:19,  6.54s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:14<00:14,  7.27s/it]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:22<00:07,  7.64s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:28<00:00,  6.84s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:28<00:00,  7.00s/it]
+`rope_scaling`'s factor field must be a float >= 1, got 40
+`rope_scaling`'s beta_fast field must be a float, got 32
+`rope_scaling`'s beta_slow field must be a float, got 1
+RELOAD {'model': 'models/DeepSeek-V2-Lite-Chat', 'adapter_sha256': '09f14a3f4406c661549e451ed3a393b66b0013adfc35cdeb3bde244f0b7b8b44', 'adapter_parameters': 3552768, 'tensors': 216, 'adapter_bytes': 14240392, 'verified': True, 'nf4': True}
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+SPEED base E003 32 35.64
+SPEED qlora E003 32 79.671
+SPEED qlora E017 32 81.683
+SPEED base E017 32 80.488
+SPEED base E052 32 28.855
+SPEED qlora E052 32 91.503

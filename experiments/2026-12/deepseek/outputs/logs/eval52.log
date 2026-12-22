@@ -1,0 +1,19 @@
+`rope_scaling`'s factor field must be a float >= 1, got 40
+`rope_scaling`'s beta_fast field must be a float, got 32
+`rope_scaling`'s beta_slow field must be a float, got 1
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:01<00:04,  1.44s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:02<00:02,  1.41s/it]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:04<00:01,  1.40s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:05<00:00,  1.21s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:05<00:00,  1.28s/it]
+model_class transformers.models.deepseek_v2.modeling_deepseek_v2 DeepseekV2ForCausalLM
+NF4_layers 5181
+attention_targets [('model.layers.0.self_attn.q_proj', 2048, 3072), ('model.layers.0.self_attn.kv_a_proj_with_mqa', 2048, 576), ('model.layers.0.self_attn.kv_b_proj', 512, 4096), ('model.layers.0.self_attn.o_proj', 2048, 2048)]
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+{"evaluated": 5, "total": 52, "elapsed_seconds": 60.7}
+{"evaluated": 10, "total": 52, "elapsed_seconds": 109.8}
+{"evaluated": 15, "total": 52, "elapsed_seconds": 165.1}
+{"evaluated": 20, "total": 52, "elapsed_seconds": 213.7}
+{"evaluated": 25, "total": 52, "elapsed_seconds": 259.7}
+{"evaluated": 30, "total": 52, "elapsed_seconds": 305.3}
+{"evaluated": 35, "total": 52, "elapsed_seconds": 347.2}
+{"evaluated": 40, "total": 52, "elapsed_seconds": 393.2}
+{"evaluated": 45, "total": 52, "elapsed_seconds": 437.8}
+{"evaluated": 50, "total": 52, "elapsed_seconds": 499.2}
+SAVED outputs/evaluation/base_vs_final.json questions 52 seconds 515.9

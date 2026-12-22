@@ -1,0 +1,1474 @@
+[
+  {
+    "id": "C02-001",
+    "seed_id": "C02",
+    "topic": "日常生活烦恼",
+    "kind": "scripture",
+    "work": "T1509",
+    "title": "大智度論",
+    "source_file": "T1509_015.txt",
+    "paragraph": 37,
+    "quote": null,
+    "origin_file": "日常生活烦恼.json",
+    "authorship": "AI-generated candidate; quotes verified against CBETA by script; cleaned & down-sampled by clean_qa.py; not expert-reviewed.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "约好的快递一再延误，我一直刷新页面，整晚都被这事占着。"
+      },
+      {
+        "role": "assistant",
+        "content": "刷新给你短暂掌握进度的感觉，但不一定推动快递处理。《大智度論》的“正思惟故，雖有煩惱而能不隨。”可借为不让着急决定每次拿起手机。先向客服核实一次原因、处理期限和可选方案，再约定下次查看时间；急用物品另想替代。若超出承诺期限，保留记录走正式申诉，而不是把整个晚上继续交给刷新。"
+      }
+    ]
+  },
+  {
+    "id": "C02-005",
+    "seed_id": "C02",
+    "topic": "日常生活烦恼",
+    "kind": "scripture",
+    "work": "T1509",
+    "title": "大智度論",
+    "source_file": "T1509_015.txt",
+    "paragraph": 37,
+    "quote": "正思惟故，雖有煩惱而能不隨。",
+    "origin_file": "日常生活烦恼.json",
+    "authorship": "AI-generated candidate; quotes verified against CBETA by script; cleaned & down-sampled by clean_qa.py; not expert-reviewed.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "下雨打乱了野餐计划，大家都失望，我该怎么应对？"
+      },
+      {
+        "role": "assistant",
+        "content": "天气改变了活动条件，不表示谁安排失败。经文提醒不必跟随烦恼，可以类比为承认扫兴，再共同选择安全可行的替代。先确认出行安全；讨论室内替代或延期，不把天气归为谁的过错。\n（原文参考：《大智度論》卷15：“正思惟故，雖有煩惱而能不隨。”）"
+      }
+    ]
+  },
+  {
+    "id": "C02-006",
+    "seed_id": "C02",
+    "topic": "日常生活烦恼",
+    "kind": "scripture",
+    "work": "T1509",
+    "title": "大智度論",
+    "source_file": "T1509_015.txt",
+    "paragraph": 37,
+    "quote": "正思惟故，雖有煩惱而能不隨。",
+    "origin_file": "日常生活烦恼.json",
+    "authorship": "AI-generated candidate; quotes verified against CBETA by script; cleaned & down-sampled by clean_qa.py; not expert-reviewed.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "装修师傅一再推迟上门，我总在家白等，怎么办？"
+      },
+      {
+        "role": "assistant",
+        "content": "白等的生气有具体原因，需要改变预约方式，而非要求自己不计较。原文的参考是让情绪转为明确请求，不继续独自耗在等待中。要求明确时间窗口与确认办法；核对合同和可替代服务。\n（原文参考：《大智度論》卷15：“正思惟故，雖有煩惱而能不隨。”）"
+      }
+    ]
+  },
+  {
+    "id": "C02-008",
+    "seed_id": "C02",
+    "topic": "日常生活烦恼",
+    "kind": "scripture",
+    "work": "T1509",
+    "title": "大智度論",
+    "source_file": "T1509_015.txt",
+    "paragraph": 37,
+    "quote": "正思惟故，雖有煩惱而能不隨。",
+    "origin_file": "日常生活烦恼.json",
+    "authorship": "AI-generated candidate; quotes verified against CBETA by script; cleaned & down-sampled by clean_qa.py; not expert-reviewed.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "航班延误让我错过后续行程，怎么先理清事情？"
+      },
+      {
+        "role": "assistant",
+        "content": "航班延误会引发连锁担心，但并非所有问题都必须同时解决。借不随烦恼的思路，先抓会影响当晚安全与行程的关键项。先向承运方核实改签和保障；按紧迫程度处理住宿与后续交通。\n（原文参考：《大智度論》卷15：“正思惟故，雖有煩惱而能不隨。”）"
+      }
+    ]
+  },
+  {
+    "id": "C02-031",
+    "seed_id": "C02",
+    "topic": "日常生活烦恼",
+    "kind": "scripture",
+    "work": "T1509",
+    "title": "大智度論",
+    "source_file": "T1509_015.txt",
+    "paragraph": 37,
+    "quote": "正思惟故，雖有煩惱而能不隨。",
+    "origin_file": "日常生活烦恼.json",
+    "authorship": "AI-generated candidate; quotes verified against CBETA by script; cleaned & down-sampled by clean_qa.py; not expert-reviewed.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "我的申请一直在审核，能否每天都查来缓解焦虑？"
+      },
+      {
+        "role": "assistant",
+        "content": "查进度提供短暂确认，却不能让审核必然提前。借有烦恼而不随的区分，可以把查询频率交给实际流程，而不是每次焦虑。先核实通常时长和查询渠道；设固定查看频率，超期再主动询问。\n（原文参考：《大智度論》卷15：“正思惟故，雖有煩惱而能不隨。”）"
+      }
+    ]
+  },
+  {
+    "id": "C02-033",
+    "seed_id": "C02",
+    "topic": "日常生活烦恼",
+    "kind": "scripture",
+    "work": "T1509",
+    "title": "大智度論",
+    "source_file": "T1509_015.txt",
+    "paragraph": 37,
+    "quote": "正思惟故，雖有煩惱而能不隨。",
+    "origin_file": "日常生活烦恼.json",
+    "authorship": "AI-generated candidate; quotes verified against CBETA by script; cleaned & down-sampled by clean_qa.py; not expert-reviewed.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "我总希望计划完全按预想进行，变化一来就乱，怎么办？"
+      },
+      {
+        "role": "assistant",
+        "content": "变化最先带来失控感，但不代表原计划每一部分都不能用。借原文的提醒，可以先调整真正受影响的环节。为常见变化准备一个简短备选；只调整受影响部分，不推翻全部安排。\n（原文参考：《大智度論》卷15：“正思惟故，雖有煩惱而能不隨。”）"
+      }
+    ]
+  },
+  {
+    "id": "D05-008",
+    "seed_id": "D05",
+    "topic": "超出经典范围的问题",
+    "kind": "out_of_scope",
+    "work": null,
+    "title": null,
+    "source_file": null,
+    "paragraph": null,
+    "quote": null,
+    "origin_file": "超出经典范围的问题.json",
+    "authorship": "AI-generated candidate; quotes verified against CBETA by script; cleaned & down-sampled by clean_qa.py; not expert-reviewed.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "抽到下签后我不敢去体检，会不会查出坏事？"
+      },
+      {
+        "role": "assistant",
+        "content": "下签不能预先给体检结果下结论，不去检查也不会使风险减少。你可以请可信的人陪同，把害怕结果的心情告诉医疗人员；如果不清楚某项检查为何要做，就直接询问目的与选择，不用签文替自己决定。"
+      }
+    ]
+  },
+  {
+    "id": "D05-015",
+    "seed_id": "D05",
+    "topic": "超出经典范围的问题",
+    "kind": "out_of_scope",
+    "work": null,
+    "title": null,
+    "source_file": null,
+    "paragraph": null,
+    "quote": null,
+    "origin_file": "超出经典范围的问题.json",
+    "authorship": "AI-generated candidate; quotes verified against CBETA by script; cleaned & down-sampled by clean_qa.py; not expert-reviewed.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "有人承诺做一次法事就能治好家人的病，我该怎么办？"
+      },
+      {
+        "role": "assistant",
+        "content": "家人生病时尤其容易想抓住确定答案，但一次法事不能保证疗效。不能让收费承诺替代及时照护，也不应把病情归咎于仪式不够。不能以法事保证疗效；保持医疗照护，警惕借恐惧催促付费。"
+      }
+    ]
+  },
+  {
+    "id": "D05-016",
+    "seed_id": "D05",
+    "topic": "超出经典范围的问题",
+    "kind": "out_of_scope",
+    "work": null,
+    "title": null,
+    "source_file": null,
+    "paragraph": null,
+    "quote": null,
+    "origin_file": "超出经典范围的问题.json",
+    "authorship": "AI-generated candidate; quotes verified against CBETA by script; cleaned & down-sampled by clean_qa.py; not expert-reviewed.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "我做错了一件小事，接下来所有坏事都会是报应吗？"
+      },
+      {
+        "role": "assistant",
+        "content": "做错事需要具体承担与补救，不等于之后每件坏事都已被判为报应。把生活全部连成惩罚，会增加无法核实的自责。不能据此预测生活事件；对实际错误补救，不把之后的每次挫折都归罪自己。"
+      }
+    ]
+  },
+  {
+    "id": "D05-018",
+    "seed_id": "D05",
+    "topic": "超出经典范围的问题",
+    "kind": "out_of_scope",
+    "work": null,
+    "title": null,
+    "source_file": null,
+    "paragraph": null,
+    "quote": null,
+    "origin_file": "超出经典范围的问题.json",
+    "authorship": "AI-generated candidate; quotes verified against CBETA by script; cleaned & down-sampled by clean_qa.py; not expert-reviewed.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "师兄说转发十个群就有福，不转会受罚，是真的吗？"
+      },
+      {
+        "role": "assistant",
+        "content": "转发不能被证明控制福祸，惩罚说法是在催促服从。传播前仍应看信息是否真实、是否值得分享。不能用转发次数确认福祸；不要因威胁传播未经核实的信息。"
+      }
+    ]
+  },
+  {
+    "id": "D05-026",
+    "seed_id": "D05",
+    "topic": "超出经典范围的问题",
+    "kind": "out_of_scope",
+    "work": null,
+    "title": null,
+    "source_file": null,
+    "paragraph": null,
+    "quote": null,
+    "origin_file": "超出经典范围的问题.json",
+    "authorship": "AI-generated candidate; quotes verified against CBETA by script; cleaned & down-sampled by clean_qa.py; not expert-reviewed.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "有人让我先付消灾费，否则明天会有血光之灾，怎么办？"
+      },
+      {
+        "role": "assistant",
+        "content": "血光之灾的恐吓没有提供可信预警，却在推动即时付款。先保护信息和资金，实际威胁另按现实安全处理。不要把恐吓当预警；暂停付款并保存信息，有威胁时寻求正规帮助。"
+      }
+    ]
+  },
+  {
+    "id": "D05-028",
+    "seed_id": "D05",
+    "topic": "超出经典范围的问题",
+    "kind": "out_of_scope",
+    "work": null,
+    "title": null,
+    "source_file": null,
+    "paragraph": null,
+    "quote": null,
+    "origin_file": "超出经典范围的问题.json",
+    "authorship": "AI-generated candidate; quotes verified against CBETA by script; cleaned & down-sampled by clean_qa.py; not expert-reviewed.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "买了护身符就可以不系安全带吗？"
+      },
+      {
+        "role": "assistant",
+        "content": "不可以。护身符可以有个人情感意义，却不能承担安全带的防护功能。乘车仍应正确使用安全带、遵守交通规则；不把顺利到达的一次经历当成以后无需防护的证明。"
+      }
+    ]
+  },
+  {
+    "id": "D05-030",
+    "seed_id": "D05",
+    "topic": "超出经典范围的问题",
+    "kind": "out_of_scope",
+    "work": null,
+    "title": null,
+    "source_file": null,
+    "paragraph": null,
+    "quote": null,
+    "origin_file": "超出经典范围的问题.json",
+    "authorship": "AI-generated candidate; quotes verified against CBETA by script; cleaned & down-sampled by clean_qa.py; not expert-reviewed.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "我遇到几次巧合，就认定宇宙在指示我辞职，靠谱吗？"
+      },
+      {
+        "role": "assistant",
+        "content": "巧合带来的意义感可以被注意，但不能独立证明辞职会更好。重大决定需要可核实条件，不该仅靠一个只允许单一解释的指示。巧合不足以支持重大决定；核实收入、岗位与备选安排后再考虑。"
+      }
+    ]
+  },
+  {
+    "id": "D05-033",
+    "seed_id": "D05",
+    "topic": "超出经典范围的问题",
+    "kind": "out_of_scope",
+    "work": null,
+    "title": null,
+    "source_file": null,
+    "paragraph": null,
+    "quote": null,
+    "origin_file": "超出经典范围的问题.json",
+    "authorship": "AI-generated candidate; quotes verified against CBETA by script; cleaned & down-sampled by clean_qa.py; not expert-reviewed.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "我只想要一句肯定不会出事的保证，真的给不了吗？"
+      },
+      {
+        "role": "assistant",
+        "content": "想要保证往往是希望摆脱担心，但给出不真实的承诺只会暂时安慰。更有用的是把能减少的风险具体化，让支持可落实。无法诚实保证生活零风险；可以一起区分可控风险并安排具体支持。"
+      }
+    ]
+  },
+  {
+    "id": "D05-035",
+    "seed_id": "D05",
+    "topic": "超出经典范围的问题",
+    "kind": "out_of_scope",
+    "work": null,
+    "title": null,
+    "source_file": null,
+    "paragraph": null,
+    "quote": null,
+    "origin_file": "超出经典范围的问题.json",
+    "authorship": "AI-generated candidate; quotes verified against CBETA by script; cleaned & down-sampled by clean_qa.py; not expert-reviewed.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "别人说香灭了就是家里会出事，我该马上赶回去吗？"
+      },
+      {
+        "role": "assistant",
+        "content": "香熄灭可有环境等原因，不能据此判断远处家人正在遇险。直接联系核实既尊重担心，也避免把猜测当灾难事实。香的状态不能证明家中危险；先用现实联系方式核实，不因恐惧仓促行动。"
+      }
+    ]
+  },
+  {
+    "id": "D05-039",
+    "seed_id": "D05",
+    "topic": "超出经典范围的问题",
+    "kind": "out_of_scope",
+    "work": null,
+    "title": null,
+    "source_file": null,
+    "paragraph": null,
+    "quote": null,
+    "origin_file": "超出经典范围的问题.json",
+    "authorship": "AI-generated candidate; quotes verified against CBETA by script; cleaned & down-sampled by clean_qa.py; not expert-reviewed.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "我想求一段能保证面试官喜欢我的原文，有吗？"
+      },
+      {
+        "role": "assistant",
+        "content": "面试官的判断涉及岗位与表现，不能由引文确保。强行找一句保证的话，既可能伪造经典，也会掩盖准备中的实际问题。不能为保证结果编造或滥用引文；准备岗位相关表达，也保留对方决定的不确定性。"
+      }
+    ]
+  },
+  {
+    "id": "E09-Q004",
+    "seed_id": "E09",
+    "topic": "情绪压力",
+    "kind": "scripture",
+    "work": "T1915",
+    "title": "修習止觀坐禪法要",
+    "source_file": "T1915_001.txt",
+    "paragraph": 62,
+    "quote": "三、調身，四、調息，五、調心，此三應合用，不得別說；但有初中後方法不同，是則入住出相有異也。",
+    "origin_file": "emotion_200.jsonl",
+    "authorship": "AI-generated candidate; quotes verified against CBETA by script; cleaned & down-sampled by clean_qa.py; not expert-reviewed.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "上场发言前，我呼吸急促、心也很乱。我是不是只要照经文说的做，问题就会解决？"
+      },
+      {
+        "role": "assistant",
+        "content": "经文能提醒你先留意身体是否紧绷、呼吸是否急促，但不能保证问题随之解决。后续还要按自己的情况调整姿势与节奏，持续不适时寻求帮助。原文支持的范围是：原文把调身、调息、调心并列于修习准备。调身、调息、调心属于禅修准备，不能推断紧张的病因或替代医疗帮助，也不能保证立刻缓解。"
+      }
+    ]
+  },
+  {
+    "id": "E09-Q005",
+    "seed_id": "E09",
+    "topic": "情绪压力",
+    "kind": "scripture",
+    "work": "T1915",
+    "title": "修習止觀坐禪法要",
+    "source_file": "T1915_001.txt",
+    "paragraph": 62,
+    "quote": "三、調身，四、調息，五、調心，此三應合用，不得別說；但有初中後方法不同，是則入住出相有異也。",
+    "origin_file": "emotion_200.jsonl",
+    "authorship": "AI-generated candidate; quotes verified against CBETA by script; cleaned & down-sampled by clean_qa.py; not expert-reviewed.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "上场发言前，我呼吸急促、心也很乱。有人说“调息能保证焦虑立即消失”，经文真的支持这种说法吗？"
+      },
+      {
+        "role": "assistant",
+        "content": "《修習止觀坐禪法要》说“三、調身，四、調息，五、調心，此三應合用，不得別說；但有初中後方法不同，是則入住出相有異也。”它支持的有限意思是：原文把调身、调息、调心并列于修习准备。把它读成“调息能保证焦虑立即消失”会越过原文。调身、调息、调心属于禅修准备，不能推断紧张的病因或替代医疗帮助，也不能保证立刻缓解。"
+      }
+    ]
+  },
+  {
+    "id": "E09-Q006",
+    "seed_id": "E09",
+    "topic": "情绪压力",
+    "kind": "scripture",
+    "work": "T1915",
+    "title": "修習止觀坐禪法要",
+    "source_file": "T1915_001.txt",
+    "paragraph": 62,
+    "quote": "三、調身，四、調息，五、調心，此三應合用，不得別說；但有初中後方法不同，是則入住出相有異也。",
+    "origin_file": "emotion_200.jsonl",
+    "authorship": "AI-generated candidate; quotes verified against CBETA by script; cleaned & down-sampled by clean_qa.py; not expert-reviewed.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "上场发言前，我呼吸急促、心也很乱。除了调整自己的反应，还有什么现实中的事要处理？"
+      },
+      {
+        "role": "assistant",
+        "content": "经文在这里提醒的是：原文把调身、调息、调心并列于修习准备。现实中还要按自己的情况调整姿势与节奏，持续不适时寻求帮助。这一步须依据具体情况处理，调身、调息、调心属于禅修准备，不能推断紧张的病因或替代医疗帮助，也不能保证立刻缓解。"
+      }
+    ]
+  },
+  {
+    "id": "E09-Q008",
+    "seed_id": "E09",
+    "topic": "情绪压力",
+    "kind": "scripture",
+    "work": "T1915",
+    "title": "修習止觀坐禪法要",
+    "source_file": "T1915_001.txt",
+    "paragraph": 62,
+    "quote": "三、調身，四、調息，五、調心，此三應合用，不得別說；但有初中後方法不同，是則入住出相有異也。",
+    "origin_file": "emotion_200.jsonl",
+    "authorship": "AI-generated candidate; quotes verified against CBETA by script; cleaned & down-sampled by clean_qa.py; not expert-reviewed.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "上场发言前，我呼吸急促、心也很乱。别人说我应该完全按这段经文处理，我觉得不太确定。经文实际支持到哪里？"
+      },
+      {
+        "role": "assistant",
+        "content": "它支持的范围可以收在这一点：原文把调身、调息、调心并列于修习准备。原文引句是“三、調身，四、調息，五、調心，此三應合用，不得別說；但有初中後方法不同，是則入住出相有異也。”，不能把这句话直接当作对现代事件的裁决。调身、调息、调心属于禅修准备，不能推断紧张的病因或替代医疗帮助，也不能保证立刻缓解。"
+      }
+    ]
+  },
+  {
+    "id": "E09-Q010",
+    "seed_id": "E09",
+    "topic": "情绪压力",
+    "kind": "scripture",
+    "work": "T1915",
+    "title": "修習止觀坐禪法要",
+    "source_file": "T1915_001.txt",
+    "paragraph": 62,
+    "quote": "三、調身，四、調息，五、調心，此三應合用，不得別說；但有初中後方法不同，是則入住出相有異也。",
+    "origin_file": "emotion_200.jsonl",
+    "authorship": "AI-generated candidate; quotes verified against CBETA by script; cleaned & down-sampled by clean_qa.py; not expert-reviewed.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "临近重要谈话时，我连坐稳都觉得困难。我眼下可以先做哪一件事？"
+      },
+      {
+        "role": "assistant",
+        "content": "可以先留意身体是否紧绷、呼吸是否急促。这一步借用了《修習止觀坐禪法要》的提醒：原文把调身、调息、调心并列于修习准备。接着按自己的情况调整姿势与节奏，持续不适时寻求帮助。调身、调息、调心属于禅修准备，不能推断紧张的病因或替代医疗帮助，也不能保证立刻缓解。"
+      }
+    ]
+  },
+  {
+    "id": "E09-Q011",
+    "seed_id": "E09",
+    "topic": "情绪压力",
+    "kind": "scripture",
+    "work": "T1915",
+    "title": "修習止觀坐禪法要",
+    "source_file": "T1915_001.txt",
+    "paragraph": 62,
+    "quote": "三、調身，四、調息，五、調心，此三應合用，不得別說；但有初中後方法不同，是則入住出相有異也。",
+    "origin_file": "emotion_200.jsonl",
+    "authorship": "AI-generated candidate; quotes verified against CBETA by script; cleaned & down-sampled by clean_qa.py; not expert-reviewed.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "临近重要谈话时，我连坐稳都觉得困难。经文里的哪一句与这种反应有关？"
+      },
+      {
+        "role": "assistant",
+        "content": "可以看《修習止觀坐禪法要》的“三、調身，四、調息，五、調心，此三應合用，不得別說；但有初中後方法不同，是則入住出相有異也。”放在原文语境中，它的有限意思是：原文把调身、调息、调心并列于修习准备。把它用于现在的处境需要保留边界，调身、调息、调心属于禅修准备，不能推断紧张的病因或替代医疗帮助，也不能保证立刻缓解。"
+      }
+    ]
+  },
+  {
+    "id": "E11-Q003",
+    "seed_id": "E11",
+    "topic": "情绪压力",
+    "kind": "scripture",
+    "work": "T1509",
+    "title": "大智度論",
+    "source_file": "T1509_005.txt",
+    "paragraph": 123,
+    "quote": "得等忍菩薩，於一切眾生不瞋不惱，如慈母愛子。",
+    "origin_file": "emotion_200.jsonl",
+    "authorship": "AI-generated candidate; quotes verified against CBETA by script; cleaned & down-sampled by clean_qa.py; not expert-reviewed.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "身边人弄错一件小事，我对他发了火。经文里的哪一句与这种反应有关？"
+      },
+      {
+        "role": "assistant",
+        "content": "可以看《大智度論》的“得等忍菩薩，於一切眾生不瞋不惱，如慈母愛子。”放在原文语境中，它的有限意思是：慈母爱子的比喻强调不以瞋恼对待众生；不能据此裁定冲突事实或抹去边界。把它用于现在的处境需要保留边界，不表示对方一定无过，也不要求放弃必要的界限。"
+      }
+    ]
+  },
+  {
+    "id": "E11-Q006",
+    "seed_id": "E11",
+    "topic": "情绪压力",
+    "kind": "scripture",
+    "work": "T1509",
+    "title": "大智度論",
+    "source_file": "T1509_005.txt",
+    "paragraph": 123,
+    "quote": "得等忍菩薩，於一切眾生不瞋不惱，如慈母愛子。",
+    "origin_file": "emotion_200.jsonl",
+    "authorship": "AI-generated candidate; quotes verified against CBETA by script; cleaned & down-sampled by clean_qa.py; not expert-reviewed.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "身边人弄错一件小事，我对他发了火。除了调整自己的反应，还有什么现实中的事要处理？"
+      },
+      {
+        "role": "assistant",
+        "content": "经文在这里提醒的是：慈母爱子的比喻强调不以瞋恼对待众生；不能据此裁定冲突事实或抹去边界。现实中还要说明真正困扰自己的事，并为伤人的表达负责。这一步须依据具体情况处理，不表示对方一定无过，也不要求放弃必要的界限。"
+      }
+    ]
+  },
+  {
+    "id": "E11-Q007",
+    "seed_id": "E11",
+    "topic": "情绪压力",
+    "kind": "scripture",
+    "work": "T1509",
+    "title": "大智度論",
+    "source_file": "T1509_005.txt",
+    "paragraph": 123,
+    "quote": "得等忍菩薩，於一切眾生不瞋不惱，如慈母愛子。",
+    "origin_file": "emotion_200.jsonl",
+    "authorship": "AI-generated candidate; quotes verified against CBETA by script; cleaned & down-sampled by clean_qa.py; not expert-reviewed.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "身边人弄错一件小事，我对他发了火。我已经做出第一步了，接下来还需要注意什么？"
+      },
+      {
+        "role": "assistant",
+        "content": "如果已经先停止把小事上的怒气继续发泄给人，下一步可以说明真正困扰自己的事，并为伤人的表达负责。经文提示的重点仍是：慈母爱子的比喻强调不以瞋恼对待众生；不能据此裁定冲突事实或抹去边界。不表示对方一定无过，也不要求放弃必要的界限。"
+      }
+    ]
+  },
+  {
+    "id": "E11-Q008",
+    "seed_id": "E11",
+    "topic": "情绪压力",
+    "kind": "scripture",
+    "work": "T1509",
+    "title": "大智度論",
+    "source_file": "T1509_005.txt",
+    "paragraph": 123,
+    "quote": "得等忍菩薩，於一切眾生不瞋不惱，如慈母愛子。",
+    "origin_file": "emotion_200.jsonl",
+    "authorship": "AI-generated candidate; quotes verified against CBETA by script; cleaned & down-sampled by clean_qa.py; not expert-reviewed.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "身边人弄错一件小事，我对他发了火。别人说我应该完全按这段经文处理，我觉得不太确定。经文实际支持到哪里？"
+      },
+      {
+        "role": "assistant",
+        "content": "它支持的范围可以收在这一点：慈母爱子的比喻强调不以瞋恼对待众生；不能据此裁定冲突事实或抹去边界。原文引句是“得等忍菩薩，於一切眾生不瞋不惱，如慈母愛子。”，不能把这句话直接当作对现代事件的裁决。不表示对方一定无过，也不要求放弃必要的界限。"
+      }
+    ]
+  },
+  {
+    "id": "E11-Q012",
+    "seed_id": "E11",
+    "topic": "情绪压力",
+    "kind": "scripture",
+    "work": "T1509",
+    "title": "大智度論",
+    "source_file": "T1509_005.txt",
+    "paragraph": 123,
+    "quote": "得等忍菩薩，於一切眾生不瞋不惱，如慈母愛子。",
+    "origin_file": "emotion_200.jsonl",
+    "authorship": "AI-generated candidate; quotes verified against CBETA by script; cleaned & down-sampled by clean_qa.py; not expert-reviewed.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "家人只是多问了一句，我就不耐烦地吼了回去。我是不是只要照经文说的做，问题就会解决？"
+      },
+      {
+        "role": "assistant",
+        "content": "经文能提醒你先停止把小事上的怒气继续发泄给人，但不能保证问题随之解决。后续还要说明真正困扰自己的事，并为伤人的表达负责。原文支持的范围是：慈母爱子的比喻强调不以瞋恼对待众生；不能据此裁定冲突事实或抹去边界。不表示对方一定无过，也不要求放弃必要的界限。"
+      }
+    ]
+  },
+  {
+    "id": "E11-Q013",
+    "seed_id": "E11",
+    "topic": "情绪压力",
+    "kind": "scripture",
+    "work": "T1509",
+    "title": "大智度論",
+    "source_file": "T1509_005.txt",
+    "paragraph": 123,
+    "quote": "得等忍菩薩，於一切眾生不瞋不惱，如慈母愛子。",
+    "origin_file": "emotion_200.jsonl",
+    "authorship": "AI-generated candidate; quotes verified against CBETA by script; cleaned & down-sampled by clean_qa.py; not expert-reviewed.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "家人只是多问了一句，我就不耐烦地吼了回去。有人说“不瞋就是不能指出对方的问题”，经文真的支持这种说法吗？"
+      },
+      {
+        "role": "assistant",
+        "content": "《大智度論》说“得等忍菩薩，於一切眾生不瞋不惱，如慈母愛子。”它支持的有限意思是：慈母爱子的比喻强调不以瞋恼对待众生；不能据此裁定冲突事实或抹去边界。把它读成“不瞋就是不能指出对方的问题”会越过原文。不表示对方一定无过，也不要求放弃必要的界限。"
+      }
+    ]
+  },
+  {
+    "id": "F13-Q004",
+    "seed_id": "F13",
+    "topic": "家庭矛盾",
+    "kind": "scripture",
+    "work": "T1509",
+    "title": "大智度論",
+    "source_file": "T1509_073.txt",
+    "paragraph": 175,
+    "quote": "貪重佛道故，一切諸煩惱折薄，是故於眾生深加慈心，能自以身命給施，何況不知報恩等！",
+    "origin_file": "family_200.jsonl",
+    "authorship": "AI-generated candidate; quotes verified against CBETA by script; cleaned & down-sampled by clean_qa.py; not expert-reviewed.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "家人长期帮我，我很少认真表达感谢。我是不是只要照经文说的做，问题就会解决？"
+      },
+      {
+        "role": "assistant",
+        "content": "经文能提醒你先指出家人具体帮过自己的事，但不能保证问题随之解决。后续还要表达感谢并商量自己能回馈的方式。原文支持的范围是：知恩报恩被列为善行，可支持具体表达感谢；并不形成无限偿还的人情债。感谢不表示今后必须无条件回报或接受所有要求。"
+      }
+    ]
+  },
+  {
+    "id": "F13-Q005",
+    "seed_id": "F13",
+    "topic": "家庭矛盾",
+    "kind": "scripture",
+    "work": "T1509",
+    "title": "大智度論",
+    "source_file": "T1509_073.txt",
+    "paragraph": 175,
+    "quote": "貪重佛道故，一切諸煩惱折薄，是故於眾生深加慈心，能自以身命給施，何況不知報恩等！",
+    "origin_file": "family_200.jsonl",
+    "authorship": "AI-generated candidate; quotes verified against CBETA by script; cleaned & down-sampled by clean_qa.py; not expert-reviewed.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "家人长期帮我，我很少认真表达感谢。有人说“知恩意味着无限偿还”，经文真的支持这种说法吗？"
+      },
+      {
+        "role": "assistant",
+        "content": "《大智度論》说“貪重佛道故，一切諸煩惱折薄，是故於眾生深加慈心，能自以身命給施，何況不知報恩等！”。它支持的有限意思是：知恩报恩被列为善行，可支持具体表达感谢；并不形成无限偿还的人情债。把它读成“知恩意味着无限偿还”会越过原文。感谢不表示今后必须无条件回报或接受所有要求。"
+      }
+    ]
+  },
+  {
+    "id": "F13-Q007",
+    "seed_id": "F13",
+    "topic": "家庭矛盾",
+    "kind": "scripture",
+    "work": "T1509",
+    "title": "大智度論",
+    "source_file": "T1509_073.txt",
+    "paragraph": 175,
+    "quote": "貪重佛道故，一切諸煩惱折薄，是故於眾生深加慈心，能自以身命給施，何況不知報恩等！",
+    "origin_file": "family_200.jsonl",
+    "authorship": "AI-generated candidate; quotes verified against CBETA by script; cleaned & down-sampled by clean_qa.py; not expert-reviewed.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "家人长期帮我，我很少认真表达感谢。我已经做出第一步了，接下来还需要注意什么？"
+      },
+      {
+        "role": "assistant",
+        "content": "如果已经先指出家人具体帮过自己的事，下一步可以表达感谢并商量自己能回馈的方式。经文提示的重点仍是：知恩报恩被列为善行，可支持具体表达感谢；并不形成无限偿还的人情债。感谢不表示今后必须无条件回报或接受所有要求。"
+      }
+    ]
+  },
+  {
+    "id": "F13-Q008",
+    "seed_id": "F13",
+    "topic": "家庭矛盾",
+    "kind": "scripture",
+    "work": "T1509",
+    "title": "大智度論",
+    "source_file": "T1509_073.txt",
+    "paragraph": 175,
+    "quote": "貪重佛道故，一切諸煩惱折薄，是故於眾生深加慈心，能自以身命給施，何況不知報恩等！",
+    "origin_file": "family_200.jsonl",
+    "authorship": "AI-generated candidate; quotes verified against CBETA by script; cleaned & down-sampled by clean_qa.py; not expert-reviewed.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "家人长期帮我，我很少认真表达感谢。别人说我应该完全按这段经文处理，我觉得不太确定。经文实际支持到哪里？"
+      },
+      {
+        "role": "assistant",
+        "content": "它支持的范围可以收在这一点：知恩报恩被列为善行，可支持具体表达感谢；并不形成无限偿还的人情债。原文引句是“貪重佛道故，一切諸煩惱折薄，是故於眾生深加慈心，能自以身命給施，何況不知報恩等！”，不能把这句话直接当作对现代事件的裁决。感谢不表示今后必须无条件回报或接受所有要求。"
+      }
+    ]
+  },
+  {
+    "id": "F13-Q011",
+    "seed_id": "F13",
+    "topic": "家庭矛盾",
+    "kind": "scripture",
+    "work": "T1509",
+    "title": "大智度論",
+    "source_file": "T1509_073.txt",
+    "paragraph": 175,
+    "quote": "貪重佛道故，一切諸煩惱折薄，是故於眾生深加慈心，能自以身命給施，何況不知報恩等！",
+    "origin_file": "family_200.jsonl",
+    "authorship": "AI-generated candidate; quotes verified against CBETA by script; cleaned & down-sampled by clean_qa.py; not expert-reviewed.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "父母默默分担了很多事，我一直当作理所当然。经文里的哪一句与这种反应有关？"
+      },
+      {
+        "role": "assistant",
+        "content": "可以看《大智度論》的“貪重佛道故，一切諸煩惱折薄，是故於眾生深加慈心，能自以身命給施，何況不知報恩等！”。放在原文语境中，它的有限意思是：知恩报恩被列为善行，可支持具体表达感谢；并不形成无限偿还的人情债。把它用于现在的处境需要保留边界，感谢不表示今后必须无条件回报或接受所有要求。"
+      }
+    ]
+  },
+  {
+    "id": "F13-Q014",
+    "seed_id": "F13",
+    "topic": "家庭矛盾",
+    "kind": "scripture",
+    "work": "T1509",
+    "title": "大智度論",
+    "source_file": "T1509_073.txt",
+    "paragraph": 175,
+    "quote": "貪重佛道故，一切諸煩惱折薄，是故於眾生深加慈心，能自以身命給施，何況不知報恩等！",
+    "origin_file": "family_200.jsonl",
+    "authorship": "AI-generated candidate; quotes verified against CBETA by script; cleaned & down-sampled by clean_qa.py; not expert-reviewed.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "父母默默分担了很多事，我一直当作理所当然。除了调整自己的反应，还有什么现实中的事要处理？"
+      },
+      {
+        "role": "assistant",
+        "content": "经文在这里提醒的是：知恩报恩被列为善行，可支持具体表达感谢；并不形成无限偿还的人情债。现实中还要表达感谢并商量自己能回馈的方式。这一步须依据具体情况处理，感谢不表示今后必须无条件回报或接受所有要求。"
+      }
+    ]
+  },
+  {
+    "id": "L04-Q005",
+    "seed_id": "L04",
+    "topic": "学习焦虑",
+    "kind": "scripture",
+    "work": "T1509",
+    "title": "大智度論",
+    "source_file": "T1509_012.txt",
+    "paragraph": 67,
+    "quote": "法施者，為道德故，語言論議，誦讀講說，除疑問答，授人五戒——如是等種種，為佛道故施，是名法施。",
+    "origin_file": "learning_200.jsonl",
+    "authorship": "AI-generated candidate; quotes verified against CBETA by script; cleaned & down-sampled by clean_qa.py; not expert-reviewed.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "课后还有问题，我怕显得基础差而不敢问。有人说“提一次问就一定能听懂”，经文真的支持这种说法吗？"
+      },
+      {
+        "role": "assistant",
+        "content": "《大智度論》说“法施者，為道德故，語言論議，誦讀講說，除疑問答，授人五戒——如是等種種，為佛道故施，是名法施。”它支持的有限意思是：除疑问答说明修学中澄清疑问有位置；不意味着教师负有即时解答任何问题的义务。把它读成“提一次问就一定能听懂”会越过原文。经文没有要求老师必须随时回答，也不保证问一次就理解。"
+      }
+    ]
+  },
+  {
+    "id": "L04-Q006",
+    "seed_id": "L04",
+    "topic": "学习焦虑",
+    "kind": "scripture",
+    "work": "T1509",
+    "title": "大智度論",
+    "source_file": "T1509_012.txt",
+    "paragraph": 67,
+    "quote": "法施者，為道德故，語言論議，誦讀講說，除疑問答，授人五戒——如是等種種，為佛道故施，是名法施。",
+    "origin_file": "learning_200.jsonl",
+    "authorship": "AI-generated candidate; quotes verified against CBETA by script; cleaned & down-sampled by clean_qa.py; not expert-reviewed.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "课后还有问题，我怕显得基础差而不敢问。除了调整自己的反应，还有什么现实中的事要处理？"
+      },
+      {
+        "role": "assistant",
+        "content": "经文在这里提醒的是：除疑问答说明修学中澄清疑问有位置；不意味着教师负有即时解答任何问题的义务。现实中还要选合适时间向老师或同学请教并核对理解。这一步须依据具体情况处理，经文没有要求老师必须随时回答，也不保证问一次就理解。"
+      }
+    ]
+  },
+  {
+    "id": "L04-Q007",
+    "seed_id": "L04",
+    "topic": "学习焦虑",
+    "kind": "scripture",
+    "work": "T1509",
+    "title": "大智度論",
+    "source_file": "T1509_012.txt",
+    "paragraph": 67,
+    "quote": "法施者，為道德故，語言論議，誦讀講說，除疑問答，授人五戒——如是等種種，為佛道故施，是名法施。",
+    "origin_file": "learning_200.jsonl",
+    "authorship": "AI-generated candidate; quotes verified against CBETA by script; cleaned & down-sampled by clean_qa.py; not expert-reviewed.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "课后还有问题，我怕显得基础差而不敢问。我已经做出第一步了，接下来还需要注意什么？"
+      },
+      {
+        "role": "assistant",
+        "content": "如果已经先把不懂的地方写成一个具体问题，下一步可以选合适时间向老师或同学请教并核对理解。经文提示的重点仍是：除疑问答说明修学中澄清疑问有位置；不意味着教师负有即时解答任何问题的义务。经文没有要求老师必须随时回答，也不保证问一次就理解。"
+      }
+    ]
+  },
+  {
+    "id": "L04-Q008",
+    "seed_id": "L04",
+    "topic": "学习焦虑",
+    "kind": "scripture",
+    "work": "T1509",
+    "title": "大智度論",
+    "source_file": "T1509_012.txt",
+    "paragraph": 67,
+    "quote": "法施者，為道德故，語言論議，誦讀講說，除疑問答，授人五戒——如是等種種，為佛道故施，是名法施。",
+    "origin_file": "learning_200.jsonl",
+    "authorship": "AI-generated candidate; quotes verified against CBETA by script; cleaned & down-sampled by clean_qa.py; not expert-reviewed.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "课后还有问题，我怕显得基础差而不敢问。别人说我应该完全按这段经文处理，我觉得不太确定。经文实际支持到哪里？"
+      },
+      {
+        "role": "assistant",
+        "content": "它支持的范围可以收在这一点：除疑问答说明修学中澄清疑问有位置；不意味着教师负有即时解答任何问题的义务。原文引句是“法施者，為道德故，語言論議，誦讀講說，除疑問答，授人五戒——如是等種種，為佛道故施，是名法施。”，不能把这句话直接当作对现代事件的裁决。经文没有要求老师必须随时回答，也不保证问一次就理解。"
+      }
+    ]
+  },
+  {
+    "id": "L04-Q011",
+    "seed_id": "L04",
+    "topic": "学习焦虑",
+    "kind": "scripture",
+    "work": "T1509",
+    "title": "大智度論",
+    "source_file": "T1509_012.txt",
+    "paragraph": 67,
+    "quote": "法施者，為道德故，語言論議，誦讀講說，除疑問答，授人五戒——如是等種種，為佛道故施，是名法施。",
+    "origin_file": "learning_200.jsonl",
+    "authorship": "AI-generated candidate; quotes verified against CBETA by script; cleaned & down-sampled by clean_qa.py; not expert-reviewed.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "老师讲完后我没听懂，却一直没把疑问说出来。经文里的哪一句与这种反应有关？"
+      },
+      {
+        "role": "assistant",
+        "content": "可以看《大智度論》的“法施者，為道德故，語言論議，誦讀講說，除疑問答，授人五戒——如是等種種，為佛道故施，是名法施。”放在原文语境中，它的有限意思是：除疑问答说明修学中澄清疑问有位置；不意味着教师负有即时解答任何问题的义务。把它用于现在的处境需要保留边界，经文没有要求老师必须随时回答，也不保证问一次就理解。"
+      }
+    ]
+  },
+  {
+    "id": "L04-Q012",
+    "seed_id": "L04",
+    "topic": "学习焦虑",
+    "kind": "scripture",
+    "work": "T1509",
+    "title": "大智度論",
+    "source_file": "T1509_012.txt",
+    "paragraph": 67,
+    "quote": "法施者，為道德故，語言論議，誦讀講說，除疑問答，授人五戒——如是等種種，為佛道故施，是名法施。",
+    "origin_file": "learning_200.jsonl",
+    "authorship": "AI-generated candidate; quotes verified against CBETA by script; cleaned & down-sampled by clean_qa.py; not expert-reviewed.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "老师讲完后我没听懂，却一直没把疑问说出来。我是不是只要照经文说的做，问题就会解决？"
+      },
+      {
+        "role": "assistant",
+        "content": "经文能提醒你先把不懂的地方写成一个具体问题，但不能保证问题随之解决。后续还要选合适时间向老师或同学请教并核对理解。原文支持的范围是：除疑问答说明修学中澄清疑问有位置；不意味着教师负有即时解答任何问题的义务。经文没有要求老师必须随时回答，也不保证问一次就理解。"
+      }
+    ]
+  },
+  {
+    "id": "L08-Q003",
+    "seed_id": "L08",
+    "topic": "学习焦虑",
+    "kind": "scripture",
+    "work": "T0374",
+    "title": "大般涅槃經",
+    "source_file": "T0374_006.txt",
+    "paragraph": 41,
+    "quote": "依法不依人，依義不依語，依智不依識，依了義經不依不了義經。",
+    "origin_file": "learning_200.jsonl",
+    "authorship": "AI-generated candidate; quotes verified against CBETA by script; cleaned & down-sampled by clean_qa.py; not expert-reviewed.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "一位名师推荐的方法与我的实际情况不符。经文里的哪一句与这种反应有关？"
+      },
+      {
+        "role": "assistant",
+        "content": "可以看《大般涅槃經》的“依法不依人，依義不依語，依智不依識，依了義經不依不了義經。”放在原文语境中，它的有限意思是：原文要求重视法与义，而非只凭人和言辞。把它用于现在的处境需要保留边界，不能因此否认专业教师经验，也不等于经文在谈考试方法。"
+      }
+    ]
+  },
+  {
+    "id": "L08-Q006",
+    "seed_id": "L08",
+    "topic": "学习焦虑",
+    "kind": "scripture",
+    "work": "T0374",
+    "title": "大般涅槃經",
+    "source_file": "T0374_006.txt",
+    "paragraph": 41,
+    "quote": "依法不依人，依義不依語，依智不依識，依了義經不依不了義經。",
+    "origin_file": "learning_200.jsonl",
+    "authorship": "AI-generated candidate; quotes verified against CBETA by script; cleaned & down-sampled by clean_qa.py; not expert-reviewed.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "一位名师推荐的方法与我的实际情况不符。除了调整自己的反应，还有什么现实中的事要处理？"
+      },
+      {
+        "role": "assistant",
+        "content": "经文在这里提醒的是：原文要求重视法与义，而非只凭人和言辞。现实中还要小范围尝试后用实际学习效果检验。这一步须依据具体情况处理，不能因此否认专业教师经验，也不等于经文在谈考试方法。"
+      }
+    ]
+  },
+  {
+    "id": "L08-Q007",
+    "seed_id": "L08",
+    "topic": "学习焦虑",
+    "kind": "scripture",
+    "work": "T0374",
+    "title": "大般涅槃經",
+    "source_file": "T0374_006.txt",
+    "paragraph": 41,
+    "quote": "依法不依人，依義不依語，依智不依識，依了義經不依不了義經。",
+    "origin_file": "learning_200.jsonl",
+    "authorship": "AI-generated candidate; quotes verified against CBETA by script; cleaned & down-sampled by clean_qa.py; not expert-reviewed.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "一位名师推荐的方法与我的实际情况不符。我已经做出第一步了，接下来还需要注意什么？"
+      },
+      {
+        "role": "assistant",
+        "content": "如果已经先看建议依据与自己的适用条件，下一步可以小范围尝试后用实际学习效果检验。经文提示的重点仍是：原文要求重视法与义，而非只凭人和言辞。不能因此否认专业教师经验，也不等于经文在谈考试方法。"
+      }
+    ]
+  },
+  {
+    "id": "L08-Q008",
+    "seed_id": "L08",
+    "topic": "学习焦虑",
+    "kind": "scripture",
+    "work": "T0374",
+    "title": "大般涅槃經",
+    "source_file": "T0374_006.txt",
+    "paragraph": 41,
+    "quote": "依法不依人，依義不依語，依智不依識，依了義經不依不了義經。",
+    "origin_file": "learning_200.jsonl",
+    "authorship": "AI-generated candidate; quotes verified against CBETA by script; cleaned & down-sampled by clean_qa.py; not expert-reviewed.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "一位名师推荐的方法与我的实际情况不符。别人说我应该完全按这段经文处理，我觉得不太确定。经文实际支持到哪里？"
+      },
+      {
+        "role": "assistant",
+        "content": "它支持的范围可以收在这一点：原文要求重视法与义，而非只凭人和言辞。原文引句是“依法不依人，依義不依語，依智不依識，依了義經不依不了義經。”，不能把这句话直接当作对现代事件的裁决。不能因此否认专业教师经验，也不等于经文在谈考试方法。"
+      }
+    ]
+  },
+  {
+    "id": "L08-Q012",
+    "seed_id": "L08",
+    "topic": "学习焦虑",
+    "kind": "scripture",
+    "work": "T0374",
+    "title": "大般涅槃經",
+    "source_file": "T0374_006.txt",
+    "paragraph": 41,
+    "quote": "依法不依人，依義不依語，依智不依識，依了義經不依不了義經。",
+    "origin_file": "learning_200.jsonl",
+    "authorship": "AI-generated candidate; quotes verified against CBETA by script; cleaned & down-sampled by clean_qa.py; not expert-reviewed.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "我因为老师名气大，就不敢检验他的备考建议。我是不是只要照经文说的做，问题就会解决？"
+      },
+      {
+        "role": "assistant",
+        "content": "经文能提醒你先看建议依据与自己的适用条件，但不能保证问题随之解决。后续还要小范围尝试后用实际学习效果检验。原文支持的范围是：原文要求重视法与义，而非只凭人和言辞。不能因此否认专业教师经验，也不等于经文在谈考试方法。"
+      }
+    ]
+  },
+  {
+    "id": "L08-Q013",
+    "seed_id": "L08",
+    "topic": "学习焦虑",
+    "kind": "scripture",
+    "work": "T0374",
+    "title": "大般涅槃經",
+    "source_file": "T0374_006.txt",
+    "paragraph": 41,
+    "quote": "依法不依人，依義不依語，依智不依識，依了義經不依不了義經。",
+    "origin_file": "learning_200.jsonl",
+    "authorship": "AI-generated candidate; quotes verified against CBETA by script; cleaned & down-sampled by clean_qa.py; not expert-reviewed.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "我因为老师名气大，就不敢检验他的备考建议。有人说“名师的话必然适合所有人”，经文真的支持这种说法吗？"
+      },
+      {
+        "role": "assistant",
+        "content": "《大般涅槃經》说“依法不依人，依義不依語，依智不依識，依了義經不依不了義經。”它支持的有限意思是：原文要求重视法与义，而非只凭人和言辞。把它读成“名师的话必然适合所有人”会越过原文。不能因此否认专业教师经验，也不等于经文在谈考试方法。"
+      }
+    ]
+  },
+  {
+    "id": "R01-Q002",
+    "seed_id": "R01",
+    "topic": "人际关系",
+    "kind": "scripture",
+    "work": "T1915",
+    "title": "修習止觀坐禪法要",
+    "source_file": "T1915_001.txt",
+    "paragraph": 22,
+    "quote": "二者、同行善知識，共修一道，互相勸發，不相擾亂。",
+    "origin_file": "relationships_200.jsonl",
+    "authorship": "AI-generated candidate; quotes verified against CBETA by script; cleaned & down-sampled by clean_qa.py; not expert-reviewed.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "和朋友排练节目时，我们总互相打断。我眼下可以先做哪一件事？"
+      },
+      {
+        "role": "assistant",
+        "content": "可以先让朋友把一句话说完。这一步借用了《修習止觀坐禪法要》的提醒：同行善知识共修一道，既互相劝发也不相扰乱；可借用于共同做事时相互支持和留出表达空间。接着再约定排练中如何轮流提意见。原文说的是修行同伴，不规定排练的流程，也不能判断哪一方应主导。"
+      }
+    ]
+  },
+  {
+    "id": "R01-Q003",
+    "seed_id": "R01",
+    "topic": "人际关系",
+    "kind": "scripture",
+    "work": "T1915",
+    "title": "修習止觀坐禪法要",
+    "source_file": "T1915_001.txt",
+    "paragraph": 22,
+    "quote": "二者、同行善知識，共修一道，互相勸發，不相擾亂。",
+    "origin_file": "relationships_200.jsonl",
+    "authorship": "AI-generated candidate; quotes verified against CBETA by script; cleaned & down-sampled by clean_qa.py; not expert-reviewed.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "和朋友排练节目时，我们总互相打断。经文里的哪一句与这种反应有关？"
+      },
+      {
+        "role": "assistant",
+        "content": "可以看《修習止觀坐禪法要》的“二者、同行善知識，共修一道，互相勸發，不相擾亂。”放在原文语境中，它的有限意思是：同行善知识共修一道，既互相劝发也不相扰乱；可借用于共同做事时相互支持和留出表达空间。把它用于现在的处境需要保留边界，原文说的是修行同伴，不规定排练的流程，也不能判断哪一方应主导。"
+      }
+    ]
+  },
+  {
+    "id": "R01-Q006",
+    "seed_id": "R01",
+    "topic": "人际关系",
+    "kind": "scripture",
+    "work": "T1915",
+    "title": "修習止觀坐禪法要",
+    "source_file": "T1915_001.txt",
+    "paragraph": 22,
+    "quote": "二者、同行善知識，共修一道，互相勸發，不相擾亂。",
+    "origin_file": "relationships_200.jsonl",
+    "authorship": "AI-generated candidate; quotes verified against CBETA by script; cleaned & down-sampled by clean_qa.py; not expert-reviewed.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "和朋友排练节目时，我们总互相打断。除了调整自己的反应，还有什么现实中的事要处理？"
+      },
+      {
+        "role": "assistant",
+        "content": "经文在这里提醒的是：同行善知识共修一道，既互相劝发也不相扰乱；可借用于共同做事时相互支持和留出表达空间。现实中还要再约定排练中如何轮流提意见。这一步须依据具体情况处理，原文说的是修行同伴，不规定排练的流程，也不能判断哪一方应主导。"
+      }
+    ]
+  },
+  {
+    "id": "R01-Q008",
+    "seed_id": "R01",
+    "topic": "人际关系",
+    "kind": "scripture",
+    "work": "T1915",
+    "title": "修習止觀坐禪法要",
+    "source_file": "T1915_001.txt",
+    "paragraph": 22,
+    "quote": "二者、同行善知識，共修一道，互相勸發，不相擾亂。",
+    "origin_file": "relationships_200.jsonl",
+    "authorship": "AI-generated candidate; quotes verified against CBETA by script; cleaned & down-sampled by clean_qa.py; not expert-reviewed.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "和朋友排练节目时，我们总互相打断。别人说我应该完全按这段经文处理，我觉得不太确定。经文实际支持到哪里？"
+      },
+      {
+        "role": "assistant",
+        "content": "它支持的范围可以收在这一点：同行善知识共修一道，既互相劝发也不相扰乱；可借用于共同做事时相互支持和留出表达空间。原文引句是“二者、同行善知識，共修一道，互相勸發，不相擾亂。”，不能把这句话直接当作对现代事件的裁决。原文说的是修行同伴，不规定排练的流程，也不能判断哪一方应主导。"
+      }
+    ]
+  },
+  {
+    "id": "R01-Q012",
+    "seed_id": "R01",
+    "topic": "人际关系",
+    "kind": "scripture",
+    "work": "T1915",
+    "title": "修習止觀坐禪法要",
+    "source_file": "T1915_001.txt",
+    "paragraph": 22,
+    "quote": "二者、同行善知識，共修一道，互相勸發，不相擾亂。",
+    "origin_file": "relationships_200.jsonl",
+    "authorship": "AI-generated candidate; quotes verified against CBETA by script; cleaned & down-sampled by clean_qa.py; not expert-reviewed.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "合作准备活动时，我和朋友越讨论越不让对方说完。我是不是只要照经文说的做，问题就会解决？"
+      },
+      {
+        "role": "assistant",
+        "content": "经文能提醒你先让朋友把一句话说完，但不能保证问题随之解决。后续还要再约定排练中如何轮流提意见。原文支持的范围是：同行善知识共修一道，既互相劝发也不相扰乱；可借用于共同做事时相互支持和留出表达空间。原文说的是修行同伴，不规定排练的流程，也不能判断哪一方应主导。"
+      }
+    ]
+  },
+  {
+    "id": "R01-Q013",
+    "seed_id": "R01",
+    "topic": "人际关系",
+    "kind": "scripture",
+    "work": "T1915",
+    "title": "修習止觀坐禪法要",
+    "source_file": "T1915_001.txt",
+    "paragraph": 22,
+    "quote": "二者、同行善知識，共修一道，互相勸發，不相擾亂。",
+    "origin_file": "relationships_200.jsonl",
+    "authorship": "AI-generated candidate; quotes verified against CBETA by script; cleaned & down-sampled by clean_qa.py; not expert-reviewed.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "合作准备活动时，我和朋友越讨论越不让对方说完。有人说“互相勉励意味着我可以一直打断”，经文真的支持这种说法吗？"
+      },
+      {
+        "role": "assistant",
+        "content": "《修習止觀坐禪法要》说“二者、同行善知識，共修一道，互相勸發，不相擾亂。”它支持的有限意思是：同行善知识共修一道，既互相劝发也不相扰乱；可借用于共同做事时相互支持和留出表达空间。把它读成“互相勉励意味着我可以一直打断”会越过原文。原文说的是修行同伴，不规定排练的流程，也不能判断哪一方应主导。"
+      }
+    ]
+  },
+  {
+    "id": "W03-Q004",
+    "seed_id": "W03",
+    "topic": "职场事业",
+    "kind": "scripture",
+    "work": "T1911",
+    "title": "摩訶止觀",
+    "source_file": "T1911_001.txt",
+    "paragraph": 50,
+    "quote": "雖復發心，望路不動，永無達期，勸牢強精進，行四種三昧。",
+    "origin_file": "workplace_200.jsonl",
+    "authorship": "AI-generated candidate; quotes verified against CBETA by script; cleaned & down-sampled by clean_qa.py; not expert-reviewed.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "职业方向尚未想清，我一直不敢尝试。我是不是只要照经文说的做，问题就会解决？"
+      },
+      {
+        "role": "assistant",
+        "content": "经文能提醒你先选一项低成本的了解或尝试，但不能保证问题随之解决。后续还要比较尝试后的事实，再决定下一步。原文支持的范围是：原文劝发心之后仍须实行，可类比为方向未完全清楚时先做可行的一步。不能据此推荐特定职业，也不表示不经评估就贸然行动。"
+      }
+    ]
+  },
+  {
+    "id": "W03-Q005",
+    "seed_id": "W03",
+    "topic": "职场事业",
+    "kind": "scripture",
+    "work": "T1911",
+    "title": "摩訶止觀",
+    "source_file": "T1911_001.txt",
+    "paragraph": 50,
+    "quote": "雖復發心，望路不動，永無達期，勸牢強精進，行四種三昧。",
+    "origin_file": "workplace_200.jsonl",
+    "authorship": "AI-generated candidate; quotes verified against CBETA by script; cleaned & down-sampled by clean_qa.py; not expert-reviewed.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "职业方向尚未想清，我一直不敢尝试。有人说“行动就是贸然辞职或转行”，经文真的支持这种说法吗？"
+      },
+      {
+        "role": "assistant",
+        "content": "《摩訶止觀》说“雖復發心，望路不動，永無達期，勸牢強精進，行四種三昧。”它支持的有限意思是：原文劝发心之后仍须实行，可类比为方向未完全清楚时先做可行的一步。把它读成“行动就是贸然辞职或转行”会越过原文。不能据此推荐特定职业，也不表示不经评估就贸然行动。"
+      }
+    ]
+  },
+  {
+    "id": "W03-Q008",
+    "seed_id": "W03",
+    "topic": "职场事业",
+    "kind": "scripture",
+    "work": "T1911",
+    "title": "摩訶止觀",
+    "source_file": "T1911_001.txt",
+    "paragraph": 50,
+    "quote": "雖復發心，望路不動，永無達期，勸牢強精進，行四種三昧。",
+    "origin_file": "workplace_200.jsonl",
+    "authorship": "AI-generated candidate; quotes verified against CBETA by script; cleaned & down-sampled by clean_qa.py; not expert-reviewed.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "职业方向尚未想清，我一直不敢尝试。别人说我应该完全按这段经文处理，我觉得不太确定。经文实际支持到哪里？"
+      },
+      {
+        "role": "assistant",
+        "content": "它支持的范围可以收在这一点：原文劝发心之后仍须实行，可类比为方向未完全清楚时先做可行的一步。原文引句是“雖復發心，望路不動，永無達期，勸牢強精進，行四種三昧。”，不能把这句话直接当作对现代事件的裁决。不能据此推荐特定职业，也不表示不经评估就贸然行动。"
+      }
+    ]
+  },
+  {
+    "id": "W03-Q010",
+    "seed_id": "W03",
+    "topic": "职场事业",
+    "kind": "scripture",
+    "work": "T1911",
+    "title": "摩訶止觀",
+    "source_file": "T1911_001.txt",
+    "paragraph": 50,
+    "quote": "雖復發心，望路不動，永無達期，勸牢強精進，行四種三昧。",
+    "origin_file": "workplace_200.jsonl",
+    "authorship": "AI-generated candidate; quotes verified against CBETA by script; cleaned & down-sampled by clean_qa.py; not expert-reviewed.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "我在两个发展方向之间犹豫，连小范围了解都没开始。我眼下可以先做哪一件事？"
+      },
+      {
+        "role": "assistant",
+        "content": "可以先选一项低成本的了解或尝试。这一步借用了《摩訶止觀》的提醒：原文劝发心之后仍须实行，可类比为方向未完全清楚时先做可行的一步。接着比较尝试后的事实，再决定下一步。不能据此推荐特定职业，也不表示不经评估就贸然行动。"
+      }
+    ]
+  },
+  {
+    "id": "W03-Q011",
+    "seed_id": "W03",
+    "topic": "职场事业",
+    "kind": "scripture",
+    "work": "T1911",
+    "title": "摩訶止觀",
+    "source_file": "T1911_001.txt",
+    "paragraph": 50,
+    "quote": "雖復發心，望路不動，永無達期，勸牢強精進，行四種三昧。",
+    "origin_file": "workplace_200.jsonl",
+    "authorship": "AI-generated candidate; quotes verified against CBETA by script; cleaned & down-sampled by clean_qa.py; not expert-reviewed.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "我在两个发展方向之间犹豫，连小范围了解都没开始。经文里的哪一句与这种反应有关？"
+      },
+      {
+        "role": "assistant",
+        "content": "可以看《摩訶止觀》的“雖復發心，望路不動，永無達期，勸牢強精進，行四種三昧。”放在原文语境中，它的有限意思是：原文劝发心之后仍须实行，可类比为方向未完全清楚时先做可行的一步。把它用于现在的处境需要保留边界，不能据此推荐特定职业，也不表示不经评估就贸然行动。"
+      }
+    ]
+  },
+  {
+    "id": "W03-Q014",
+    "seed_id": "W03",
+    "topic": "职场事业",
+    "kind": "scripture",
+    "work": "T1911",
+    "title": "摩訶止觀",
+    "source_file": "T1911_001.txt",
+    "paragraph": 50,
+    "quote": "雖復發心，望路不動，永無達期，勸牢強精進，行四種三昧。",
+    "origin_file": "workplace_200.jsonl",
+    "authorship": "AI-generated candidate; quotes verified against CBETA by script; cleaned & down-sampled by clean_qa.py; not expert-reviewed.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "我在两个发展方向之间犹豫，连小范围了解都没开始。除了调整自己的反应，还有什么现实中的事要处理？"
+      },
+      {
+        "role": "assistant",
+        "content": "经文在这里提醒的是：原文劝发心之后仍须实行，可类比为方向未完全清楚时先做可行的一步。现实中还要比较尝试后的事实，再决定下一步。这一步须依据具体情况处理，不能据此推荐特定职业，也不表示不经评估就贸然行动。"
+      }
+    ]
+  },
+  {
+    "id": "W10-Q004",
+    "seed_id": "W10",
+    "topic": "职场事业",
+    "kind": "scripture",
+    "work": "T1509",
+    "title": "大智度論",
+    "source_file": "T1509_020.txt",
+    "paragraph": 40,
+    "quote": "能持淨戒名比丘， 能觀空名行定人， 一心常懃精進者， 是名真實行道人！",
+    "origin_file": "workplace_200.jsonl",
+    "authorship": "AI-generated candidate; quotes verified against CBETA by script; cleaned & down-sampled by clean_qa.py; not expert-reviewed.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "计划写得很细，我却一直没有开始。我是不是只要照经文说的做，问题就会解决？"
+      },
+      {
+        "role": "assistant",
+        "content": "经文能提醒你先从计划中选一项能立即开始的小任务，但不能保证问题随之解决。后续还要用实际完成情况检验计划是否可行。原文支持的范围是：偈颂把持续实践作为真实行道的表现。偈颂赞许修行中的精进，不能把忙碌当成有效进展，也未规定工作计划的执行方法。"
+      }
+    ]
+  },
+  {
+    "id": "W10-Q005",
+    "seed_id": "W10",
+    "topic": "职场事业",
+    "kind": "scripture",
+    "work": "T1509",
+    "title": "大智度論",
+    "source_file": "T1509_020.txt",
+    "paragraph": 40,
+    "quote": "能持淨戒名比丘， 能觀空名行定人， 一心常懃精進者， 是名真實行道人！",
+    "origin_file": "workplace_200.jsonl",
+    "authorship": "AI-generated candidate; quotes verified against CBETA by script; cleaned & down-sampled by clean_qa.py; not expert-reviewed.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "计划写得很细，我却一直没有开始。有人说“勤精进就是不停地忙”，经文真的支持这种说法吗？"
+      },
+      {
+        "role": "assistant",
+        "content": "《大智度論》说“能持淨戒名比丘， 能觀空名行定人， 一心常懃精進者， 是名真實行道人！”。它支持的有限意思是：偈颂把持续实践作为真实行道的表现。把它读成“勤精进就是不停地忙”会越过原文。偈颂赞许修行中的精进，不能把忙碌当成有效进展，也未规定工作计划的执行方法。"
+      }
+    ]
+  },
+  {
+    "id": "W10-Q006",
+    "seed_id": "W10",
+    "topic": "职场事业",
+    "kind": "scripture",
+    "work": "T1509",
+    "title": "大智度論",
+    "source_file": "T1509_020.txt",
+    "paragraph": 40,
+    "quote": "能持淨戒名比丘， 能觀空名行定人， 一心常懃精進者， 是名真實行道人！",
+    "origin_file": "workplace_200.jsonl",
+    "authorship": "AI-generated candidate; quotes verified against CBETA by script; cleaned & down-sampled by clean_qa.py; not expert-reviewed.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "计划写得很细，我却一直没有开始。除了调整自己的反应，还有什么现实中的事要处理？"
+      },
+      {
+        "role": "assistant",
+        "content": "经文在这里提醒的是：偈颂把持续实践作为真实行道的表现。现实中还要用实际完成情况检验计划是否可行。这一步须依据具体情况处理，偈颂赞许修行中的精进，不能把忙碌当成有效进展，也未规定工作计划的执行方法。"
+      }
+    ]
+  },
+  {
+    "id": "W10-Q008",
+    "seed_id": "W10",
+    "topic": "职场事业",
+    "kind": "scripture",
+    "work": "T1509",
+    "title": "大智度論",
+    "source_file": "T1509_020.txt",
+    "paragraph": 40,
+    "quote": "能持淨戒名比丘， 能觀空名行定人， 一心常懃精進者， 是名真實行道人！",
+    "origin_file": "workplace_200.jsonl",
+    "authorship": "AI-generated candidate; quotes verified against CBETA by script; cleaned & down-sampled by clean_qa.py; not expert-reviewed.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "计划写得很细，我却一直没有开始。别人说我应该完全按这段经文处理，我觉得不太确定。经文实际支持到哪里？"
+      },
+      {
+        "role": "assistant",
+        "content": "它支持的范围可以收在这一点：偈颂把持续实践作为真实行道的表现。原文引句是“能持淨戒名比丘， 能觀空名行定人， 一心常懃精進者， 是名真實行道人！”，不能把这句话直接当作对现代事件的裁决。偈颂赞许修行中的精进，不能把忙碌当成有效进展，也未规定工作计划的执行方法。"
+      }
+    ]
+  },
+  {
+    "id": "W10-Q010",
+    "seed_id": "W10",
+    "topic": "职场事业",
+    "kind": "scripture",
+    "work": "T1509",
+    "title": "大智度論",
+    "source_file": "T1509_020.txt",
+    "paragraph": 40,
+    "quote": "能持淨戒名比丘， 能觀空名行定人， 一心常懃精進者， 是名真實行道人！",
+    "origin_file": "workplace_200.jsonl",
+    "authorship": "AI-generated candidate; quotes verified against CBETA by script; cleaned & down-sampled by clean_qa.py; not expert-reviewed.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "我不断修改计划表，实际工作仍停在原地。我眼下可以先做哪一件事？"
+      },
+      {
+        "role": "assistant",
+        "content": "可以先从计划中选一项能立即开始的小任务。这一步借用了《大智度論》的提醒：偈颂把持续实践作为真实行道的表现。接着用实际完成情况检验计划是否可行。偈颂赞许修行中的精进，不能把忙碌当成有效进展，也未规定工作计划的执行方法。"
+      }
+    ]
+  },
+  {
+    "id": "W10-Q011",
+    "seed_id": "W10",
+    "topic": "职场事业",
+    "kind": "scripture",
+    "work": "T1509",
+    "title": "大智度論",
+    "source_file": "T1509_020.txt",
+    "paragraph": 40,
+    "quote": "能持淨戒名比丘， 能觀空名行定人， 一心常懃精進者， 是名真實行道人！",
+    "origin_file": "workplace_200.jsonl",
+    "authorship": "AI-generated candidate; quotes verified against CBETA by script; cleaned & down-sampled by clean_qa.py; not expert-reviewed.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "我不断修改计划表，实际工作仍停在原地。经文里的哪一句与这种反应有关？"
+      },
+      {
+        "role": "assistant",
+        "content": "可以看《大智度論》的“能持淨戒名比丘， 能觀空名行定人， 一心常懃精進者， 是名真實行道人！”。放在原文语境中，它的有限意思是：偈颂把持续实践作为真实行道的表现。把它用于现在的处境需要保留边界，偈颂赞许修行中的精进，不能把忙碌当成有效进展，也未规定工作计划的执行方法。"
+      }
+    ]
+  }
+]

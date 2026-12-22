@@ -1,0 +1,39 @@
+`rope_scaling`'s factor field must be a float >= 1, got 40
+`rope_scaling`'s beta_fast field must be a float, got 32
+`rope_scaling`'s beta_slow field must be a float, got 1
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:01<00:04,  1.51s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:02<00:02,  1.43s/it]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:04<00:01,  1.41s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:05<00:00,  1.22s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:05<00:00,  1.30s/it]
+model_class transformers.models.deepseek_v2.modeling_deepseek_v2 DeepseekV2ForCausalLM
+NF4_layers 5181
+attention_targets [('model.layers.0.self_attn.q_proj', 2048, 3072), ('model.layers.0.self_attn.kv_a_proj_with_mqa', 2048, 576), ('model.layers.0.self_attn.kv_b_proj', 512, 4096), ('model.layers.0.self_attn.o_proj', 2048, 2048)]
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+{"evaluated": 1, "total": 30, "elapsed_seconds": 11.4}
+{"evaluated": 2, "total": 30, "elapsed_seconds": 27.0}
+{"evaluated": 3, "total": 30, "elapsed_seconds": 42.1}
+{"evaluated": 4, "total": 30, "elapsed_seconds": 57.8}
+{"evaluated": 5, "total": 30, "elapsed_seconds": 71.8}
+{"evaluated": 6, "total": 30, "elapsed_seconds": 81.0}
+{"evaluated": 7, "total": 30, "elapsed_seconds": 95.0}
+{"evaluated": 8, "total": 30, "elapsed_seconds": 107.8}
+{"evaluated": 9, "total": 30, "elapsed_seconds": 128.7}
+{"evaluated": 10, "total": 30, "elapsed_seconds": 144.0}
+{"evaluated": 11, "total": 30, "elapsed_seconds": 164.6}
+{"evaluated": 12, "total": 30, "elapsed_seconds": 181.8}
+{"evaluated": 13, "total": 30, "elapsed_seconds": 196.2}
+{"evaluated": 14, "total": 30, "elapsed_seconds": 213.1}
+{"evaluated": 15, "total": 30, "elapsed_seconds": 230.7}
+{"evaluated": 16, "total": 30, "elapsed_seconds": 250.8}
+{"evaluated": 17, "total": 30, "elapsed_seconds": 264.6}
+{"evaluated": 18, "total": 30, "elapsed_seconds": 278.7}
+{"evaluated": 19, "total": 30, "elapsed_seconds": 299.3}
+{"evaluated": 20, "total": 30, "elapsed_seconds": 339.5}
+{"evaluated": 21, "total": 30, "elapsed_seconds": 483.6}
+{"evaluated": 22, "total": 30, "elapsed_seconds": 547.2}
+{"evaluated": 23, "total": 30, "elapsed_seconds": 641.8}
+{"evaluated": 24, "total": 30, "elapsed_seconds": 732.5}
+{"evaluated": 25, "total": 30, "elapsed_seconds": 769.7}
+{"evaluated": 26, "total": 30, "elapsed_seconds": 823.2}
+{"evaluated": 27, "total": 30, "elapsed_seconds": 938.1}
+{"evaluated": 28, "total": 30, "elapsed_seconds": 993.5}
+{"evaluated": 29, "total": 30, "elapsed_seconds": 1010.2}
+{"evaluated": 30, "total": 30, "elapsed_seconds": 1021.4}
+SAVED outputs/evaluation/official30_system_base_vs_final.json questions 30 seconds 1021.4

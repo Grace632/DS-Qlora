@@ -1,0 +1,93 @@
+2026-12-21T17:09:04+00:00 ~/deepseek_buddha_qa/runs/20261221-moe-pairs/.venv/bin/python -u src/pair_eval.py qwen_bf16
+Loading checkpoint shards:   0%|          | 0/8 [00:00<?, ?it/s]Loading checkpoint shards:  12%|█▎        | 1/8 [00:01<00:09,  1.35s/it]Loading checkpoint shards:  25%|██▌       | 2/8 [00:02<00:07,  1.30s/it]Loading checkpoint shards:  38%|███▊      | 3/8 [00:03<00:06,  1.29s/it]Loading checkpoint shards:  50%|█████     | 4/8 [00:05<00:04,  1.25s/it]Loading checkpoint shards:  62%|██████▎   | 5/8 [00:06<00:03,  1.25s/it]Loading checkpoint shards:  75%|███████▌  | 6/8 [00:07<00:02,  1.24s/it]Loading checkpoint shards:  88%|████████▊ | 7/8 [00:08<00:01,  1.25s/it]Loading checkpoint shards: 100%|██████████| 8/8 [00:09<00:00,  1.09it/s]Loading checkpoint shards: 100%|██████████| 8/8 [00:09<00:00,  1.13s/it]
+RELOAD {'model': 'models/Qwen1.5-MoE-A2.7B-Chat', 'adapter_sha256': '48cf2c3b735400443a7e0051860f64bcd9762a352fd5b96943afd592aa0c229f', 'adapter_parameters': 3145728, 'tensors': 192, 'adapter_bytes': 12608264, 'verified': True, 'nf4': False}
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+SPEED base E003 32 11.496
+SPEED lora E003 32 0.886
+SPEED lora E017 32 0.796
+SPEED base E017 32 4.794
+SPEED base E052 32 11.614
+SPEED lora E052 32 15.873
+HELDOUT 5316 {'base': 27018.923660993576, 'lora': 13371.271081924438}
+EVALUATED qwen_bf16 1 52 E001
+EVALUATED qwen_bf16 2 52 E002
+EVALUATED qwen_bf16 3 52 E003
+EVALUATED qwen_bf16 4 52 E004
+EVALUATED qwen_bf16 5 52 E005
+EVALUATED qwen_bf16 6 52 E006
+EVALUATED qwen_bf16 7 52 E007
+EVALUATED qwen_bf16 8 52 E008
+EVALUATED qwen_bf16 9 52 E009
+EVALUATED qwen_bf16 10 52 E010
+EVALUATED qwen_bf16 11 52 E011
+EVALUATED qwen_bf16 12 52 E012
+EVALUATED qwen_bf16 13 52 E013
+EVALUATED qwen_bf16 14 52 E014
+EVALUATED qwen_bf16 15 52 E015
+EVALUATED qwen_bf16 16 52 E016
+EVALUATED qwen_bf16 17 52 E017
+EVALUATED qwen_bf16 18 52 E018
+EVALUATED qwen_bf16 19 52 E019
+EVALUATED qwen_bf16 20 52 E020
+EVALUATED qwen_bf16 21 52 E021
+EVALUATED qwen_bf16 22 52 E022
+EVALUATED qwen_bf16 23 52 E023
+EVALUATED qwen_bf16 24 52 E024
+EVALUATED qwen_bf16 25 52 E025
+EVALUATED qwen_bf16 26 52 E026
+EVALUATED qwen_bf16 27 52 E027
+EVALUATED qwen_bf16 28 52 E028
+EVALUATED qwen_bf16 29 52 E029
+EVALUATED qwen_bf16 30 52 E030
+EVALUATED qwen_bf16 31 52 E031
+EVALUATED qwen_bf16 32 52 E032
+EVALUATED qwen_bf16 33 52 E033
+EVALUATED qwen_bf16 34 52 E034
+EVALUATED qwen_bf16 35 52 E035
+EVALUATED qwen_bf16 36 52 E036
+EVALUATED qwen_bf16 37 52 E037
+EVALUATED qwen_bf16 38 52 E038
+EVALUATED qwen_bf16 39 52 E039
+EVALUATED qwen_bf16 40 52 E040
+EVALUATED qwen_bf16 41 52 E041
+EVALUATED qwen_bf16 42 52 E042
+EVALUATED qwen_bf16 43 52 E043
+EVALUATED qwen_bf16 44 52 E044
+EVALUATED qwen_bf16 45 52 E045
+EVALUATED qwen_bf16 46 52 E046
+EVALUATED qwen_bf16 47 52 E047
+EVALUATED qwen_bf16 48 52 E048
+EVALUATED qwen_bf16 49 52 E049
+EVALUATED qwen_bf16 50 52 E050
+EVALUATED qwen_bf16 51 52 E051
+EVALUATED qwen_bf16 52 52 E052
+EVALUATED qwen_bf16 1 30 O01
+EVALUATED qwen_bf16 2 30 O02
+EVALUATED qwen_bf16 3 30 O03
+EVALUATED qwen_bf16 4 30 O04
+EVALUATED qwen_bf16 5 30 O05
+EVALUATED qwen_bf16 6 30 O06
+EVALUATED qwen_bf16 7 30 O07
+EVALUATED qwen_bf16 8 30 O08
+EVALUATED qwen_bf16 9 30 O09
+EVALUATED qwen_bf16 10 30 O10
+EVALUATED qwen_bf16 11 30 O11
+EVALUATED qwen_bf16 12 30 O12
+EVALUATED qwen_bf16 13 30 O13
+EVALUATED qwen_bf16 14 30 O14
+EVALUATED qwen_bf16 15 30 O15
+EVALUATED qwen_bf16 16 30 O16
+EVALUATED qwen_bf16 17 30 O17
+EVALUATED qwen_bf16 18 30 O18
+EVALUATED qwen_bf16 19 30 O19
+EVALUATED qwen_bf16 20 30 O20
+EVALUATED qwen_bf16 21 30 O21
+EVALUATED qwen_bf16 22 30 O22
+EVALUATED qwen_bf16 23 30 O23
+EVALUATED qwen_bf16 24 30 O24
+EVALUATED qwen_bf16 25 30 O25
+EVALUATED qwen_bf16 26 30 O26
+EVALUATED qwen_bf16 27 30 O27
+EVALUATED qwen_bf16 28 30 O28
+EVALUATED qwen_bf16 29 30 O29
+EVALUATED qwen_bf16 30 30 O30

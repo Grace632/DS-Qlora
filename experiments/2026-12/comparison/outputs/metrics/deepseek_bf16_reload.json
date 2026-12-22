@@ -1,0 +1,9 @@
+{
+  "model": "models/DeepSeek-V2-Lite-Chat",
+  "adapter_sha256": "fbcd9b75fa5fefa4c3acc36ad16c6bbcd2e10c5ff411da01e46e081e123295b9",
+  "adapter_parameters": 3552768,
+  "tensors": 216,
+  "adapter_bytes": 14240392,
+  "verified": true,
+  "nf4": false
+}

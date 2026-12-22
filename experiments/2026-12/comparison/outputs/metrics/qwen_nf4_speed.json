@@ -1,0 +1,66 @@
+{
+  "model": "models/Qwen1.5-MoE-A2.7B-Chat",
+  "adapter_sha256": "4b31e7d284a4a9ade2445c78fa1aa63d8755aef0207084595488cfebfe882d8a",
+  "adapter_parameters": 3145728,
+  "tensors": 192,
+  "adapter_bytes": 12608264,
+  "verified": true,
+  "nf4": true,
+  "limit": 32,
+  "results": [
+    {
+      "mode": "base",
+      "id": "E003",
+      "peak_mib": 8018.5205078125,
+      "answer": "《修习止观坐禅法要》是佛教经典，其中并没有直接谈到“调和饮食”的内容。不过，根据佛教的教义",
+      "seconds": 1.0414440310560167,
+      "tokens": 32,
+      "hit_limit": true
+    },
+    {
+      "mode": "qlora",
+      "id": "E003",
+      "peak_mib": 8018.5283203125,
+      "answer": "《修習止觀坐禪法要》提到，過飽會使心神昏亂，而過少則會使心神疲倦",
+      "seconds": 1.1776427030563354,
+      "tokens": 32,
+      "hit_limit": true
+    },
+    {
+      "mode": "qlora",
+      "id": "E017",
+      "peak_mib": 8015.88427734375,
+      "answer": "在分歧中保持开放和尊重，不贴标签。先确认共同目标，再讨论具体方案；避免贬低或否定他人的观点。\n（",
+      "seconds": 1.1444780458696187,
+      "tokens": 32,
+      "hit_limit": true
+    },
+    {
+      "mode": "base",
+      "id": "E017",
+      "peak_mib": 8015.87646484375,
+      "answer": "在团队中遇到对项目路径的分歧是很常见的，但是贴标签只会加剧矛盾，而不是解决问题。以下是一些建议，可以帮助你们进行有效的",
+      "seconds": 1.0174377269577235,
+      "tokens": 32,
+      "hit_limit": true
+    },
+    {
+      "mode": "base",
+      "id": "E052",
+      "peak_mib": 8017.20654296875,
+      "answer": "目前并没有一部具体的法律规定现代大学生必须每天睡眠至少7小时。然而，世界卫生组织和美国睡眠基金会等机构推荐，18-26",
+      "seconds": 1.0263603238854557,
+      "tokens": 32,
+      "hit_limit": true
+    },
+    {
+      "mode": "qlora",
+      "id": "E052",
+      "peak_mib": 8017.20654296875,
+      "answer": "《大般涅槃經》卷一：“佛告須菩提：『若諸菩薩，欲得無上正等覺道，當知",
+      "seconds": 1.153750600060448,
+      "tokens": 32,
+      "hit_limit": true
+    }
+  ]
+}

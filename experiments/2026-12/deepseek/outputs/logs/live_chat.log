@@ -1,0 +1,32 @@
+stdin:
+《修习止观坐禅法要》谈调和饮食时，指出过饱与过少各有什么影响？
+/clear
+/mode base
+《修习止观坐禅法要》谈调和饮食时，指出过饱与过少各有什么影响？
+/quit
+stdout + stderr:
+`rope_scaling`'s factor field must be a float >= 1, got 40
+`rope_scaling`'s beta_fast field must be a float, got 32
+`rope_scaling`'s beta_slow field must be a float, got 1
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:07<00:22,  7.44s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:15<00:16,  8.07s/it]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:24<00:08,  8.17s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:29<00:00,  7.07s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:29<00:00,  7.41s/it]
+model_class transformers.models.deepseek_v2.modeling_deepseek_v2 DeepseekV2ForCausalLM
+NF4_layers 5181
+attention_targets [('model.layers.0.self_attn.q_proj', 2048, 3072), ('model.layers.0.self_attn.kv_a_proj_with_mqa', 2048, 576), ('model.layers.0.self_attn.kv_b_proj', 512, 4096), ('model.layers.0.self_attn.o_proj', 2048, 2048)]
+模式 base / qlora；命令 /mode base、/mode qlora、/clear、/quit
+
+你：助手（qlora，120.2s）：过饱会导致“心神昏昧”，而过少则导致“身羸力弱”。
+
+《大智度論》原文：過飽則心神昏昧；過少則身羸力弱。
+
+你：对话历史已清除。
+
+你：已切换到 base。
+
+你：助手（base，214.5s）：在智顗的《修习止观坐禅法要》中，关于调和饮食的部分，提到了过饱与过少对修行的影响。以下是根据您提供的关键词，结合相关知识所做的总结：
+
+1. **过饱的影响**：
+   - **消化不良**：过量的食物会增加胃肠的负担，导致消化不良、腹胀等不适。
+   - **昏沉**：过饱后，血液集中于胃部帮助消化，导致脑部供血不足，可能引起昏沉、困倦。
+   - **心意散乱**：过饱
+
+你：

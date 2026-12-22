@@ -1,0 +1,47 @@
+{
+  "验证集": {
+    "rows": 63,
+    "question_overlap": 0,
+    "answer_overlap": 0,
+    "seed_overlap": 0,
+    "quote_hit_ids": [
+      "A01-012",
+      "A01-014",
+      "A01-030",
+      "A01-031",
+      "A01-034",
+      "B03-011",
+      "B03-030",
+      "B03-037",
+      "B03-038"
+    ],
+    "excluded_seeds": [
+      "A01",
+      "B03"
+    ]
+  },
+  "留出集": {
+    "rows": 64,
+    "question_overlap": 0,
+    "answer_overlap": 0,
+    "seed_overlap": 0,
+    "quote_hit_ids": [
+      "C02-005",
+      "C02-006",
+      "C02-008",
+      "C02-031",
+      "C02-033"
+    ],
+    "excluded_seeds": [
+      "C02"
+    ]
+  },
+  "自建题": {
+    "rows": 52,
+    "question_overlap": 0
+  },
+  "课程题": {
+    "rows": 30,
+    "question_overlap": 0
+  }
+}

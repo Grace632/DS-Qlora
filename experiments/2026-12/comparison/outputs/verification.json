@@ -1,0 +1,49 @@
+{
+  "checked": {
+    "deepseek_nf4": {
+      "sha256": "09f14a3f4406c661549e451ed3a393b66b0013adfc35cdeb3bde244f0b7b8b44",
+      "tensors": 216,
+      "samples": 64,
+      "answers": 164,
+      "best_epoch": 2
+    },
+    "deepseek_bf16": {
+      "sha256": "fbcd9b75fa5fefa4c3acc36ad16c6bbcd2e10c5ff411da01e46e081e123295b9",
+      "tensors": 216,
+      "samples": 64,
+      "answers": 164,
+      "best_epoch": 2
+    },
+    "qwen_nf4": {
+      "sha256": "4b31e7d284a4a9ade2445c78fa1aa63d8755aef0207084595488cfebfe882d8a",
+      "tensors": 192,
+      "samples": 64,
+      "answers": 164,
+      "best_epoch": 2
+    },
+    "qwen_bf16": {
+      "sha256": "48cf2c3b735400443a7e0051860f64bcd9762a352fd5b96943afd592aa0c229f",
+      "tensors": 192,
+      "samples": 64,
+      "answers": 164,
+      "best_epoch": 2
+    }
+  },
+  "config": {
+    "seed": 42,
+    "num_train_epochs": 2.0,
+    "cutoff_len": 1024,
+    "lora_rank": 8,
+    "bf16": true,
+    "optim": "paged_adamw_8bit",
+    "warmup_ratio": 0.0,
+    "lr_scheduler_type": "cosine",
+    "per_device_train_batch_size": 4,
+    "gradient_accumulation_steps": 2,
+    "lora_alpha": 16,
+    "lora_dropout": 0.05,
+    "learning_rate": 0.0001
+  },
+  "answers": 656,
+  "complete": true
+}

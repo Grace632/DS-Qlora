@@ -1,0 +1,20 @@
+{
+  "qwen_bf16": {
+    "architecture": "qwen2_moe",
+    "base_numel": 14315784192,
+    "meta_adapter_parameters": 3145728,
+    "adapter_tensors": 192,
+    "unindexed_params": 0,
+    "heldout_tokens": 5316,
+    "heldout_count": 64
+  },
+  "deepseek_bf16": {
+    "architecture": "deepseek_v2",
+    "base_numel": 15706484224,
+    "meta_adapter_parameters": 3552768,
+    "adapter_tensors": 216,
+    "unindexed_params": 0,
+    "heldout_tokens": 5553,
+    "heldout_count": 64
+  }
+}

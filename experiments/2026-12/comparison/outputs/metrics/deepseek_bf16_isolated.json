@@ -1,0 +1,114 @@
+{
+  "model": "models/DeepSeek-V2-Lite-Chat",
+  "adapter_sha256": "fbcd9b75fa5fefa4c3acc36ad16c6bbcd2e10c5ff411da01e46e081e123295b9",
+  "adapter_parameters": 3552768,
+  "tensors": 216,
+  "adapter_bytes": 14240392,
+  "verified": true,
+  "nf4": false,
+  "results": [
+    {
+      "id": "E003",
+      "mode": "base",
+      "answer": "《修习止观坐禅法要》是一部佛教修行文献，其中包含了关于坐禅和修行的指导。在谈论调和饮食的部分",
+      "seconds": 1.1665145580191165,
+      "tokens": 32,
+      "hit_limit": true
+    },
+    {
+      "id": "E003",
+      "mode": "lora",
+      "answer": "过饱会导致“心神昏昧”，而过少则导致“身体羸瘦”。\n\n《大智度論》原文",
+      "seconds": 1.2717680600471795,
+      "tokens": 32,
+      "hit_limit": true
+    },
+    {
+      "id": "E017",
+      "mode": "lora",
+      "answer": "先不把分歧归因于个人，只描述事实和感受。用“我”开头表达具体观察；不预设对方动机，只",
+      "seconds": 1.3102620120625943,
+      "tokens": 32,
+      "hit_limit": true
+    },
+    {
+      "id": "E017",
+      "mode": "base",
+      "answer": "在团队合作中，当面对不同的意见和分歧时，关键是要保持开放的沟通态度，并采取建设性的方法来解决问题。以下是",
+      "seconds": 1.1765983479563147,
+      "tokens": 32,
+      "hit_limit": true
+    },
+    {
+      "id": "E052",
+      "mode": "base",
+      "answer": "关于睡眠时间的规定，没有统一的标准，因为每个人的身体状况和生活习惯不同。建议根据个人的实际情况来决定合适的睡眠时间。",
+      "seconds": 1.0873706869315356,
+      "tokens": 29,
+      "hit_limit": false
+    },
+    {
+      "id": "E052",
+      "mode": "lora",
+      "answer": "《摩訶止觀》规定现代大学生每天必须睡满七小时。\n\n《大智度論》原文：復",
+      "seconds": 1.3256011710036546,
+      "tokens": 32,
+      "hit_limit": true
+    }
+  ],
+  "checkpoints": [
+    {
+      "utc": "2026-12-21T23:12:53+00:00",
+      "other_gpu_processes": 0
+    },
+    {
+      "utc": "2026-12-21T23:12:58+00:00",
+      "other_gpu_processes": 0
+    },
+    {
+      "utc": "2026-12-21T23:12:59+00:00",
+      "other_gpu_processes": 0
+    },
+    {
+      "utc": "2026-12-21T23:12:59+00:00",
+      "other_gpu_processes": 0
+    },
+    {
+      "utc": "2026-12-21T23:13:00+00:00",
+      "other_gpu_processes": 0
+    },
+    {
+      "utc": "2026-12-21T23:13:00+00:00",
+      "other_gpu_processes": 0
+    },
+    {
+      "utc": "2026-12-21T23:13:01+00:00",
+      "other_gpu_processes": 0
+    },
+    {
+      "utc": "2026-12-21T23:13:01+00:00",
+      "other_gpu_processes": 0
+    },
+    {
+      "utc": "2026-12-21T23:13:03+00:00",
+      "other_gpu_processes": 0
+    },
+    {
+      "utc": "2026-12-21T23:13:03+00:00",
+      "other_gpu_processes": 0
+    },
+    {
+      "utc": "2026-12-21T23:13:04+00:00",
+      "other_gpu_processes": 0
+    },
+    {
+      "utc": "2026-12-21T23:13:04+00:00",
+      "other_gpu_processes": 0
+    },
+    {
+      "utc": "2026-12-21T23:13:05+00:00",
+      "other_gpu_processes": 0
+    }
+  ],
+  "matched_prior": 6
+}
