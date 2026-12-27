@@ -2,10 +2,14 @@
 __pycache__/
 *.py[cod]
 .venv/
+.venv-rag/
 venv/
 
 # Local model downloads and generated corpora
 /models/
+/data/rag/*.faiss
+/data/rag/manifest.json
+/data/rag/.build-*/
 /data/raw/cbeta/*.txt
 /data/processed/
 /buddha_sources_stage2.tar.gz
