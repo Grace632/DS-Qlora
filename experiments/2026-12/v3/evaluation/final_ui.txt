@@ -1,0 +1,79 @@
+<style>
+[hidden]{display:none!important}body{background:#f4f5f1}#life{padding-top:24px}
+#tabs{background:#153847;color:white}#tabs>div{max-width:1180px;padding:12px 4vw;margin:auto;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+#tabs strong{margin-right:auto;letter-spacing:2px}button{cursor:pointer;font:inherit;color:#235054;background:white;padding:7px 14px;border:1px solid #c8d4d0;border-radius:7px}
+button:hover{border-color:#09736a;color:#075d53}button:focus-visible,select:focus-visible{outline:3px solid #d79646}
+#tabs button{background:transparent;color:white;border:1px solid #719295}#tabs button[aria-pressed=true]{background:#f4f5f1;color:#153847}
+#life h1{font-size:clamp(23px,3vw,33px)}#life .line{display:flex;flex-wrap:wrap;gap:9px;align-items:center}#life .push{margin-left:auto}
+#life .pick{flex:1 1 280px;min-width:0}#life h2{margin:16px 0;font-size:21px}#life article{border-radius:8px;box-shadow:0 2px 8px #15384709}
+#life .ans{line-height:1.95;white-space:pre-wrap;overflow-wrap:anywhere;margin:12px 0;font-size:17px}
+#life mark{background:#fff1ce;color:#75470b;padding:2px 0}#life details{padding:12px 15px;background:#e5eeea;border-radius:7px;margin:14px 0}
+#life summary{cursor:pointer;font-weight:bold;color:#125b54}#life .status{font-size:14px;color:#546678}
+#life .bad{color:#a13e29}#life .good{color:#066956;font-weight:bold}#life .metrics{font-size:14px;border-top:1px solid #d6e1dc;padding-top:11px}
+#life button[aria-pressed=true]{background:#086d62;color:white}#life .scroll{margin-top:10px}
+#life .rail{display:flex;gap:5px;flex-wrap:wrap;margin:10px 0}#life .rail button{padding:3px 10px;font-size:14px}
+#life .rail .done{box-shadow:inset 0 -3px #d69e4c}#life .hint{margin-top:12px;color:#2d5059}
+#life #vote{margin-top:14px}#life a{font-size:14px}#life .statsline{display:flex;gap:10px;flex-wrap:wrap;margin:12px 0}
+#life .statsline span{flex:1 1 116px;background:white;border-radius:6px;padding:9px 14px;font-size:14px;color:#45616a}
+#life .statsline b{color:#133749;font-size:21px;display:block}#life .statsline .best{background:#d9eee5}
+@media(max-width:650px){#life .pick{flex-basis:100%}#life .ans{font-size:16px}#tabs strong{width:100%}#life .statsline span{flex:1 1 60px}#life button{padding:6px 9px}}
+</style>
+<nav id="tabs"><div><strong>佛典问答　/　配对评测</strong><button id="now" aria-pressed="true">生活问答终评</button><button id="then" aria-pressed="false">历史八组评测</button></div></nav>
+<main id="life">
+<small>DEEPSEEK V2 LITE　 /　 RANK 16　 ·　 17 道生活题　 ·　 无 RAG</small>
+<h1>同一个生活困惑，哪条回答更有帮助？</h1>
+<p>选择任意两组查看完整回答。A、B、C 和 Guided 使用人工指定的相同引文，浅黄色标出匹配的节选。历史 Q6 七组也可在下拉框中选择。</p>
+<div class="line"><label for="caseNo">场景</label><select class="pick" id="caseNo"></select><button id="prev">上一题</button><button id="next">下一题</button><button id="mask">隐藏组名</button></div>
+<div class="rail" id="rail"></div>
+<h2 id="ask"></h2>
+<div class="cols" id="answers"></div>
+<div class="line" id="vote"><b>我的判断</b><button data-v="l">左侧更好</button><button data-v="r">右侧更好</button><button data-v="tie">接近</button><button data-v="neither">都需修改</button><button data-v="">撤销本题</button><button id="export" class="push">导出偏好 CSV</button></div>
+<div class="status" id="progress" aria-live="polite"></div>
+<div id="analysis">
+<details open><summary>逐题复核与原典出处</summary><div id="comment" class="hint"></div><div id="source" class="status"></div></details>
+<h2>五组终评 · 同一标准下的通过题数</h2><div id="bars" class="statsline"></div>
+<p>主指标要求答疑和事实均为 2 分，且无关键错误。B 比上轮 Guided 新增 6 题通过、失去 1 题。C 的 17 条续写均保留了 B 的全部续写文字，忽略空白后 13 条相同，4 条仅追加。</p>
+<details><summary>展开分项、耗时和评分口径</summary><div class="scroll"><table><thead><tr><th>方案</th><th>答疑</th><th>事实</th><th>自然</th><th>释义</th><th>行动</th><th>关键错误</th><th>平均字数</th><th>推理秒数</th></tr></thead><tbody id="totals"></tbody></table></div>
+<p class="hint">各维度列为 2 分题数，关键错误列为出现次数。0 分表示明显不合格，1 分部分达到，2 分良好。Free 缺少固定原句，释义不参与比较。C 包括 B 的耗时。仅开发集 AI 知组复核，非独立盲测。B 的提升包含多个同时改变的因素。</p></details>
+<a href="生活问答终评报告.md">阅读实验报告</a>　<a href="生活问答终评_逐题复核.csv">逐项得分 CSV</a>　<a href="配对评测.html">原版页面</a>
+</div>
+<footer>每对方案单独记录判断，左右互换后偏好跟随方案。隐藏组名时会打乱左右顺序，但写作风格仍可能透露来源。全部内容可离线阅读。回答保留模型的原始错误，仅供实验评阅。</footer>
+</main>
+<script>
+(()=>{
+const {items,names,summary}=__PAYLOAD__, $=id=>document.getElementById(id),ids=Object.keys(names),storage='life17-final-v1';
+let i=7,L='Guided',R='B',hide=false,save=true,votes={};
+try{votes=JSON.parse(localStorage.getItem(storage)||'{}')}catch{save=false}
+function tab(current){$('life').hidden=!current;$('legacy').hidden=current;$('now').setAttribute('aria-pressed',current);$('then').setAttribute('aria-pressed',!current)}
+$('now').onclick=()=>tab(true);$('then').onclick=()=>tab(false);
+function key(j){return [items[j].id,...[L,R].sort()].join('|')}
+function val(k){return k==='l'?L:k==='r'?R:k}
+items.forEach((x,j)=>{$('caseNo').add(new Option(x.id+'　'+x.topic,j));const b=document.createElement('button');b.textContent=String(j+1).padStart(2,'0');b.title=x.topic;b.onclick=()=>go(j);$('rail').append(b)})
+function go(j){i=(j+items.length)%items.length;if(hide&&Math.random()<.5)[L,R]=[R,L];paint()}
+$('caseNo').onchange=e=>go(+e.target.value);$('prev').onclick=()=>go(i-1);$('next').onclick=()=>go(i+1)
+$('mask').onclick=()=>{hide=!hide;$('analysis').hidden=hide;$('mask').textContent=hide?'显示组名与复核':'隐藏组名';go(i)}
+function paint(){
+const x=items[i];$('caseNo').value=i;$('ask').textContent=x.q;$('answers').replaceChildren()
+for(const [j,g] of [L,R].entries()){
+const a=document.createElement('article'),sel=document.createElement('select'),ans=document.createElement('div'),foot=document.createElement('div'),side=j?'右侧':'左侧';
+sel.setAttribute('aria-label',side+'方案');for(const id of ids)sel.add(new Option(names[id],id));sel.value=g;
+sel.onchange=()=>{if(j){if(sel.value===L)L=R;R=sel.value}else{if(sel.value===R)R=L;L=sel.value}paint()}
+if(hide)a.append(side+'回答');else a.append(sel)
+ans.className='ans';const parts=x.answers[g].split(x.quote);
+parts.forEach((p,k)=>{if(k){const m=document.createElement('mark');m.textContent=x.quote;ans.append(m)}ans.append(p)})
+a.append(ans);const s=x.scores[g];foot.className='metrics';
+if(!hide){if(s){foot.classList.add(s[5]==='1'?'bad':s.startsWith('22')?'good':'status');foot.textContent=['答疑','事实','自然','释义','行动'].map((k,n)=>k+' '+(s[n]==='x'?'—':s[n])).join(' · ')+(s[5]==='1'?'　关键错误':s.startsWith('22')?'　通过':'　待改进')}else foot.textContent='Q6 历史原答 · 未按本轮量表复评';a.append(foot)}
+$('answers').append(a)}
+$('comment').textContent=x.note;$('source').textContent='指定节选　《'+x.title+'》 · '+x.ref+'　“'+x.quote+'”';
+[...$('rail').children].forEach((b,j)=>{b.setAttribute('aria-pressed',j===i);b.classList.toggle('done',!!votes[key(j)])})
+document.querySelectorAll('[data-v]').forEach(b=>b.setAttribute('aria-pressed',votes[key(i)]===val(b.dataset.v)))
+$('progress').textContent='本对已评 '+items.filter((_,j)=>votes[key(j)]).length+' / 17　·　全部 '+Object.keys(votes).length+' 项　·　'+(save?'保存在本机浏览器，建议导出备份':'本页临时保存，请及时导出')
+}
+document.querySelectorAll('[data-v]').forEach(b=>b.onclick=()=>{if(b.dataset.v)votes[key(i)]=val(b.dataset.v);else delete votes[key(i)];try{localStorage.setItem(storage,JSON.stringify(votes))}catch{save=false}paint()})
+$('export').onclick=()=>{const rows=['题号,方案一,方案二,偏好'];for(const [k,v] of Object.entries(votes))rows.push(k.split('|').join(',')+','+({tie:'接近',neither:'都需修改'}[v]||v));const link=document.createElement('a');link.href=URL.createObjectURL(new Blob(['\ufeff'+rows.join('\r\n')],{type:'text/csv'}));link.download='生活题配对偏好.csv';link.click();setTimeout(()=>URL.revokeObjectURL(link.href),1000)}
+for(const [g,t] of Object.entries(summary)){
+const b=document.createElement('span');b.textContent=names[g];if(g==='B')b.className='best';const n=document.createElement('b');n.textContent=t.passed+' / 17';b.append(n);$('bars').append(b);
+const row=$('totals').insertRow();[g,...t.good,t.critical,t.chars,t.seconds??'—'].forEach((v,k)=>row.insertCell().textContent=g==='Free'&&k===4?'—':v)}
+paint()
+})()
+</script>

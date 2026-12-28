@@ -1,0 +1,6 @@
+runs/
+.rag/
+.venv/
+__pycache__/
+*.zip
+inbox/

@@ -1,0 +1,32 @@
+{
+  "train": {
+    "n": 6836,
+    "answer_tokens": 955811,
+    "total_tokens": 1214193,
+    "max": 343,
+    "overflow": [],
+    "p50": 185,
+    "p95": 242,
+    "p99": 273
+  },
+  "val": {
+    "n": 297,
+    "answer_tokens": 43416,
+    "total_tokens": 54944,
+    "max": 352,
+    "overflow": [],
+    "p50": 190,
+    "p95": 249,
+    "p99": 285
+  },
+  "test": {
+    "n": 297,
+    "answer_tokens": 43118,
+    "total_tokens": 54585,
+    "max": 310,
+    "overflow": [],
+    "p50": 190,
+    "p95": 251,
+    "p99": 276
+  }
+}

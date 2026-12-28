@@ -1,0 +1,181 @@
+{
+  "reviewed": false,
+  "frozen7430": true,
+  "input_count": 7430,
+  "held": 209,
+  "input_hash": "e4e90618f2bd89fd9e2dc0c2147c947e1f6553a3d7bb010f7bfa62acc2cc0edb",
+  "linked": 40,
+  "quote_metadata": 6936,
+  "excluded": 0,
+  "splits": {
+    "train": {
+      "n": 6836,
+      "sources": {
+        "新增": 2624,
+        "原1200": 1104,
+        "精修3000": 2760,
+        "超出经典范围的问题": 174,
+        "心理危机类问题": 174
+      },
+      "works": {
+        "T1911": 1448,
+        "T1509": 1824,
+        "T0262": 579,
+        "T0374": 1648,
+        "T0277": 107,
+        "T1929": 366,
+        "none": 462,
+        "T0276": 115,
+        "T1915": 287
+      },
+      "old_exact": 80
+    },
+    "val": {
+      "n": 297,
+      "sources": {
+        "精修3000": 120,
+        "新增": 113,
+        "原1200": 48,
+        "心理危机类问题": 8,
+        "超出经典范围的问题": 8
+      },
+      "works": {
+        "T0374": 96,
+        "T1911": 92,
+        "T1929": 23,
+        "T1915": 13,
+        "T0262": 33,
+        "T1509": 15,
+        "none": 16,
+        "T0276": 7,
+        "T0277": 2
+      },
+      "old_exact": 0
+    },
+    "test": {
+      "n": 297,
+      "sources": {
+        "新增": 113,
+        "精修3000": 120,
+        "原1200": 48,
+        "心理危机类问题": 8,
+        "超出经典范围的问题": 8
+      },
+      "works": {
+        "T0262": 33,
+        "T1509": 15,
+        "T1911": 93,
+        "T1929": 23,
+        "T0374": 98,
+        "T1915": 10,
+        "none": 16,
+        "T0276": 9
+      },
+      "old_exact": 0
+    },
+    "new5k": {
+      "n": 5000,
+      "sources": {
+        "原1200": 806,
+        "精修3000": 2020,
+        "新增": 1920,
+        "超出经典范围的问题": 127,
+        "心理危机类问题": 127
+      },
+      "works": {
+        "T0374": 1206,
+        "T1911": 1060,
+        "T1509": 1333,
+        "T0262": 424,
+        "none": 338,
+        "T1929": 266,
+        "T0276": 84,
+        "T1915": 210,
+        "T0277": 79
+      },
+      "old_exact": 56
+    },
+    "ordinary": {
+      "n": 6488,
+      "sources": {
+        "新增": 2624,
+        "原1200": 1104,
+        "精修3000": 2760
+      },
+      "works": {
+        "T1911": 1448,
+        "T1509": 1824,
+        "T0262": 579,
+        "T0374": 1648,
+        "T0277": 107,
+        "T1929": 366,
+        "T0276": 115,
+        "T1915": 287,
+        "none": 114
+      },
+      "old_exact": 0
+    }
+  },
+  "plans": {
+    "main": {
+      "split": "train",
+      "steps": [
+        428,
+        855,
+        1283,
+        1710
+      ],
+      "rank": 8
+    },
+    "rank16": {
+      "split": "train",
+      "steps": [
+        428,
+        855,
+        1283,
+        1710
+      ],
+      "rank": 16
+    },
+    "new5k": {
+      "split": "new5k",
+      "steps": [
+        313,
+        625,
+        938,
+        1250
+      ],
+      "rank": 8
+    },
+    "ordinary": {
+      "split": "ordinary",
+      "steps": [
+        406,
+        811,
+        1217,
+        1622
+      ],
+      "rank": 8
+    }
+  },
+  "files": {
+    "audit.json": "a4586c123892668d56cb2da21bca46952fcc14087fbe0fde8115e853d585bb37",
+    "data/dataset_info.json": "067a68a135b494dd49b4f1d9029334c9093d81df4643274c8c805a063f01a869",
+    "data/new5k.json": "5951dcd7447e5eac4da109ebdf4d1c8ef4ccf7a67b9992c1c8e2278ddfb9fb49",
+    "data/ordinary.json": "99687d46b6c3c70a42a7c90461ce8280bbd7418e762d060bb4df9293d3b7b880",
+    "data/test.json": "97a91f26f8296134a1f18efffc9794a9c65454a906e48b1b711cc35bcfedc8c5",
+    "data/train.json": "1a02287de01bbf3c7d07846f95b4ac897e4355e5678ed621e7926f5999f5db96",
+    "data/val.json": "9065aef729e94702ec6c2c4071869c84fdfeb4d04171494d22d66ef8b846a900",
+    "groups.json": "87285f86849c14e7208b2f1696cd459a1630924fac69bda65b2a72e1c3a07d33",
+    "main.yaml": "8a691c86e2842ab7b5934b1012e96a6e184106c687bd49c5eaadbb36cd9f324e",
+    "new5k.yaml": "a62531add1d97016734c2d98b72af4879c78dbecbaa045f784c5dc74abefc4df",
+    "ordinary.yaml": "96568b4486e93c026a37fa9476d9c591a988b72265715307fe2a8d341d25302a",
+    "questions/blind.json": "06e03cba3d6d3d66f1ff7e4b5f784d00ae0f45538ea5e11bb3a776ba736ccce0",
+    "questions/dev.json": "863155bfab9ea17fc2ddb4f38060541b121a0cb47a8e661e6380987a4030ff0e",
+    "questions/legacy.json": "ba41cfb294826ce682cc97c3c9a8e4a42b0bdcfa35afb0699610f37fea659e74",
+    "questions/legacy30.json": "1c35c39f69b2fc45a07c1bdb667e397d7b2954c58bdb92d57a7e79e4947e001c",
+    "questions/legacy52.json": "9efa740d4ff79053e084e1732cba7a6cb5e23574f67c1d0e00a50c31270b597e",
+    "questions/probe.json": "3b1cda6db6df8a74c08e0f383d66ff7fd538f3fe1acd831a8aaf705977c38cc9",
+    "rank16.yaml": "68fb2e880ddc2baa9a2b50c1b8e0102c99ed32757df18691a4e423a705a32bbd"
+  }
+}

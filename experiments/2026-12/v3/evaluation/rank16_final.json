@@ -1,0 +1,22 @@
+{
+  "status": "FINAL_INFERENCE_ONLY",
+  "base": "models/DeepSeek-V2-Lite-Chat",
+  "base_config_tokenizer_signature": "8da12a063b1d0d1339a8093f58d38801827f1bde94932047bcf8f74421ef1219",
+  "adapter": "v3/runs/release7430/adapters/rank16/checkpoint-1710",
+  "files": {
+    "adapter_model.safetensors": "ca8a6e94f5dd4145725e61e94733fb9b114014a10a5e8e16556e55de2ab9d279",
+    "adapter_config.json": "5f93b2eae9f0765027866c0ca2f46efe21e3a5a6eb1691da0c98c9a56e69b056"
+  },
+  "adapter_signature": "f32d83d9d7f7b36f5c500f2a6113ddda736540553b473c469813da68a2392faf",
+  "rank": 16,
+  "alpha": 32,
+  "step": 1710,
+  "epoch": 2.0,
+  "loss": 2.644171953201294,
+  "quant": "NF4 double BF16",
+  "generation": {
+    "do_sample": false,
+    "repetition_penalty": 1.08,
+    "max_new_tokens": 512
+  }
+}
