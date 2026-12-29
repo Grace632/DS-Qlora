@@ -1,0 +1,146 @@
+{
+  "A": {
+    "topic": "无常",
+    "quote": "諸行無常，是生滅法。",
+    "source": "T0374_014",
+    "title": "大般涅槃经",
+    "sha256": "c96ae521849c5f88df30cb1cdb532d11999fb77bd63272cd03bdd66753cbdae8",
+    "offset": 8125
+  },
+  "B": {
+    "topic": "佛性",
+    "quote": "一切眾生悉有佛性",
+    "source": "T0374_006",
+    "title": "大般涅槃经",
+    "sha256": "d38acf1e8a4f9ed981020fd55c79f3607a05412d49b202aeded368a7ae9bd2b2",
+    "offset": 10251
+  },
+  "C": {
+    "topic": "善行",
+    "quote": "諸惡莫作，諸善奉行。自淨其意，是諸佛教。",
+    "source": "T0374_015",
+    "title": "大般涅槃经",
+    "sha256": "342a869619667dc50da51694bb7c3430fd338b2692a571a3c1a07cbe32d950e5",
+    "offset": 859
+  },
+  "D": {
+    "topic": "调食",
+    "quote": "食若過飽，則氣急身滿，百脈不通，令心閉塞，坐念不安；若食過少，則身羸心懸，意慮不固。",
+    "source": "T1915_001",
+    "title": "修习止观坐禅法要",
+    "sha256": "3feeb08cff71e8f04d3af2533e142d2bc2873ce3992c716d16c73b986e70f75c",
+    "offset": 5957
+  },
+  "E": {
+    "topic": "摄心",
+    "quote": "制心止，所謂隨心所起即便制之，不令馳散。",
+    "source": "T1915_001",
+    "title": "修习止观坐禅法要",
+    "sha256": "3feeb08cff71e8f04d3af2533e142d2bc2873ce3992c716d16c73b986e70f75c",
+    "offset": 8625
+  },
+  "F": {
+    "topic": "火宅方便",
+    "quote": "我今當設方便，令諸子等得免斯害。",
+    "source": "T0262_002",
+    "title": "妙法莲华经",
+    "sha256": "7b4f3c5c1c2a6a664ecfc8c51194fc7287385243d61a40c10b3f7693afc05c9d",
+    "offset": 3214
+  },
+  "G": {
+    "topic": "因人施教",
+    "quote": "諸佛隨宜說法，意趣難解。",
+    "source": "T0262_001",
+    "title": "妙法莲华经",
+    "sha256": "c3e63d3e5d6beebbaec3af9c9f742ab33502bd3f7cbe056a7f1ecd65f7ed8fe3",
+    "offset": 8660
+  },
+  "H": {
+    "topic": "知足",
+    "quote": "是人少欲知足，能修普賢之行。",
+    "source": "T0262_007",
+    "title": "妙法莲华经",
+    "sha256": "f1ba1dc687a122145c616a53d5d8ccc007888aa97a2e7e2dc4b20477b68e6c7d",
+    "offset": 11376
+  },
+  "I": {
+    "topic": "同事摄",
+    "quote": "入五道中，與眾生同事。",
+    "source": "T1509_089",
+    "title": "大智度论",
+    "sha256": "2950673cd168a102bfe97b7472c95e4538be219529e53ae03ae891ecfe0d9dfd",
+    "offset": 1413
+  },
+  "J": {
+    "topic": "不扬人过",
+    "quote": "不毀他善，不顯己德；隨順眾人，不說他過",
+    "source": "T1509_035",
+    "title": "大智度论",
+    "sha256": "e028e99c552fd1709e9cf5a1d570354c4e5f0cd8f17f45ecc08c1ea5a8d494b7",
+    "offset": 3032
+  },
+  "K": {
+    "topic": "随喜",
+    "quote": "見他修福，隨而歡喜",
+    "source": "T1509_061",
+    "title": "大智度论",
+    "sha256": "a540eb30794face0f2c4bfa556e04d051f0dc367f122e2023ac0d54bfec223db",
+    "offset": 1516
+  },
+  "L": {
+    "topic": "慈悲",
+    "quote": "慈觀眾生皆樂，悲觀眾生皆苦，喜觀眾生皆喜",
+    "source": "T1509_020",
+    "title": "大智度论",
+    "sha256": "255e9cae1c67435d75481499e9717661dd66ceaee09ef5dc33e60d729571c17e",
+    "offset": 706
+  },
+  "M": {
+    "topic": "平等",
+    "quote": "大慈視一切，怨親等無異",
+    "source": "T1509_002",
+    "title": "大智度论",
+    "sha256": "21eefa0297a2935d358a858875eb071e7a6213b9bc72b89e31edf00c37c3e68b",
+    "offset": 14198
+  },
+  "N": {
+    "topic": "四摄",
+    "quote": "所謂布施、愛語、利益、同事",
+    "source": "T1509_066",
+    "title": "大智度论",
+    "sha256": "fef17763fd8305ea42da37581895ae093dd751040f6996550ba7da1ca5bc464e",
+    "offset": 6772
+  },
+  "O": {
+    "topic": "不执著",
+    "quote": "一切法空無所有，是中心不著",
+    "source": "T1509_001",
+    "title": "大智度论",
+    "sha256": "81d7f1081978508dd72d4f9e2951ac3b2bea5daba95893709435e07585265df0",
+    "offset": 10967
+  },
+  "P": {
+    "topic": "节用",
+    "quote": "飲食、衣服、臥具知足者，是善法因緣",
+    "source": "T1509_049",
+    "title": "大智度论",
+    "sha256": "b66984b45e29f199dd9230de20c1b591d104a0a2e3682138bd3011c1b90733f2",
+    "offset": 10044
+  },
+  "Q": {
+    "topic": "忍辱",
+    "quote": "行忍辱，亦教他人令行忍辱",
+    "source": "T1509_091",
+    "title": "大智度论",
+    "sha256": "bca0c36ceb95f0153e6606f3bb6fa2932102c26c0adbe0585376b75b313534e0",
+    "offset": 3922
+  },
+  "R": {
+    "topic": "不自贬",
+    "quote": "不自讚、不自毀，於他亦不讚、不毀。",
+    "source": "T1509_053",
+    "title": "大智度论",
+    "sha256": "f8d991ed9b1eee31439b464567fd88a8f121daf4857328e1e31599f969fdebd8",
+    "offset": 8266
+  }
+}

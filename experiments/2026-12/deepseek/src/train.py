@@ -161,6 +161,8 @@ def main():
     ap=argparse.ArgumentParser()
     ap.add_argument('--config',default='configs/qlora_replay.yaml')
     ap.add_argument('--check-data',action='store_true')
+    ap.add_argument('--checkpoint-steps', nargs='+', type=int,
+                    help='Extra synchronized evaluation and save steps for a bounded run')
     ap.add_argument('--check-lengths',nargs='+',type=int,help='Forward/backward only; pack real training dialogues; save no weights')
     args=ap.parse_args()
     config=yaml.safe_load(Path(args.config).read_text('utf-8'))
@@ -214,13 +216,21 @@ def main():
             pad_to_multiple_of=8,label_pad_token_id=-100,
             attn_implementation=model.config._attn_implementation,compute_dtype=ma.compute_dtype,**tm)
         audit=VerifyUpdates()
+        callbacks = [audit]
+        if args.checkpoint_steps:
+            from checkpoint_steps import CheckpointSteps
+            callbacks.append(CheckpointSteps(args.checkpoint_steps))
         trainer=CheckedTrainer(model=model,args=ta,finetuning_args=fa,model_args=ma,
-            train_dataset=data['train'],eval_dataset=data['validation'],data_collator=collator,callbacks=[audit],**tm)
+            train_dataset=data['train'],eval_dataset=data['validation'],data_collator=collator,callbacks=callbacks,**tm)
         result=trainer.train()
         batches_per_epoch = len(trainer.get_train_dataloader())
         updates_per_epoch = math.ceil(batches_per_epoch / ta.gradient_accumulation_steps)
         expected = ta.max_steps if ta.max_steps > 0 else math.ceil(updates_per_epoch * ta.num_train_epochs)
         assert audit.steps==expected
+        if args.checkpoint_steps:
+            assert set(args.checkpoint_steps) == {r['step'] for r in audit.validation}
+            for step in args.checkpoint_steps:
+                assert (out / f'checkpoint-{step}/adapter_model.safetensors').stat().st_size > 0
         print('MICROBATCHES',trainer.checked_microbatches,'TRAIN_METRICS',json.dumps(result.metrics),flush=True)
         # Persist the training audit before model serialization so a later save
         # or connection failure cannot discard the completed training record.
