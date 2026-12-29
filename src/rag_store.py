@@ -3,6 +3,7 @@
 在仓库根目录激活检索环境后运行：
     python src/rag_store.py build
     python src/rag_store.py --device cpu search '我总担心自己说错话，事后反复想怎么办？' -k 3
+    build-v3 另建白话描述索引，search --mode v3 启用原文和描述双路检索。
     --mode life 只做语义检索，dense 只查全库，hybrid 用于查经。
     默认 auto 遇到《书名》或能核实的引文时优先查经，其余走 life。
 
@@ -28,8 +29,10 @@ from opencc import OpenCC
 from transformers import AutoModel, AutoTokenizer
 
 if __package__:
+    from . import rag_semantic
     from .rag_hybrid import BOOK, QUOTE, HybridRanker, MODES, ScenarioIndex
 else:
+    import rag_semantic
     from rag_hybrid import BOOK, QUOTE, HybridRanker, MODES, ScenarioIndex
 
 
@@ -160,6 +163,18 @@ def build(device, batch_size):
     print(f'索引已保存至 {INDEX}')
 
 
+def semantic_signature(sha):
+    return dict(chunks_sha256=sha, revision=REVISION, weights_sha256=WEIGHTS_SHA, dimensions=DIM)
+
+
+def build_v3(device, batch_size):
+    rows, sha = corpus()
+    cards = rag_semantic.make_cards(rows)
+    if digest(MODEL / 'pytorch_model.bin') != WEIGHTS_SHA:
+        raise ValueError('BGE-M3 权重与指定版本不符')
+    rag_semantic.build_index(cards, Encoder(device), batch_size, semantic_signature(sha))
+
+
 class Retriever:
     def __init__(self, device='auto'):
         self.rows, sha = corpus()
@@ -171,8 +186,13 @@ class Retriever:
             raise ValueError('索引条数或维度有误')
         if meta.get('device') == 'mps' and not torch.backends.mps.is_available():
             raise RuntimeError('索引由 MPS 建立，但当前 macOS 不支持 MPS 运行，请重建为 CPU 索引')
+        self.chunks_sha = sha
         self.encoder = Encoder(device)
         self.ranker = HybridRanker(self.rows)
+
+    @cached_property
+    def semantic(self):
+        return rag_semantic.SemanticIndex(self.rows, semantic_signature(self.chunks_sha))
 
     @cached_property
     def scenarios(self):
@@ -202,7 +222,11 @@ class Retriever:
         dense = run_faiss('search', INDEX, vector, limit)[0]
         results = {}
         for mode in modes:
-            if mode in ('dense', 'hybrid'):
+            if mode == 'v3':
+                # 相邻窗口可能含同一原句，去重后从全库顺延补足 k 条。
+                base = self.ranker.rank(question, dense, k + 2, 'dense')
+                hits = self.semantic.rank(vector, dense, base, k)
+            elif mode in ('dense', 'hybrid'):
                 hits = self.ranker.rank(question, dense, k, mode)
             elif mode == 'auto' and BOOK.search(question):
                 hits = self.ranker.rank(question, dense, k, 'hybrid')
@@ -223,16 +247,17 @@ if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--device', choices=['auto', 'cpu', 'mps', 'cuda'], default='auto')
     sub = parser.add_subparsers(dest='command', required=True)
+    sub.add_parser('build-v3').add_argument('--batch-size', type=int, default=16)
     sub.add_parser('build').add_argument('--batch-size', type=int, default=16)
     search = sub.add_parser('search')
     search.add_argument('question')
     search.add_argument('--mode', choices=MODES, default='auto')
     search.add_argument('-k', type=int, default=3)
     args = parser.parse_args()
-    if args.command == 'build':
+    if args.command in ('build', 'build-v3'):
         if args.batch_size < 1:
             parser.error('--batch-size 必须为正数')
-        build(args.device, args.batch_size)
+        (build_v3 if args.command == 'build-v3' else build)(args.device, args.batch_size)
     else:
         hits = Retriever(args.device).search(args.question, args.k, args.mode)
         if not hits:
@@ -241,6 +266,8 @@ if __name__ == '__main__':
             label = '原句匹配' if hit['exact'] else '候选'
             print(f"#{rank} {label}  向量相似度 {hit['score']:.4f}  "
                   f"《{hit['title']}》 {hit['location']}  {hit['id']}")
+            if 'anchor' in hit:
+                print(f"语义匹配 {hit['anchor']['id']}（{hit['similarity']:.3f}），原句 {hit['anchor']['quote']}")
             if 'scenario' in hit:
                 print(f"场景参考 {hit['scenario']}（相似度 {hit['similarity']:.3f}）")
             print(hit['text'].strip(), '\n')

@@ -40,13 +40,28 @@ def sentences(text, start, end):
             yield a, stop
 
 
+def evidence_spans(text, hit):
+    if "anchor" not in hit:
+        yield from sentences(text, hit["start"], hit["end"])
+        return
+    anchor = hit["anchor"]
+    a, b = anchor["start"], anchor["end"]
+    if not (hit["start"] <= a < b <= hit["end"] and text[a:b] == anchor["quote"]):
+        raise ValueError(f"语义引文与原卷不符 {hit['id']}")
+    # 允许经审核的连续短语从长句中间开始，仍然限制长度及不完整引号。
+    quote = text[a:b]
+    if (6 <= len(quote) <= 96 and len(re.findall(r"[一-鿿㐀-䶿]", quote)) >= 5
+            and not re.search(r"[「」『』“”#]|No\. |\n\s*\n", quote)):
+        yield a, b
+
+
 def candidates(raw, hits):
     sources = json.loads((raw / "sources.json").read_text("utf-8-sig"))
     options = []
     seen = set()
     for hit in hits:
         text = verified_text(raw, sources, hit)
-        for a, b in sentences(text, hit["start"], hit["end"]):
+        for a, b in evidence_spans(text, hit):
             quote = text[a:b]
             # 生活建议不选用含明显恐吓、羞辱或自伤描述的句子。原卷和索引保持完整。
             if quote in seen or re.search(r"地獄|畜生|罪報|割.{0,4}肉|出血|斷命|自殺", quote):

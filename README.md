@@ -6,9 +6,15 @@
 
 ## V3 生活问答与 RAG
 
-[服务器部署与本地验证](RAG.md) · [问答入口](experiments/2026-12/v3/rag_chat.py) · [两轮 RAG 评测与 B 组复现](experiments/2026-12/v3/evaluation/rag/)
+**正式评测统一使用 B 组。** 在已部署的 Linux GPU 环境执行 [`bash run-rag-b.sh`](run-rag-b.sh)，固定使用 17 道生活开发题和 Rank16 第 1710 步。详见 [B 组评测流程](RAG.md#正式评测统一使用-b-组) 和 [17 题逐题对照](experiments/2026-12/v3/evaluation/rag/RAG-V3/B组逐题对照.csv)。
+
+[服务器部署与本地验证](RAG.md) · [问答入口](experiments/2026-12/v3/rag_chat.py) · [RAG-V3 与历史 B 组评测](experiments/2026-12/v3/evaluation/rag/)
 
 使用冻结的 Rank16 第 1710 步适配器。默认从项目 8 部原典中检索生活问题，选句后由程序核对出处并引用。下方早期实验的适配器不用于此入口。
+
+[RAG-V3 使用说明](RAG.md#rag-v3) · [语义检索实现](src/rag_semantic.py) · [检索对照脚本](experiments/2026-12/v3/evaluation/compare_rag_v3.py)
+
+添加 `--retrieval v3` 可在全库原文基础上，按用户的生活场景、问题和经文白话含义检索。首次使用先运行 `.venv-rag/bin/python src/rag_store.py --device cpu build-v3`。
 
 ## 早期小样本实验
 

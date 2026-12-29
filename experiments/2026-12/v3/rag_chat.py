@@ -88,8 +88,8 @@ def load_generator(base, lock, adapter):
 
 
 @contextmanager
-def worker(root, python):
-    cmd = [str(python), "-u", str(root / "src/rag_worker.py")]
+def worker(root, python, retrieval="life"):
+    cmd = [str(python), "-u", str(root / "src/rag_worker.py"), "--retrieval", retrieval]
     with subprocess.Popen(cmd, stdin=subprocess.PIPE, stdout=subprocess.PIPE, text=True,
                           encoding="utf-8", env=dict(os.environ, CUDA_VISIBLE_DEVICES="",
                                                     PYTHONUTF8="1")) as proc:
@@ -125,6 +125,9 @@ def shortlist(options, hits, root):
     matched = {h["id"]: h["seed"] for h in hits if h.get("seed")}
     options = [o for o in options if not re.search(
         r"惡舌|惡業|愚人|重罪|飲毒|死。|自說己過|罪人|邪見|罪報", o["quote"])]
+    anchored = {h["id"] for h in hits if "anchor" in h}
+    if anchored:
+        return [o for o in options if o["chunk_id"] in anchored]
     if matched and path.is_file():
         with path.open(encoding="utf-8-sig", newline="") as f:
             quotes = {r["seed_id"]: "".join(r["quote"].split()) for r in csv.DictReader(f)}
@@ -213,9 +216,14 @@ def run(question, search, raw, gen, root=ROOT):
     hits = search(question) if search and (gen is None or not DANGER.search(question)) else []
     options = candidates(raw, hits) if hits else []
     result = dict(question=question, retrieved=[h["id"] for h in hits])
+    selected = shortlist(options, hits, root)
+    for hit in hits:
+        if "anchor" in hit:
+            result["semantic"] = dict(id=hit["anchor"]["id"], similarity=hit["similarity"],
+                                      field_scores=hit["field_scores"], dense_rank=hit["dense_rank"])
     if gen is None:
-        return dict(result, mode="preview", candidates=options)
-    return result | answer(question, shortlist(options, hits, root), gen, enabled=search is not None)
+        return dict(result, mode="preview", candidates=selected if "semantic" in result else options)
+    return result | answer(question, selected, gen, enabled=search is not None)
 
 
 def display(result, as_json):
@@ -240,6 +248,8 @@ def main():
     ap.add_argument("--model", type=Path, help="已有 DeepSeek-V2-Lite-Chat 目录")
     ap.add_argument("--rag-root", type=Path, default=ROOT)
     ap.add_argument("--rag-python", type=Path, help="独立检索环境的 Python")
+    ap.add_argument("--retrieval", choices=("life", "dense", "v3"), default="life",
+                    help="v3 使用语义描述和全库原文，life 复现旧版，dense 仅检索原文")
     ap.add_argument("--json", action="store_true")
     group = ap.add_mutually_exclusive_group()
     group.add_argument("--check", action="store_true", help="检查正式环境、基座与检索，不加载生成权重")
@@ -254,7 +264,7 @@ def main():
         raw = root / "experiments/2026-12/deepseek/data/raw/cbeta"
     base = args.model or DEPLOY / "models/DeepSeek-V2-Lite-Chat"
     lock, adapter = validate(None if args.preview else base)
-    context = nullcontext(None) if args.no_rag else worker(root, python)
+    context = nullcontext(None) if args.no_rag else worker(root, python, args.retrieval)
     with context as search:
         if args.check:
             import torch

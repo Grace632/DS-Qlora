@@ -8,7 +8,7 @@ import numpy as np
 from opencc import OpenCC
 
 
-MODES = ('auto', 'life', 'dense', 'hybrid')
+MODES = ('auto', 'life', 'dense', 'hybrid', 'v3')
 SCENARIO_THRESHOLD = 0.70  # 开发用的余弦相似度阈值，不是正确概率。
 RRF_K = 10
 ALIASES = {

@@ -22,3 +22,9 @@ venv/
 .env
 .DS_Store
 Thumbs.db
+
+# Local semantic vectors and verified extracts
+/data/rag/v3/
+
+# B evaluation outputs
+/eval_b_v3.*/
