@@ -1,8 +1,10 @@
-"""本地 BGE-M3 稠密向量索引。运行 build 建库，运行 search "问题" 查询。
+"""本地 BGE-M3 全库检索及生活场景辅助检索。运行 build 建库，运行 search "问题" 查询。
 
 在仓库根目录激活检索环境后运行：
     python src/rag_store.py build
-    python src/rag_store.py search '《小止观》如何调节饮食？' -k 3
+    python src/rag_store.py --device cpu search '我总担心自己说错话，事后反复想怎么办？' -k 3
+    --mode life 只做语义检索，dense 只查全库，hybrid 用于查经。
+    默认 auto 遇到《书名》或能核实的引文时优先查经，其余走 life。
 
 首次在新电脑部署时，安装 requirements-rag.txt，按下方 REVISION 下载模型：
     hf download BAAI/bge-m3 --revision 5617a9f61b028005a4858fdac845db406aefb181 \
@@ -11,6 +13,7 @@
 """
 
 import argparse
+from functools import cached_property
 import hashlib
 import json
 from pathlib import Path
@@ -23,6 +26,11 @@ import torch
 import numpy as np
 from opencc import OpenCC
 from transformers import AutoModel, AutoTokenizer
+
+if __package__:
+    from .rag_hybrid import BOOK, QUOTE, HybridRanker, MODES, ScenarioIndex
+else:
+    from rag_hybrid import BOOK, QUOTE, HybridRanker, MODES, ScenarioIndex
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -164,13 +172,51 @@ class Retriever:
         if meta.get('device') == 'mps' and not torch.backends.mps.is_available():
             raise RuntimeError('索引由 MPS 建立，但当前 macOS 不支持 MPS 运行，请重建为 CPU 索引')
         self.encoder = Encoder(device)
+        self.ranker = HybridRanker(self.rows)
 
-    def search(self, question, k=3):
-        if not question.strip() or k < 1:
-            raise ValueError('问题不能为空，k 必须为正数')
-        result = run_faiss('search', INDEX, self.encoder.encode([question]), min(k, len(self.rows)))
-        return [dict(self.rows[int(i)], score=float(score))
-                for i, score in result[0] if i >= 0]
+    @cached_property
+    def scenarios(self):
+        path = ROOT / 'data/seeds/seed_candidates_75_audit_v4.csv'
+        return ScenarioIndex(path, self.rows, self.encoder) if path.exists() else None
+
+    def _life(self, question, vector, dense, k):
+        # 保留第一条全库结果，最多用一个位置补充场景出处。
+        hits = self.ranker.rank(question, dense, k, 'dense')
+        if k == 1 or self.scenarios is None:
+            return hits
+        suggestion = self.scenarios.suggest(vector, dense)
+        if suggestion is None:
+            return hits
+        idx, info = suggestion
+        hit = dict(self.rows[idx], **info)
+        hits = [h for h in hits if h['id'] != hit['id']]
+        hits.insert(0 if info['dense_rank'] == 1 else 1, hit)
+        return hits[:k]
+
+    def retrieve(self, question, k, modes):
+        """各模式共用原问题向量。生活问题无需提供经名或原句。"""
+        if not question.strip() or k < 1 or not set(modes).issubset(MODES):
+            raise ValueError('请检查检索模式、问题和返回条数')
+        vector = self.encoder.encode([question])
+        limit = min(k, len(self.rows)) if set(modes) == {'dense'} else len(self.rows)
+        dense = run_faiss('search', INDEX, vector, limit)[0]
+        results = {}
+        for mode in modes:
+            if mode in ('dense', 'hybrid'):
+                hits = self.ranker.rank(question, dense, k, mode)
+            elif mode == 'auto' and BOOK.search(question):
+                hits = self.ranker.rank(question, dense, k, 'hybrid')
+            else:
+                hits = []
+                if mode == 'auto' and QUOTE.search(question):
+                    hits = self.ranker.rank(question, dense, k, 'exact')
+                if not hits or not hits[0]['exact']:
+                    hits = self._life(question, vector, dense, k)
+            results[mode] = hits
+        return results
+
+    def search(self, question, k=3, mode='auto'):
+        return self.retrieve(question, k, [mode])[mode]
 
 
 if __name__ == '__main__':
@@ -180,6 +226,7 @@ if __name__ == '__main__':
     sub.add_parser('build').add_argument('--batch-size', type=int, default=16)
     search = sub.add_parser('search')
     search.add_argument('question')
+    search.add_argument('--mode', choices=MODES, default='auto')
     search.add_argument('-k', type=int, default=3)
     args = parser.parse_args()
     if args.command == 'build':
@@ -187,6 +234,13 @@ if __name__ == '__main__':
             parser.error('--batch-size 必须为正数')
         build(args.device, args.batch_size)
     else:
-        for hit in Retriever(args.device).search(args.question, args.k):
-            print(f"{hit['score']:.4f} 《{hit['title']}》 {hit['location']}  {hit['id']}")
+        hits = Retriever(args.device).search(args.question, args.k, args.mode)
+        if not hits:
+            print('未找到候选。请检查指定书名是否收录，或去掉书名后重新检索。')
+        for rank, hit in enumerate(hits, 1):
+            label = '原句匹配' if hit['exact'] else '候选'
+            print(f"#{rank} {label}  向量相似度 {hit['score']:.4f}  "
+                  f"《{hit['title']}》 {hit['location']}  {hit['id']}")
+            if 'scenario' in hit:
+                print(f"场景参考 {hit['scenario']}（相似度 {hit['similarity']:.3f}）")
             print(hit['text'].strip(), '\n')

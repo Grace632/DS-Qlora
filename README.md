@@ -4,6 +4,12 @@
 
 [对比分析](experiments/2026-12/comparison/对比分析.md) · [北邮模板汇报 PPT](experiments/2026-12/slides/BUPT-Buddhist-QA.pptx)
 
+## V3 生活问答与 RAG
+
+[服务器部署与本地验证](RAG.md) · [问答入口](experiments/2026-12/v3/rag_chat.py) · [两轮 RAG 评测与 B 组复现](experiments/2026-12/v3/evaluation/rag/)
+
+使用冻结的 Rank16 第 1710 步适配器。默认从项目 8 部原典中检索生活问题，选句后由程序核对出处并引用。下方早期实验的适配器不用于此入口。
+
 ## 早期小样本实验
 
 本项目使用 DeepSeek-V2-Lite-Chat 与 4-bit NF4 QLoRA，对佛教经典问答进行小规模监督微调，并提供交互推理、Base/QLoRA 配对评测和原典字面引文核验。它是课程实验原型，不构成佛学解释或修行建议。

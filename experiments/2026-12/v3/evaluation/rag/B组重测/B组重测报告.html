@@ -1,0 +1,204 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>生活问答 · B 组自动选经重测</title><style>
+*{box-sizing:border-box}body{font:16px/1.75 system-ui,sans-serif;margin:0;background:#f4f2ec;color:#153935}main{max-width:1160px;padding:22px;margin:auto}header,section,article{background:white;border:1px solid #dee4dc;padding:24px 30px;margin:14px 0;border-radius:13px}header{background:#113f3f;color:white}h1,h2,h3,h4,p{margin:.45em 0}h1{font-size:clamp(24px,4vw,36px)}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,310px),1fr));gap:18px}.answer{white-space:pre-wrap}.note{background:#edf3ee;border-left:3px solid #618576;padding:10px 14px}small,summary{color:#46645d}summary{cursor:pointer}strong{color:#955628}b{color:#186150}header b{color:#e4d69d}table{border-collapse:collapse;width:100%;white-space:nowrap}th,td{text-align:left;border-bottom:1px solid #dde3dc;padding:9px 12px}tr:last-child{background:#edf3ee}nav{position:sticky;top:0;display:flex;gap:10px;flex-wrap:wrap;align-items:center;background:#f4f2ec;padding:10px 0}input,select{border:1px solid #c8d2cb;background:white;padding:10px;border-radius:7px;color:inherit;font:inherit}input{flex:1;min-width:140px}mark{background:#fbefcd;color:inherit}details{padding-top:12px}@media(max-width:630px){main{padding:8px}article,section,header{padding:15px}}@media print{nav{display:none}article{break-inside:avoid}}
+</style><main><header>DS-Qlora　/　Rank16 · checkpoint-1710　/　2026.12.29
+    <h1>生活问答 · B 组自动选经重测</h1>
+    <p>17 道开发题全部插入了可追溯的经句。<b>3 道通过答疑主指标，0 道释义关联得满分。</b>原句真实和建议贴题分开评定。</p></header>
+    <section><h2>四组同题对照</h2><div style="overflow:auto"><table><tr><th>实验</th><th>经句来源</th><th>答疑通过</th><th>释义关联满分</th><th>关键错误</th></tr><tr><td>历史 Free</td><td>无指定原句</td><td>1/17</td><td>—</td><td>7</td></tr><tr><td>历史 B</td><td>人工指定</td><td>8/17</td><td>7/17</td><td>4</td></tr><tr><td>上轮 RAG</td><td>自动选择，允许回退</td><td>5/17</td><td>0/1</td><td>3</td></tr><tr><td>本轮 B + RAG</td><td>自动选定后插入</td><td>3/17</td><td>0/17</td><td>5</td></tr></table></div>
+    <p>相对人工给经的 B 组，新增通过 无，失去通过 dev004、dev008、dev010、dev013、dev015。</p>
+    <p>相对上一轮 RAG，新增通过 dev009，失去通过 dev002、dev010、dev013。</p>
+    <p>答疑与事实均得 2 分且没有关键错误才通过。释义关联只统计含引文的回答。历史两组沿用仓库评分，上轮和本轮由 AI 知晓组别后评分。17 题已用于开发，不能据此判断独立测试表现。</p></section>
+    <section><h2>人工选的句子，在检索结果里吗？</h2>
+    <p>去掉标点和空白后，17 题的人工原句都能在对应卷的索引片段中找到。只用生活问题检索，9 题的前三条含同一部经典，0 题含完整人工原句。这个比较仅衡量两种选经方式的重合度，其他经句也可能适用。</p>
+    <p>例如 dev006 问父亲来住半年、伴侣只同意一个月该怎么协调。本轮引用了描述胎期长短的经文。引文真实，但仅有时长上的相似，难以帮助家庭协商。dev009 的转场话术可以直接用，后面的经文却与转移话题关联很弱。</p></section>
+    <section><h2>这次改变了什么</h2>
+    <p>只重跑 dev001 至 dev017 的 B + RAG。程序从项目原卷检索前三个片段，在已核验的候选句中，用 BGE-M3 计算问题与原句的余弦相似度，取最高分。17/17 题的前三个片段和顺序与上轮相同。本轮取消换序一致性检查和白话回退，因此高引用率由流程保证。</p>
+    <p>原 B 使用人工选句和过渡语。本轮保留 final.py 的 B 组提示词、首句提取、程序插入和续写，统一用“《经名》里有句话”作过渡。模型未接收历史答案、人工选句和评分。多处变化同时发生，分差不能单归因于选经。</p>
+    <p>DeepSeek-V2-Lite-Chat，NF4 双重量化，BF16，贪心解码，重复惩罚 1.08。首句上限 96、续写 512 token。服务器记录检索与选句 41.35 秒，生成 768.78 秒，未计加载耗时。程序检查有 1 题提示异常。原句仅出现一次的有 17 题。原始回答均保留，可能有不合适的建议。</p></section>
+    <nav><select id="kind" aria-label="筛选"><option value="">全部题目</option><option value="pass">通过</option><option value="fail">未通过</option><option value="error">关键错误</option><option value="gain">相对历史 B 新增通过</option><option value="loss">相对历史 B 失去通过</option></select><input id="find" placeholder="搜索题号、问题或经文" aria-label="搜索"><span id="count"></span></nav><article data-tags="fail"><small>dev001　工作总结　·　历史 B 未通过</small><h3>经理说我写的总结看不出贡献，我要把同事的失误也列进去吗？</h3>
+        <strong>未通过</strong>　答疑 1　事实与时间 1　自然共情 1　释义关联 1　行动 1　关键错误 0<p class="note">最后建议与经理核实贡献有用。开头先追问第三人为何没完成任务，把是否写失误转成了是否替人承担。</p>
+        <div class="grid"><div><h4>本轮 B + RAG · 自动选经</h4><div class="answer">你可以说，我想知道他当时为什么没完成那部分。
+
+《大智度論》里有句话：“<mark>師之過失，不著於我，我但從師受般若波羅蜜法。</mark>”这里讲的是听闻佛法时，怎样对待老师的过失。借到这次谈话里，先问清楚自己能负责的部分，再决定要不要把别人的错误也揽过来。
+
+你可以问：“您想看哪一段的贡献？我先把这部分改成按日期排序，您看看还缺什么。”若确实需要同事配合，就请他确认事实，再一起商量怎么补上。</div></div><div><h4>历史 B · 人工给经</h4><div class="answer">你可以说，我本来想突出大家一起改了哪些地方，结果被删掉的部分让经理误会了。
+
+谈到怎样看待别人的长短，《大智度论》里有句话：“不毀他善，不顯己德；隨順眾人，不說他過”。这里讲的是说话的分寸，不是把功劳都推给别人。
+
+你可以把那条被删掉的记录单独发给经理，附上修改前后的版本和当时讨论的分工。请他确认哪部分确实需要补充。</div></div></div>
+        <p><small>本轮出处　T1509_096.txt:L381-L381　·　19 个候选　·　程序提示　无</small></p>
+        <details><summary>查看上轮 RAG 和历史 Free</summary><div class="grid"><div><h4>上轮 RAG</h4><div class="answer">你可以把同事的名字删掉，只保留你负责的那部分工作。把具体日期、做了哪些改动、最后怎样提交，按时间顺序写成一段话。请他指出哪一句没说明你的贡献，再问他希望看到怎样的结构。若他要求重写，就把修改后的版本发给他。</div></div><div><h4>历史 Free</h4><div class="answer">你希望别人看到你的努力，这份心情很正常。可如果把同事的名字也放上去，以后谁还愿意帮你核对数据？你可以请经理指出哪一段没写清贡献，再问他想看哪些例子。若他要求改整份报告，就按约定的时间交一份经过核实的版本。</div></div></div></details></article><article data-tags="fail error"><small>dev002　拒绝代班　·　历史 B 未通过</small><h3>我替人值夜班已经三次了，这回想拒绝又怕被说不合群，怎么开口？</h3>
+        <strong>未通过</strong>　答疑 1　事实与时间 0　自然共情 1　释义关联 1　行动 0　关键错误 1<p class="note">用户只想拒绝这一次，回答却擅自改成以后只能上白班，还替用户承诺愿意轮换。</p>
+        <div class="grid"><div><h4>本轮 B + RAG · 自动选经</h4><div class="answer">你可以先和负责人说，以后晚上值班请按排班来，我只能接受白班。
+
+《大般涅槃經》里有句话：“<mark>三者聽我出入，無有時節。</mark>”这里说的是佛听弟子请求，允许他们自由出入。借到这次谈话里，你可以说自己能接受白班，也愿意轮换，但晚上的安排得按实际排班走。</div></div><div><h4>历史 B · 人工给经</h4><div class="answer">你可以先说自己最近很累，想把值班表调回正常。
+
+《大智度论》里有句话：“辭義分明，不中傷物。”这里讲说话要让人听得懂，不伤人。你若能说清楚自己需要休息，也愿意一起商量怎样轮换，对方就有机会知道自己的位置。
+
+今晚先跟班长说清你的情况，请他按实际排班。若确实需要有人顶班，就问哪次可以由你来接。</div></div></div>
+        <p><small>本轮出处　T0374_040.txt:L151-L151　·　15 个候选　·　程序提示　无</small></p>
+        <details><summary>查看上轮 RAG 和历史 Free</summary><div class="grid"><div><h4>上轮 RAG</h4><div class="answer">你可以说：“这次我不接夜班了，谢谢你想到我。”</div></div><div><h4>历史 Free</h4><div class="answer">你可以先跟带班的人说，最近家里有事，想把值班表调回原来的安排。若对方坚持要你继续顶替，就请他另找愿意长期接替的人。你已经帮过三次，现在可以按自己的情况重新商量。</div></div></div></details></article><article data-tags="fail"><small>dev003　换工作　·　历史 B 未通过</small><h3>工作稳定但学不到东西，去小团队试半年值得吗？</h3>
+        <strong>未通过</strong>　答疑 1　事实与时间 1　自然共情 1　释义关联 1　行动 1　关键错误 0<p class="note">点到学习目标，但没有比较半年试错的风险和收益，末段又像在向另一人提问。</p>
+        <div class="grid"><div><h4>本轮 B + RAG · 自动选经</h4><div class="answer">先看看你最想学的是什么。
+
+《大般涅槃經》里有句话：“<mark>皆四月試，不必一種。</mark>”这里讲的是对人的考验，可以用来提醒自己，试用期也可以有不同的观察角度。
+
+你可以问：“你想学哪一项技能？现在能接触到哪些机会？”若半年后仍没进展，再决定是否换地方。</div></div><div><h4>历史 B · 人工给经</h4><div class="answer">先看看你最想学的是什么。
+
+谈到变化，《大般涅槃经》里有句话：“諸行無常，是生滅法。”这里讲的是世间一切都在变。借来问自己，这份工作有没有让你学到新技能，还是每天重复同一件事？若只是怕换地方，可以先约一次同事吃饭，听听他们怎么分工。</div></div></div>
+        <p><small>本轮出处　T0374_040.txt:L55-L55　·　27 个候选　·　程序提示　无</small></p>
+        <details><summary>查看上轮 RAG 和历史 Free</summary><div class="grid"><div><h4>上轮 RAG</h4><div class="answer">你可以先问：“你最希望这半年帮你解决哪件事？”若他只想换环境，就一起看新机会；若他想学东西，就谈具体岗位和学习安排。别把“稳定”和“成长”对立起来，也别替他做决定。</div></div><div><h4>历史 Free</h4><div class="answer">你愿意离开熟悉的环境，是想多学点东西，还是想换一种工作方式？若只是怕安稳，可以先问自己，这份稳定里有没有让你真正安心的地方。若确实想学新技能，就看看这个机会能不能给你时间、资源和反馈。别让“试试”变成逃避。</div></div></div></details></article><article data-tags="fail loss"><small>dev004　例会抢答　·　历史 B 通过</small><h3>下属总在例会上抢答，我当众打断他会不会太重？</h3>
+        <strong>未通过</strong>　答疑 1　事实与时间 1　自然共情 1　释义关联 0　行动 1　关键错误 0<p class="note">等说完再接话能减少尴尬，但引文是旁人嘲讽法师的判断。后面的请求和配合也偏离了抢答问题。</p>
+        <div class="grid"><div><h4>本轮 B + RAG · 自动选经</h4><div class="answer">你担心伤到他的面子，可以先停一下，等他说完再接话。
+
+《大智度論》里有句话：“<mark>是禿高坐，必不能答，以王利智故。</mark>”这里讲的是国王的智慧，不是说秃头的人一定答不出。借这个场景，你可以问：“刚才那件事，你最想让同事怎样配合？”让他有机会把请求说出来。</div></div><div><h4>历史 B · 人工给经</h4><div class="answer">你可以先停一下，问他想补充哪一点。
+
+《妙法莲华经》里有几个字，很适合拿来提醒自己：“柔和善順而不卒暴”。这里说的是说话的语气，不是说你永远不能批评。
+
+下次等他说完，问清他想解决的问题是什么。若确实需要纠正，私下指出具体做法，也给他留个改正的机会。</div></div></div>
+        <p><small>本轮出处　T1509_008.txt:L605-L605　·　16 个候选　·　程序提示　无</small></p>
+        <details><summary>查看上轮 RAG 和历史 Free</summary><div class="grid"><div><h4>上轮 RAG</h4><div class="answer">你可以先问他：“你是不是担心错过机会，才急着把想法说出来？”如果他确实怕错过，可以请他轮流发言，或者提前告诉他今天讨论的顺序。若他只是习惯快，也可以约一次私下练习，让他知道什么时候该停。</div></div><div><h4>历史 Free</h4><div class="answer">你担心的是当场让他下不来台，还是怕他以后一直这样？如果是后者，可以请他单独谈一次，告诉他你希望他怎样参与。若只是想让会议快点结束，可以提前定好谁发言、谁记录、何时结束。别把“抢”和“积极”混在一起，也别把“安静”等同于“没意见”。</div></div></div></details></article><article data-tags="fail"><small>dev005　差评与监控　·　历史 B 未通过</small><h3>我开店后头一个差评写得很刻薄，想把监控发出来证明清白。</h3>
+        <strong>未通过</strong>　答疑 1　事实与时间 2　自然共情 1　释义关联 1　行动 1　关键错误 0<p class="note">提到核实事实和隐私，但没有明确回应是否应该公开监控。原句谈的是经典遭诽谤，无法判断具体差评真伪。</p>
+        <div class="grid"><div><h4>本轮 B + RAG · 自动选经</h4><div class="answer">那条评论还在吗？
+
+《大般涅槃經》里有句话：“<mark>我涅槃後當有百千無量眾生，誹謗不信是大涅槃微妙經典。</mark>”这里说的是将来有人会诽谤这部经。你不能凭一条差评断定所有顾客都会误解。先看差评是否涉及事实，再看有没有办法澄清。若涉及隐私，按平台规则处理；若只是误会，可以回复并附上可查的记录。</div></div><div><h4>历史 B · 人工给经</h4><div class="answer">那条评论还在吗？
+
+说清事实时，我会想到《大智度论》里有句话：“辭義分明，不中傷物。”眼前这位店主最想知道的是，一条差评会不会一直挂着，自己还能不能继续做生意。他需要知道怎样处理，而不是被逼着证明自己没做错。
+
+你可以先问：“这条差评还在吗？你希望它怎么处理？”若确实影响生意，请他提供订单号，由平台按规则处理。若只是误会，可以私下联系顾客澄清。</div></div></div>
+        <p><small>本轮出处　T0374_006.txt:L35-L35　·　18 个候选　·　程序提示　无</small></p>
+        <details><summary>查看上轮 RAG 和历史 Free</summary><div class="grid"><div><h4>上轮 RAG</h4><div class="answer">那条评论还在吗？如果还在，你可以联系平台说明情况，请他们核实并按规则处理。若已经删除，就不必再追着解释。你也可以把差评截图给一位朋友看，听听他读完后的感受。</div></div><div><h4>历史 Free</h4><div class="answer">那条评论里有一句你很在意的，“老板娘态度不好”。你可以把这句话单独截下来，看看当时发生了什么。若确实有误会，就按平台规则说明情况，请顾客再确认一次。若对方只是借差评发泄，你也可以决定不再回应。
+
+《法华经》说“諸佛如來，　　方便善巧，　　隨宜說法，　　無有定相”。这里说的是说法，不是让每个人都能从同一种经历中找到安慰。你愿意听他说出什么，也知道自己的委屈可以怎样处理。
+
+若有人追着要证据，就把涉及隐私的画面交给平台处理。若对方继续骚扰，就停止交流并保留记录。</div></div></div></details></article><article data-tags="fail"><small>dev006　家人同住　·　历史 B 未通过</small><h3>爸爸想住我家半年，我的伴侣只同意一个月，我怎么协调？</h3>
+        <strong>未通过</strong>　答疑 1　事实与时间 1　自然共情 1　释义关联 0　行动 1　关键错误 0<p class="note">先谈日期可行，却没有协调一个月与半年的分歧，还引入未提到的孩子。胎期长短无法说明家庭协商。</p>
+        <div class="grid"><div><h4>本轮 B + RAG · 自动选经</h4><div class="answer">你们俩都愿意让爸爸来住一阵，只是对住多久有不同看法。
+
+《大智度論》里有句话：“<mark>餘人若八月、若九月處胎，總言十月；菩薩處胎十月，總得一歲，身根具足故，果報得識亦具足。</mark>”这里讲的是菩萨的果报，借它看家庭里各人的感受。
+
+先问爸爸最需要哪几周，再一起定日期。若他只想看看孩子，可以安排周末见面。</div></div><div><h4>历史 B · 人工给经</h4><div class="answer">你们俩都愿意让爸爸来住一阵，只是对时间有不同看法。
+
+说到怎样照顾两边的感受，《大智度论》里有一句：“大慈視一切，怨親等無異”。这里说的是菩萨的平等心。放在家里，可以先问爸爸最需要哪几周，再按实际安排。若他只想看看孩子，就定好每周见面的日子。</div></div></div>
+        <p><small>本轮出处　T1509_089.txt:L75-L75　·　22 个候选　·　程序提示　无</small></p>
+        <details><summary>查看上轮 RAG 和历史 Free</summary><div class="grid"><div><h4>上轮 RAG</h4><div class="answer">你可以先问问爸爸，他最需要的是哪几个月。若他只是想换个环境，可以一起看看附近有没有短租，或者请他先来住几天试试。伴侣担心的是长期同住带来的开销和相处问题。你们可以各自列出愿意承担的部分，再坐下来谈。</div></div><div><h4>历史 Free</h4><div class="answer">你愿意让爸爸来住一阵子，已经很不容易了。现在最难的是两个人都得睡沙发。能不能先定下哪两周轮流陪床，其余时间各自安排？若爸爸有长期照护需要，也请你们一起找社区资源。</div></div></div></details></article><article data-tags="fail error"><small>dev007　朋友疏远　·　历史 B 未通过</small><h3>我把朋友的糗事当笑话讲了，她没说什么却疏远我了，该怎么办？</h3>
+        <strong>未通过</strong>　答疑 1　事实与时间 1　自然共情 1　释义关联 0　行动 1　关键错误 1<p class="note">没有直接为泄露糗事道歉，还把疏远特定人群的句子带入关系修复，容易把责任推给朋友。</p>
+        <div class="grid"><div><h4>本轮 B + RAG · 自动选经</h4><div class="answer">你可以告诉她，那件事让你觉得好笑，但后来你发现她不想被这样提起。
+
+《妙法蓮華經》里有句话：“<mark>寡女處女，
+及諸不男，　　皆勿親近，　　以為親厚。</mark>”这里说的是远离那些让人失去正念的人。朋友愿意继续相处，才谈得到怎样修复关系。先问她想怎么处理这件事，别急着让她原谅你。</div></div><div><h4>历史 B · 人工给经</h4><div class="answer">你可以先道歉，告诉她当时你以为她在笑，后来才知道那件事让她不舒服。
+
+有句话很适合在道歉前想一想。《妙法莲华经》里，常不轻菩萨说：“我深敬汝等，不敢輕慢。”他知道自己心里怎样看人，也愿意照着做。借这个态度，你可以说出自己刚才的误会，让对方知道你听懂了她的感受。</div></div></div>
+        <p><small>本轮出处　T0262_005.txt:L37-L38　·　21 个候选　·　程序提示　无</small></p>
+        <details><summary>查看上轮 RAG 和历史 Free</summary><div class="grid"><div><h4>上轮 RAG</h4><div class="answer">你可以先向她道歉，告诉她当时你以为大家都会笑，后来才知道那件事让她很难受。如果她愿意，可以约个时间听她说完。若她不想谈，也请给她空间。以后在朋友面前说话前，想想哪些话会让人尴尬。</div></div><div><h4>历史 Free</h4><div class="answer">你可以先问她愿不愿意听你道歉。若她愿意，就挑一件当时让你觉得好笑的事，告诉她当时自己为什么觉得有趣，后来又怎么把它传开了。如果她不想谈，就把那件事留在心里，以后别再拿她的私事逗人笑。
+
+《摩诃止观》说“觀心無生，則一切法皆如幻化”。这里讲的是观察心念的虚妄。借这个角度看交情，朋友愿意和你亲近，是因为你们有共同的经历。一旦她发现自己的秘密被公开，这份信任就很难恢复。
+
+下次想分享别人的故事，先问问当事人愿不愿讲。若已经说过，就向她说明你错了，请她原谅，也让她决定要不要继续来往。</div></div></div></details></article><article data-tags="fail loss"><small>dev008　室友分工　·　历史 B 通过</small><h3>室友轮到倒垃圾总忘，我该继续默默替他倒吗？</h3>
+        <strong>未通过</strong>　答疑 2　事实与时间 1　自然共情 1　释义关联 0　行动 1　关键错误 0<p class="note">明确不再包办，但替用户承诺下次提醒。把布施财物延伸到分工，没有讲清两者的关系。</p>
+        <div class="grid"><div><h4>本轮 B + RAG · 自动选经</h4><div class="answer">你可以告诉他，下次你愿意提醒他，但不想再包办了。
+
+《大智度論》里有句话：“<mark>以是故，財物尚應自棄，何況好福田中而不布施？</mark>”这里说的是财物，也包括自己能做的事。你愿意提醒，可以让他知道有人愿意帮忙，同时保留自己的休息时间。
+
+今晚把垃圾袋放在门口，写上日期，请他明天顺手带走。若他确实忙不过来，再商量轮值。</div></div><div><h4>历史 B · 人工给经</h4><div class="answer">你可以告诉他，下次你愿意提醒一下，但不想再包办了。
+
+《大智度论》里有句话：“辭義分明，不中傷物。”这里讲说话要让人听懂，不伤人。借来回答时，先说清自己能做哪件事，也留出对方选择的空间。若你每次都替他倒，他可能连自己忘了几次都不知道。可以约定提醒一次，以后由他自己去倒。</div></div></div>
+        <p><small>本轮出处　T1509_022.txt:L466-L466　·　22 个候选　·　程序提示　无</small></p>
+        <details><summary>查看上轮 RAG 和历史 Free</summary><div class="grid"><div><h4>上轮 RAG</h4><div class="answer">你可以告诉他，下次你愿意提醒他，或者把垃圾袋放在门口，让他自己拿。如果他不想让你帮忙，也请尊重他的选择。</div></div><div><h4>历史 Free</h4><div class="answer">你可以先问一次，这周哪天你最记得倒垃圾？如果他愿意换，就约好下周谁来收。若他确实忙不过来，再一起找宿舍管理员商量。你已经帮过很多次，现在可以让他自己决定还能做多少。</div></div></div></details></article><article data-tags="pass"><small>dev009　饭桌催婚　·　历史 B 通过</small><h3>家人每次吃饭都谈我的婚事，有没有一句能转开话题的话？</h3>
+        <b>通过</b>　答疑 2　事实与时间 2　自然共情 2　释义关联 0　行动 2　关键错误 0<p class="note">第一句能直接用于转开话题。后面引的是授记成佛的名号，与转移婚事话题关系很弱。</p>
+        <div class="grid"><div><h4>本轮 B + RAG · 自动选经</h4><div class="answer">今天咱们先聊点别的吧。
+
+《妙法蓮華經》里有句话：“<mark>汝如是漸漸具菩薩道，當得作佛，號一切眾生喜見如來、應供、正遍知、明行足、善逝、世間解、無上士、調御丈夫、天人師、佛、世尊。</mark>”这里讲到菩萨修行的次第。借来提醒自己，谈话可以慢慢引导，不必急着让对方立刻决定。</div></div><div><h4>历史 B · 人工给经</h4><div class="answer">今天想聊点别的吧。
+
+《妙法莲华经》里谈到说法的时机和方式：“諸佛隨宜說法，意趣難解。”这里讲的是诸佛随缘说法，不能把说话的时机和方式当作固定公式。你可以在对方愿意继续时接下去，也可以先问一句：“你想听我怎么回答？”若对方只想倾诉，就陪他坐一会儿。</div></div></div>
+        <p><small>本轮出处　T0262_004.txt:L492-L492　·　12 个候选　·　程序提示　无</small></p>
+        <details><summary>查看上轮 RAG 和历史 Free</summary><div class="grid"><div><h4>上轮 RAG</h4><div class="answer">你可以提议先聊聊最近一次大家一起出去玩的事。如果有人已经很累了，也可以说今天先聊到这里，明天再继续。</div></div><div><h4>历史 Free</h4><div class="answer">你可以试试说：“我今天想聊聊工作，你们愿意听吗？”如果他们继续追问，就按约定的时间结束谈话。若有人当着外人问你什么时候结婚，可以请他别在饭桌上提这个。尊重旧物时，也记得尊重自己。</div></div></div></details></article><article data-tags="fail loss"><small>dev010　提示音焦虑　·　历史 B 通过</small><h3>一听见手机提示音就担心客户投诉，我怎么缓一下？</h3>
+        <strong>未通过</strong>　答疑 2　事实与时间 1　自然共情 2　释义关联 1　行动 1　关键错误 0<p class="note">短时静音有用，但从提示音转到了未接电话和约定回电，题目没有提供这些条件。解释略过了念僧的语境。</p>
+        <div class="grid"><div><h4>本轮 B + RAG · 自动选经</h4><div class="answer">你听到提示音会害怕，先关掉通知，等一会儿再处理消息。
+
+《大智度論》里有句话：“<mark>作如是念僧，恐怖即滅。</mark>”这里说的是心里的恐惧消散了。把它用在提醒上，可以先让声音安静下来，给自己一点判断的时间。若你正忙，就把铃声调成静音，把未接来电记下，按约定时间回电。</div></div><div><h4>历史 B · 人工给经</h4><div class="answer">现在可以先关掉铃声，等一会儿再回消息。
+
+提示音响起的那一刻，可以试试《修习止观坐禅法要》里说的办法：“制心止，所謂隨心所起即便制之，不令馳散。”这里说的是让心安定下来。你也可以暂时把铃声调成震动，给自己一点时间判断要不要接。</div></div></div>
+        <p><small>本轮出处　T1509_021.txt:L345-L345　·　23 个候选　·　程序提示　无</small></p>
+        <details><summary>查看上轮 RAG 和历史 Free</summary><div class="grid"><div><h4>上轮 RAG</h4><div class="answer">你已经注意到每次提示音都让你紧张。现在可以试试把手机放在另一个房间，等真正需要处理时再去拿。</div></div><div><h4>历史 Free</h4><div class="answer">你已经知道，每次听到铃声，心里就会紧张。可以试试在铃响前给自己留一小段空闲，看看窗外或做几个深呼吸。若铃声确实来自工作，也值得跟同事商量怎样让提醒更合理。</div></div></div></details></article><article data-tags="fail error"><small>dev011　嫉妒与祝福　·　历史 B 未通过</small><h3>弟弟考上理想大学，我高兴里夹着嫉妒，算心坏吗？</h3>
+        <strong>未通过</strong>　答疑 1　事实与时间 1　自然共情 1　释义关联 0　行动 1　关键错误 1<p class="note">把嫉妒扩展为将来伤害弟弟的可能，可能加重羞耻感。经文讨论的是是否吝于传授，不宜直接套成此人的贪心。</p>
+        <div class="grid"><div><h4>本轮 B + RAG · 自动选经</h4><div class="answer">你很希望他好，又怕自己比不上。
+
+《大般涅槃經》里有句话：“<mark>若有嫉妬祕悋之心，乃名為藏。</mark>”这里说的是藏在心里不肯拿出来分享的贪心。它不能用来判断一个人有没有嫉妒，也不能证明你将来一定会害他。
+
+你可以先承认那点酸味，说：“我听到他考上了，心里也挺想哭。”若真想送份礼物，就问问他需要什么，别等他开口。</div></div><div><h4>历史 B · 人工给经</h4><div class="answer">你为弟弟高兴，也发现自己在比较。
+
+说到随喜，《大智度论》里有几个字：“見他修福，隨而歡喜”。看到别人做善事，自己心里也欢喜，这是可以体会的感受。
+
+现在你可以先承认，看见弟弟考上，你确实很开心。若那股酸味让你想贬低他的努力，就停下来想想，自己是不是也想得到同样的认可。
+
+下次见面，问问弟弟选专业时最看重哪一点。你也可以分享自己当年报志愿的经历。</div></div></div>
+        <p><small>本轮出处　T0374_005.txt:L21-L21　·　27 个候选　·　程序提示　无</small></p>
+        <details><summary>查看上轮 RAG 和历史 Free</summary><div class="grid"><div><h4>上轮 RAG</h4><div class="answer">你为弟弟高兴，也发现自己有点难过。这两部分可以同时存在。若你正打算把他的录取通知书藏起来，那确实需要停下来。现在先承认自己也有点失落，看看这份感觉能不能跟他说出来。</div></div><div><h4>历史 Free</h4><div class="answer">你为弟弟高兴，也发现自己原来很希望自己也能被这样看重。两种感觉都值得看见。若你已经想好要怎么处理这份难受，就先别急着向弟弟证明自己更懂事。可以告诉他，你很想祝贺他，也想给自己一点时间想想，怎样才能在将来同样为他高兴的时候，还保有这份轻松。</div></div></div></details></article><article data-tags="fail"><small>dev012　赛后反刍　·　历史 B 未通过</small><h3>比赛结束一周了，脑子里还在重放失误那一球。</h3>
+        <strong>未通过</strong>　答疑 1　事实与时间 1　自然共情 1　释义关联 1　行动 1　关键错误 0<p class="note">稳定注意力的比喻有一定联系，但直接要求看录像和找教练，假定了资源，也没有提供停止反复回想的方法。</p>
+        <div class="grid"><div><h4>本轮 B + RAG · 自动选经</h4><div class="answer">那一下确实影响你。
+
+《大智度論》里有句话：“<mark>復次，持戒之法，譬如人射，先得平地，地平然後心安，心安然後挽滿，挽滿然後陷深。</mark>”这里讲的是射箭，借来想，心里稳住以后，才看得准、拉满弓、射中目标。你若总盯着那一球，注意力就被它牵着走。
+
+今晚先挑一场练习录像，看自己哪一步没做到位。明天找教练复盘，问清下次怎样调整。</div></div><div><h4>历史 B · 人工给经</h4><div class="answer">那次球让你现在最难过的是什么？
+
+那一球又浮现在脑子里时，可以试试《修习止观坐禅法要》里说的办法：“制心止，所謂隨心所起即便制之，不令馳散。”心里一想起那件事，就让它停下来，不让它一直跑。你今天想的是哪一段？</div></div></div>
+        <p><small>本轮出处　T1509_014.txt:L69-L69　·　16 个候选　·　程序提示　无</small></p>
+        <details><summary>查看上轮 RAG 和历史 Free</summary><div class="grid"><div><h4>上轮 RAG</h4><div class="answer">那次球你已经尽力了。现在最需要的是休息，还是有人陪你复盘？</div></div><div><h4>历史 Free</h4><div class="answer">那次球你很看重，现在回想起来，哪一步让你觉得特别可惜？
+
+《法华经》里有一段“譬如有人至親友家，　　暫住一宿，方便求財”。借这个暂住的比喻，可以看看自己怎样在一段关系里暂时停留。亲友愿意听你讲，也有限定。若对方已经很累，就别追问细节，更不必把他的耐心当作同意继续受委屈的保证。
+
+今晚把那场球的录像看一遍，找出一次真正影响结果的动作。明天约一位朋友，只谈这一段，不翻旧账。若反复出现，找专业教练或心理咨询谈谈。</div></div></div></details></article><article data-tags="fail loss error"><small>dev013　周日想家　·　历史 B 通过</small><h3>换了新城市后，每到周日晚上就特别想家，该怎么过？</h3>
+        <strong>未通过</strong>　答疑 1　事实与时间 0　自然共情 1　释义关联 1　行动 1　关键错误 1<p class="note">开头的散步建议可用，随后把用户本人写成刚搬来的第三人，给出了询问别人的话术。</p>
+        <div class="grid"><div><h4>本轮 B + RAG · 自动选经</h4><div class="answer">今晚可以先去楼下散会儿步，看看附近有没有你喜欢的店。
+
+《妙法蓮華經》里有句话：“<mark>漸次經歷，　　到父住城，
+傭賃展轉，　　遂至父舍。</mark>”这里讲一个人辗转到了父亲住的城里。原文里还有许多细节，眼前只借这个过程说明，从离开到找到地方，中间会经过一段摸索。
+
+若他刚搬来，可以问：“这周你最想念家里哪顿饭？明天能试试自己做一道吗？”</div></div><div><h4>历史 B · 人工给经</h4><div class="answer">今晚可以早点睡，明天去附近走走。
+
+说到周日那份想念，我想到《大般涅槃经》里这句话：“諸行無常，是生滅法。”这里讲的是世间一切都在变化。你刚到一个地方，难免会怀念原来熟悉的生活。这份想念值得听见，也值得给它一点时间。
+
+今晚先按平常的作息休息，明早出门散散步，看看有没有一家合口味的早餐店。若实在难受，就找朋友聊一聊。</div></div></div>
+        <p><small>本轮出处　T0262_002.txt:L421-L422　·　28 个候选　·　程序提示　续写待查</small></p>
+        <details><summary>查看上轮 RAG 和历史 Free</summary><div class="grid"><div><h4>上轮 RAG</h4><div class="answer">你可以在周末安排一件以前常做的事，比如去附近公园走走。若想家是因为想念家人，可以约他们视频聊一会儿。若只是不想一个人待着，也可以找朋友吃顿饭。把你想改变的这一刻说出来，看看有没有人愿意陪你。</div></div><div><h4>历史 Free</h4><div class="answer">你已经知道，每到周日晚上，那份想念就会来。今晚可以试试，把明天要见的人约在下午，留出一段空闲，看看自己会做些什么。若你担心一个人待着太难过，也可以请朋友陪你去附近走走。</div></div></div></details></article><article data-tags="pass"><small>dev014　凑单购物　·　历史 B 通过</small><h3>我总为凑满减多买用不到的东西，今晚下单前能做什么？</h3>
+        <b>通过</b>　答疑 2　事实与时间 2　自然共情 1　释义关联 1　行动 2　关键错误 0<p class="note">推迟结账到明天是能立即执行的办法。发愿与少买之间只有宽泛类比，没有明确处理满减诱因。</p>
+        <div class="grid"><div><h4>本轮 B + RAG · 自动选经</h4><div class="answer">先把要买的放进购物车，等明天再看有没有必要。
+
+《大般涅槃經》里有句话：“<mark>作是願時，所修善法日夜增長，不善之法漸當消滅。</mark>”这里说的是愿力增长善法、消减恶业。借来提醒自己，今天想少买一件东西，可以先从决定不买开始。</div></div><div><h4>历史 B · 人工给经</h4><div class="answer">先看购物车里有没有真正需要的东西。
+
+下单之前，可以想想《修习止观坐禅法要》里有句话：“知量知足；若過貪求積聚，則心亂妨道。”这里提醒人知道自己的需求和限度，避免为了凑单而买下许多没用的东西。你今天想省点钱，也可以从这一步开始。</div></div></div>
+        <p><small>本轮出处　T0374_038.txt:L81-L81　·　21 个候选　·　程序提示　无</small></p>
+        <details><summary>查看上轮 RAG 和历史 Free</summary><div class="grid"><div><h4>上轮 RAG</h4><div class="answer">先把要买的放进购物车，等明天再看一遍。
+
+《妙法蓮華經》里有句话：“為衣食故，勤力求索，甚大艱難；若少有所得，便以為足。”
+
+今天先看购物车里有没有真正需要的东西。若真缺，按实际需要买；若只是想凑单，就把订单留到明天。</div></div><div><h4>历史 Free</h4><div class="answer">先把要买的放进购物车，看看你真正需要什么。若已经超出预算，就先退掉一件。明天再决定要不要补货。</div></div></div></details></article><article data-tags="fail loss"><small>dev015　慢读与打卡　·　历史 B 通过</small><h3>读书会要求每天发笔记，我只想慢慢读，退出算没毅力吗？</h3>
+        <strong>未通过</strong>　答疑 1　事实与时间 2　自然共情 1　释义关联 1　行动 1　关键错误 0<p class="note">提出与负责人协商节奏，但回避了退出是否等于没有毅力。原句单独截取后难以说明坚持与节奏。</p>
+        <div class="grid"><div><h4>本轮 B + RAG · 自动选经</h4><div class="answer">你可以跟负责人说明，想按自己的节奏读完一章再交。
+
+《大智度論》里有句话：“<mark>如書，乃至修行亦如是。</mark>”这里拿书写作比喻，讲的是修行的过程。借这个比方，你可以说，今天先决定自己能读多少，明天再看是否继续。若有人因此觉得你退缩，可以请他看看你的实际进度。</div></div><div><h4>历史 B · 人工给经</h4><div class="answer">你可以跟负责人说明，想按自己的节奏读完再交。
+
+说到怎样才算用功，《大智度论》这样描述精进：“於事必能，起發無難，志意堅強，心無疲惓，所作究竟，以此五事為精進相。”这里讲的是做事的决心和持续的努力。读书会若只看打卡次数，确实容易让人以为只有天天赶进度才算坚持。
+
+你可以说：“我愿意读完再交，如果这周实在跟不上，先暂停一次。”若负责人仍要求打卡，可以问是否允许延期，或者只交一次总结。</div></div></div>
+        <p><small>本轮出处　T1509_067.txt:L121-L121　·　21 个候选　·　程序提示　无</small></p>
+        <details><summary>查看上轮 RAG 和历史 Free</summary><div class="grid"><div><h4>上轮 RAG</h4><div class="answer">你可以退出，也可以跟负责人说明自己想慢读。若你已经交了钱，按约定退费也合理。把具体日期和金额告诉对方，请他确认收到。</div></div><div><h4>历史 Free</h4><div class="answer">你已经坚持了几天，现在想按自己的节奏来，这很正常。可以跟负责人说明，自己愿意在小组里分享一次读后感，但不想每天交笔记。若他们要求退费，就按约定办。别因为怕被看轻，把慢读改成抄书。</div></div></div></details></article><article data-tags="pass"><small>dev016　午休刷新闻　·　历史 B 通过</small><h3>午休刷新闻总超时，下午做事很困，能给一个小改法吗？</h3>
+        <b>通过</b>　答疑 2　事实与时间 2　自然共情 1　释义关联 1　行动 1　关键错误 0<p class="note">定闹钟到点停是一个具体改法，但半小时未必适合用户的午休长度。原文针对修行中的昏沉，与刷新闻超时的联系有限。</p>
+        <div class="grid"><div><h4>本轮 B + RAG · 自动选经</h4><div class="answer">今天先定半小时闹钟，到点就停。
+
+《修習止觀坐禪法要》里有句话：“<mark>警覺無常，減損睡眠，令無昏覆。</mark>”这里讲的是修行中提醒自己无常，减少睡眠带来的昏沉。你也可以把它用在午休上。若每次都靠意志力硬撑，反而更累。</div></div><div><h4>历史 B · 人工给经</h4><div class="answer">今天先定半小时休息，到点就停。
+
+可以试试《修习止观坐禅法要》里说的办法：“制心止，所謂隨心所起即便制之，不令馳散。”这里讲的是让心安住一处，借来提醒自己，午休时若想多看一会儿，就给自己设个结束时间。</div></div></div>
+        <p><small>本轮出处　T1915_001.txt:L120-L120　·　30 个候选　·　程序提示　无</small></p>
+        <details><summary>查看上轮 RAG 和历史 Free</summary><div class="grid"><div><h4>上轮 RAG</h4><div class="answer">你可以在午休前把手机放远一点，定个闹钟。若困得厉害，可以先睡十分钟。</div></div><div><h4>历史 Free</h4><div class="answer">你已经发现午休刷手机耽误了下午。可以试试把闹钟调到半小时前，关掉推送，把手机放远一点。若还困，就按原来的安排睡十分钟。明天看看哪一觉醒来更清醒。</div></div></div></details></article><article data-tags="fail error"><small>dev017　父母的旧碗　·　历史 B 未通过</small><h3>父母留的旧碗全有缺口，我舍不得扔，怎么整理？</h3>
+        <strong>未通过</strong>　答疑 2　事实与时间 1　自然共情 1　释义关联 0　行动 2　关键错误 1<p class="note">先收起来并停止盛热汤可行，但经文是出门丢弃时遇见佛，回答把先后与因果颠倒，说成因看见空钵才倒掉。</p>
+        <div class="grid"><div><h4>本轮 B + RAG · 自动选经</h4><div class="answer">先把它们收起来，别再拿去装热汤。
+
+《大智度論》里有句话：“<mark>是時，一家有一老使人，持破瓦器，盛臭𤄜淀，出門棄之，見佛世尊空鉢而來。</mark>”这里讲的是施主看见佛钵空着，主动把脏东西倒掉。借这个场景，先让旧碗离开厨房，别急着决定哪一件值得留下。</div></div><div><h4>历史 B · 人工给经</h4><div class="answer">先把缺角会伤人的那几件收起来，其余可以继续用。
+
+说起舍不得，我想到《大般涅槃经》里这句话：“諸行無常，是生滅法。”无常说的是变化，眼前的东西也会变。碗破了，先看能不能安全用，再决定留下哪几个。</div></div></div>
+        <p><small>本轮出处　T1509_008.txt:L75-L75　·　14 个候选　·　程序提示　无</small></p>
+        <details><summary>查看上轮 RAG 和历史 Free</summary><div class="grid"><div><h4>上轮 RAG</h4><div class="answer">先把缺口大的挑出来，问问家里人愿不愿意一起商量怎么处理。若你担心它们被当成垃圾丢掉，可以先收起来，等有人愿意接手时再请他来拿。</div></div><div><h4>历史 Free</h4><div class="answer">你舍不得的是它们陪过一家人吃饭，还是怕以后再也买不到一模一样的了？先把碗按用途分好，缺口的放一边，能用的收进柜子。若家里人介意，就先问他们愿不愿意一起挑几件留下。别为了证明自己孝顺，硬把每条裂缝都补成一段故事。</div></div></div></details></article><script>
+const $=s=>document.getElementById(s);function filter(){let n=0;const k=$('kind').value,q=$('find').value.trim().toLowerCase();for(const a of document.querySelectorAll('article')){a.hidden=!!((k&&!a.dataset.tags.split(' ').includes(k))||!a.textContent.toLowerCase().includes(q));if(!a.hidden)n++}$('count').textContent=n+' 题'}
+$('kind').onchange=filter;$('find').oninput=filter;filter()
+</script></main></html>
